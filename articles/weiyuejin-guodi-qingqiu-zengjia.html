@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="约定违约金低于实际损失时，守约方可以请求增加，但增加的上限是实际损失而非惩罚。本文梳理增加的请求权基础、与可得利益的关系、百分之三十参照线为何不能反向套用、举证结构，以及四种常见抗辩。">
+<meta name="keywords" content="违约金过低,请求增加违约金,实际损失,可得利益,民法典第五百八十五条,合同编通则解释,举证责任">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/weiyuejin-guodi-qingqiu-zengjia.html" />
+<title>违约金约定过低能否请求增加：与实际损失、可得利益的关系与举证</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../civil.html">民商事诉讼</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../civil.html">民商事诉讼</a> &rsaquo; 违约金过低请求增加</div><div class="cat">Civil Litigation • Contract Dispute</div><h1>违约金约定过低能否请求增加：与实际损失、可得利益的关系与举证</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年11月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：可以增加，但以实际损失为天花板</h2>
+<p>合同约定的违约金低于违约造成的实际损失时，守约方可以请求增加。依据是《中华人民共和国民法典》第五百八十五条第二款：约定的违约金低于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以增加；约定的违约金过分高于造成的损失的，可以根据当事人的请求予以适当减少。同条第一款确认当事人可以约定违约金或者损失赔偿额的计算方法，第三款明确就迟延履行约定违约金的，违约方支付违约金后还应当履行债务。</p>
+
+<h2>二、请求权基础与规范结构</h2>
+<p>规范结构可以分为三层，逐层递进。</p>
+<table>
+<tr><th>层次</th><th>规范依据</th><th>解决的问题</th></tr>
+<tr><td>第一层</td><td>民法典第五百八十五条第一款、第二款</td><td>违约金条款有效，低于损失时可请求增加</td></tr>
+<tr><td>第二层</td><td>民法典第五百八十四条</td><td>损失的范围，含可得利益与可预见规则</td></tr>
+<tr><td>第三层</td><td>合同编通则解释第六十条、第六十五条</td><td>可得利益的计算路径、过高调减的判断标准</td></tr>
+</table>
+<p>《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》（法释〔2023〕13号）第六十条为可得利益损失提供了三条计算路径：守约方实施了替代交易的，按照替代交易价格与合同价格的差额计算；未实施替代交易的，按照违约行为发生后合理期间内合同履行地的市场价格与合同价格的差额计算；也可以按照守约方能够获得的生产利润、经营利润或者转售利润计算，并扣除为取得该利益本应支付的成本。第六十五条则规定了过高调减的判断标准：以第五百八十四条规定的损失为基础，兼顾合同主体、交易类型、合同的履行情况、当事人的过错程度、履约背景等因素衡量；约定违约金超过造成损失百分之三十的，一般可认定为过分高于；恶意违约的一方请求减少的，一般不予支持。</p>
+
+<h2>三、为什么「百分之三十」不能反向套用</h2>
+<p>实务中最常见的错误，是把第六十五条的百分之三十当作双向标尺，主张「违约金低于损失的百分之七十就应当补足到损失」。这一理解混淆了两种制度的功能。</p>
+
+<h2>四、损失的三层举证结构</h2>
+<p>损失举证不是简单地提交几张单据，而是要让法官相信「损失真实发生、数额可以计算、与违约有因果关系」。建议按三层组织。</p>
+<p>第一层，损失发生的客观证据。买卖合同中常见的是替代采购的合同与付款凭证、向下游客户赔付的凭证、降价处理的销售记录、退货的物流单据；服务合同中常见的是另行委托第三方的费用、工期延误导致的违约赔付。这一层解决「有没有损失」。</p>
+<p>第二层，因果关系的证据。需要说明损失是因对方违约直接导致，而非市场变化、自身经营不善或者第三人原因。常见做法是提供时间线：对方违约的日期、己方采取补救措施的日期、损失发生的日期，三者衔接紧密，因果关系较易成立。若中间存在长时间中断，或者己方本可通过其他方式避免，因果关系会被削弱。</p>
+<p>第三层，数额计算的依据。市场价格可援引行业协会发布的价格指数、公开交易平台的成交价、同期同类合同的成交价；利润损失可提供财务报表、成本核算表、完税凭证；复杂情形可申请审计或者鉴定。第三层是法院最常质疑的环节，务必避免只用自制表格。</p>
+
+<h2>五、可得利益的三个限制</h2>
+<p>可得利益可以主张，但受三重限制，主张时必须预先评估。</p>
+<p>第一，可预见规则。依第五百八十四条，赔偿不得超过违约方订立合同时预见到或者应当预见到的损失。判断时点固定在缔约时，而非违约时；判断标准是客观的「应当预见」，结合合同内容、交易类型、双方身份综合认定。若损失源于守约方与第三人的特殊安排，而违约方并不知情，通常不予支持。</p>
+<p>第二，确定性要求。可得利益须具有相对确定性，纯粹推测的预期利润不予支持。已签订的转售合同、已获得的订单、稳定的历史经营数据，都是提高确定性的有效材料。</p>
+
+<h2>六、被告一方的四类抗辩</h2>
+<p>面对增加违约金的请求，被告通常从四个方向抗辩，原告应预先准备回应。</p>
+<ol>
+<li><strong>约定优先抗辩。</strong>主张双方已就违约金达成合意，应受约束。回应是：第五百八十五条第二款属于法律的授权性规定，约定不排除司法调整；但需承认商事主体间的约定应受更高尊重，故应重点证明损失显著超出约定。</li>
+<li><strong>损失虚高抗辩。</strong>主张原告主张的损失包含本应自行承担的成本、市场风险或者第三人原因。回应是：区分履约成本与损失，提供成本核算说明；对市场风险部分主动剔除，反而增强整体主张的可信度。</li>
+<li><strong>因果关系抗辩。</strong>主张损失与违约无关。回应是：提供时间线与替代方案不可行的说明，必要时申请证人出庭或者调取第三方记录。</li>
+<li><strong>减损义务抗辩。</strong>主张原告未及时采取措施。回应是：说明已采取的补救措施、费用支出与效果，指出替代方案在当时不可行或者成本更高。</li>
+</ol>
+
+
+<h2>七、常见问题</h2>
+<h3>问：合同约定的违约金明显低于实际损失，能不能要求按实际损失赔？</h3>
+<p>答：可以，但要通过「请求增加违约金」的方式主张。依《民法典》第五百八十五条第二款，约定的违约金低于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以增加。注意两点：一是必须由当事人提出请求，法院一般不主动增加；二是增加的上限是实际损失，违约金的功能是补偿而非惩罚，不能借增加之名获取超额利益。</p>
+<h3>问：增加违约金时，能不能把可得利益损失算进去？</h3>
+<p>答：可以，但须满足可预见规则。依《民法典》第五百八十四条，损失赔偿额应当相当于因违约造成的损失，包括合同履行后可以获得的利益，但不得超过违约方订立合同时预见到或者应当预见到的损失。可得利益的计算，依《合同编通则解释》第六十条可按三条路径展开：已实施替代交易的，按替代交易价与合同价的差额；未实施替代交易的，按违约后合理期间内合同履行地市场价与合同价的差额；或者按扣除合理成本后的生产利润、经营利润、转售利润计算。</p>
+<h3>问：法院判违约金过高时有个「百分之三十」的说法，过低能不能反过来套？</h3>
+<p>答：不能机械套用。百分之三十出自《合同编通则解释》第六十五条，针对的是「过分高于损失」的调减判断，即约定违约金超过损失百分之三十的，一般可认定为过分高于。该规则的功能是限制违约金过高，不是为过低设定补偿倍数。请求增加时，仍以实际损失为基准，损失多少补多少，不存在「低于损失百分之七十即应补足」这样的规则。实务中有人误用该比例，往往导致主张被削减。</p>
+<h3>问：损失怎么证明？只有自己的账目和一张说明行不行？</h3>
+<p>答：通常不够。损失举证应当分层：第一层是损失确实发生的证据，如已支付的替代采购价款、被客户索赔的赔付凭证、退货与降价处理的记录；第二层是损失与违约的因果关系证据，如时间上的衔接、无法通过其他方式避免的说明；第三层是数额计算依据，如市场报价、行业价格指数、同类交易合同、审计或者鉴定意见。仅有自制账目与单方说明，证明力较弱，法院多不予采信。</p>
+<h3>问：对方说「违约金已经约定了，就得按约定来」，这个抗辩成立吗？</h3>
+<p>答：不成立，但有其合理内核。违约金条款有效，原则上应尊重意思自治，这是该抗辩的合理之处；但《民法典》第五百八十五条第二款明确赋予当事人请求增加的权利，约定本身不构成对司法调整的排除。若合同中写了「双方确认违约金标准合理，任何一方不得请求调整」，该条款通常不能阻止调整，因为司法调整权源于法律授权，不因约定而消灭。不过，商事主体之间经充分磋商形成的违约金，法院调整时会更为审慎。</p><h2>八、法条与依据核验</h2>
+<p>《中华人民共和国民法典》第五百七十七条（违约责任的一般规定）、第五百八十四条（损失赔偿范围与可预见规则）、第五百八十五条（违约金的约定、增加与减少、迟延履行违约金）、第五百九十一条（减损义务与合理费用）；《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》（法释〔2023〕13号）第六十条（可得利益损失的三条计算路径）、第六十五条（违约金过高的判断标准、百分之三十参照线与恶意违约不予调减）。特别说明：一、第六十五条的百分之三十系针对「过分高于损失」的调减判断，不能反向作为增加违约金的计算依据，实务中确有误用情形，应予避免；二、增加违约金是否以当事人明确请求为前提，条文明文要求「根据当事人的请求」，法院一般不主动增加，但个别案件中存在释明后当事人变更请求的做法；三、可得利益的确定性与可预见性标准，各地裁判尺度存在差异，实务中存在争议；四、本文所引条号依现行有效文本标注，如遇修订请以全国人大、最高人民法院官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>合同写的违约金太少，实际损失大得多，能不能多要</h3><p>可以请求增加，但要把损失算清楚、证据拿出来。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="weiyuejin-guogao-tiaojian-guize.html" class="related-card"><div class="rc-tag">民商事诉讼</div><h4>违约金约定过高如何调减：百分之三十的参照线、损失基准与举证责任分配</h4></a><a href="hetongjiufen-xiaoli-weiyue-jiechu.html" class="related-card"><div class="rc-tag">民商事诉讼</div><h4>合同效力审查、违约金调减与解除权行使的一年除斥期间</h4></a><a href="maimai-hetong-zhiliang-yiyi.html" class="related-card"><div class="rc-tag">民商事诉讼</div><h4>买卖合同质量瑕疵的救济：检验期限、质量异议通知与退货索赔</h4></a><a href="hetong-jiufen-beigao-zenmeban.html" class="related-card"><div class="rc-tag">民商事诉讼</div><h4>合同纠纷被告的应诉流程：答辩期、管辖异议与举证时限</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../civil.html">民商事诉讼</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "违约金约定过低能否请求增加：与实际损失、可得利益的关系与举证", "description": "约定违约金低于实际损失时，守约方可以请求增加，但增加的上限是实际损失而非惩罚。本文梳理增加的请求权基础、与可得利益的关系、百分之三十参照线为何不能反向套用、举证结构，以及四种常见抗辩。", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "datePublished": "2026-11-27", "dateModified": "2026-11-27"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "问：合同约定的违约金明显低于实际损失，能不能要求按实际损失赔？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：可以，但要通过「请求增加违约金」的方式主张。依《民法典》第五百八十五条第二款，约定的违约金低于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以增加。注意两点：一是必须由当事人提出请求，法院一般不主动增加；二是增加的上限是实际损失，违约金的功能是补偿而非惩罚，不能借增加之名获取超额利益。"
+}
+},
+{
+"@type": "Question",
+"name": "问：增加违约金时，能不能把可得利益损失算进去？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：可以，但须满足可预见规则。依《民法典》第五百八十四条，损失赔偿额应当相当于因违约造成的损失，包括合同履行后可以获得的利益，但不得超过违约方订立合同时预见到或者应当预见到的损失。可得利益的计算，依《合同编通则解释》第六十条可按三条路径展开：已实施替代交易的，按替代交易价与合同价的差额；未实施替代交易的，按违约后合理期间内合同履行地市场价与合同价的差额；或者按扣除合理成本后的生产利润、经营利润、转售利润计算。"
+}
+},
+{
+"@type": "Question",
+"name": "问：法院判违约金过高时有个「百分之三十」的说法，过低能不能反过来套？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：不能机械套用。百分之三十出自《合同编通则解释》第六十五条，针对的是「过分高于损失」的调减判断，即约定违约金超过损失百分之三十的，一般可认定为过分高于。该规则的功能是限制违约金过高，不是为过低设定补偿倍数。请求增加时，仍以实际损失为基准，损失多少补多少，不存在「低于损失百分之七十即应补足」这样的规则。实务中有人误用该比例，往往导致主张被削减。"
+}
+},
+{
+"@type": "Question",
+"name": "问：损失怎么证明？只有自己的账目和一张说明行不行？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：通常不够。损失举证应当分层：第一层是损失确实发生的证据，如已支付的替代采购价款、被客户索赔的赔付凭证、退货与降价处理的记录；第二层是损失与违约的因果关系证据，如时间上的衔接、无法通过其他方式避免的说明；第三层是数额计算依据，如市场报价、行业价格指数、同类交易合同、审计或者鉴定意见。仅有自制账目与单方说明，证明力较弱，法院多不予采信。"
+}
+},
+{
+"@type": "Question",
+"name": "问：对方说「违约金已经约定了，就得按约定来」，这个抗辩成立吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：不成立，但有其合理内核。违约金条款有效，原则上应尊重意思自治，这是该抗辩的合理之处；但《民法典》第五百八十五条第二款明确赋予当事人请求增加的权利，约定本身不构成对司法调整的排除。若合同中写了「双方确认违约金标准合理，任何一方不得请求调整」，该条款通常不能阻止调整，因为司法调整权源于法律授权，不因约定而消灭。不过，商事主体之间经充分磋商形成的违约金，法院调整时会更为审慎。"
+}
+}
+]
+}
+</script>
+</body></html>

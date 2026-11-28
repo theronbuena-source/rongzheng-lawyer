@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="承运人未收回正本提单即交付货物，正本提单持有人可以直接索赔。本文梳理该责任的请求权基础、赔偿额的计算口径在新海商法下的变化、承运人不能主张责任限制的规则，以及七类法定免责与实务抗辩。">
+<meta name="keywords" content="无单放货,正本提单,承运人责任,赔偿责任限制,提货保函,海商法第八十七条,法释2009年1号">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/wudanfanghuo-zeren-rending.html" />
+<title>无正本提单放货的责任认定：赔偿范围、责任限制的排除与承运人抗辩</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../maritime.html">海事海商</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../maritime.html">海事海商</a> &rsaquo; 无正本提单放货</div><div class="cat">Maritime • Delivery without Bill of Lading</div><h1>无正本提单放货的责任认定：赔偿范围、责任限制的排除与承运人抗辩</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年11月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：未收回正本提单即交货，承运人原则上要赔</h2>
+<p>提单是承运人保证据以交付货物的单证。2025年修订的《中华人民共和国海商法》自2026年5月1日起施行，其第八十七条对交付规则作了体系化规定：签发记名提单的，凭提单向记名收货人交付；签发指示提单的，凭提单向被背书的提单受让人交付；签发不记名提单或者签发指示提单经空白背书的，凭提单向提单持有人交付；签发可转让电子运输记录的，向电子运输记录的持有人交付；其他情形，如签发海运单、水路货物运单、不可转让电子运输记录，凭收货人的身份证明向收货人交付。</p>
+
+<h2>二、请求权基础与主体识别</h2>
+<p>主张无单放货，首先要解决「谁是正本提单持有人」。该司法解释第一条规定，正本提单包括记名提单、指示提单和不记名提单三类。持有经合法转让的指示提单、不记名提单的收货人，当然具备主体资格；记名提单的收货人须证明其为提单载明的记名人。第十二条进一步明确，向承运人实际交付货物并持有指示提单的托运人，虽然在正本提单上没有载明其托运人身份，因承运人无正本提单交付货物要求承运人依据海上货物运输合同承担责任的，人民法院应予支持。这一条解决的是托运人作为提单持有人的主体资格问题，在FOB出口、托运人与收货人分离的场景中尤为重要。</p>
+<table>
+<tr><th>索赔对象</th><th>请求权基础</th><th>举证重点</th></tr>
+<tr><td>缔约承运人</td><td>海上货物运输合同、提单关系</td><td>提单真实性、未收回正本提单、损失数额</td></tr>
+<tr><td>实际承运人</td><td>海商法关于实际承运人的规定</td><td>其实际实施了交付行为</td></tr>
+<tr><td>无单提货人</td><td>侵权，与承运人连带</td><td>提货事实、身份、货物去向</td></tr>
+<tr><td>出具保函方</td><td>保证或者赔偿承诺</td><td>保函内容、提货金额</td></tr>
+</table>
+
+<h2>三、赔偿范围：新旧法衔接下的计算口径</h2>
+<p>赔偿额的计算是这类案件争议最大的部分。该司法解释第六条规定，赔偿额按照货物装船时的价值加运费和保险费计算。但2025年修订的海商法第五十六条已把货物灭失的赔偿额调整为：按照货物的实际价值计算，实际价值按照在交货地交付时的市场价格计算，不能确定交货地交付时市场价格的，才按照装船时的价值加保险费加运费计算。</p>
+
+<h2>四、责任限制的排除及其边界</h2>
+<p>该司法解释第四条明确，承运人因无正本提单交付货物承担民事责任的，不适用海商法关于限制赔偿责任的规定。理由在于，无单放货是承运人违反法定交货义务的行为，与海上特殊风险无关，不属于责任限制制度所要保护的范畴。因此，即便货物价值远超单位限额，承运人也不能援引每件六百六十六点六七计算单位或者每千克二计算单位的限额抗辩。</p>
+<p>但排除限额并不等于全额赔偿。赔偿范围仍受可预见规则与减损义务的限制：货方在明知承运人无单放货后未及时采取补救措施，导致损失扩大的，扩大部分不予支持；货方与提货人另行达成还款协议后又反悔的，依该司法解释第十三条，不影响其向承运人索赔，但已实际受偿的部分应予扣减。</p>
+
+<h2>五、七类法定免责与实务抗辩</h2>
+<p>承运人并非在所有情形下都要承担无单放货责任。该司法解释设置了若干免责与抗辩事由，实务中常见的有以下几类。</p>
+<ol>
+<li><strong>目的港法律强制交付。</strong>第七条：承运人依照提单载明的卸货港所在地法律规定，必须将货物交付给当地海关或者港口当局的，不承担民事责任。</li>
+<li><strong>海关提取变卖或者法院拍卖。</strong>第八条：货物到港后超过法律规定的期限无人向海关申报，被海关提取并依法变卖处理，或者法院依法裁定拍卖承运人留置的货物，承运人主张免责的，人民法院应予支持。</li>
+<li><strong>记名提单托运人指示。</strong>第九条：承运人按照记名提单托运人的要求中止运输、返还货物、变更到达地或者将货物交给其他收货人，记名提单收货人要求承运人承担责任的，不予支持。</li>
+<li><strong>一式数份提单中的先提交者。</strong>第十条：承运人签发一式数份正本提单，向最先提交正本提单的人交付货物后，其他持有相同正本提单的人要求承运人承担责任的，不予支持。</li>
+<li><strong>伪造提单提货不免责。</strong>第五条是反向规定：提货人凭伪造的提单提取货物，持有正本提单的收货人仍可要求承运人承担无正本提单交付货物的责任。承运人审单不严的后果自负。</li>
+<li><strong>电放与海运单的抗辩。</strong>新海商法第八十七条已把海运单、水路货物运单、不可转让电子运输记录的交付方式纳入，签发此类单证的，承运人凭收货人身份证明交付即为依约履行，不构成无单放货。这是新法带来的重要变化。</li>
+<li><strong>提货保函的抗辩。</strong>承运人凭保函放货，保函只在其与出具方之间有效，不能对抗正本提单持有人。承运人只能在赔付后向出具保函方追偿，不能以「有保函」为由拒绝赔付。</li>
+</ol>
+
+
+<h2>六、常见问题</h2>
+<h3>问：货到港被提走了，正本提单还在我手里，能直接告承运人吗？</h3>
+<p>答：可以。依《最高人民法院关于审理无正本提单交付货物案件适用法律若干问题的规定》（法释〔2009〕1号）第二条，承运人违反法律规定无正本提单交付货物，损害正本提单持有人提单权利的，持有人可以要求承运人承担由此造成损失的民事责任。第三条规定，持有人可以要求承运人承担违约责任或者侵权责任，二者择一。诉讼中不必先证明谁提的货，只要证明承运人未凭正本提单交付即可。</p>
+<h3>问：承运人说提单是记名的，托运人让他放货，所以不赔，成立吗？</h3>
+<p>答：记名提单项下可以成立。该司法解释第九条规定，承运人按照记名提单托运人的要求中止运输、返还货物、变更到达地或者将货物交给其他收货人，持有记名提单的收货人要求承运人承担无正本提单交付货物民事责任的，人民法院不予支持。但这一免责仅限记名提单，指示提单与不记名提单项下，承运人仍须凭单交货，不能以托运人指示为由免责。</p>
+<h3>问：无单放货能不能适用承运人的赔偿责任限额？</h3>
+<p>答：不能。该司法解释第四条明确规定，承运人因无正本提单交付货物承担民事责任的，不适用海商法关于限制赔偿责任的规定。理由是此类责任源于承运人违反法定交货义务，不属于海上特殊风险范畴，不应享受限额保护。需要注意的是，该条援引的条文序号系依修订前的海商法，2026年5月1日起施行的新海商法条文序号已整体调整，援引时应按新法对应条文理解。</p>
+<h3>问：赔偿金额按什么算，是货物价值还是合同价？</h3>
+<p>答：先按交付地的市场价，不能确定时按装船时的价值加运费加保险费。这一口径依据2025年修订的《海商法》第五十六条，该条把货物灭失的赔偿额从原来的「装船时价值加保险费加运费」调整为「交货地交付时的市场价格优先」。司法解释第六条仍表述为装船时价值加运费加保险费，属旧口径表述。两者如何衔接，实务中存在争议，主张按交货地市场价计算的，应就当地市场价格充分举证。</p>
+<h3>问：提货人出具了保函，我还能不能同时告他和承运人？</h3>
+<p>答：可以。该司法解释第十一条规定，正本提单持有人可以要求无正本提单交付货物的承运人与无正本提单提取货物的人承担连带赔偿责任。提货人出具的提货保函只在其与承运人之间产生效力，不能对抗正本提单持有人。此外，若承运人已凭保函放货，其向出具保函一方的追偿属于另一法律关系，不影响持有人向承运人主张。</p><h2>七、法条与依据核验</h2>
+<p>《中华人民共和国海商法》（2025年10月28日修订，2026年5月1日施行）第四十四条（运输单证与提单、实际承运人的定义）、第四十九条（承运人管货义务）、第五十六条（货物灭失赔偿额按交货地市场价）、第五十七条（单位赔偿责任限制）、第七十七条（未批注视为表面状况良好）、第七十八条（提单对善意第三人的最终证据效力）、第七十九条（提单关系与未签发提单时的法律适用）、第八十七条（五类单证项下的交付规则）、第九十六条（托运人变更运输的权利）、第二百八十四条（一年诉讼时效）、第二百九十四条（时效中断）；《最高人民法院关于审理无正本提单交付货物案件适用法律若干问题的规定》（法释〔2009〕1号，2020年修正）第一条至第十三条；《最高人民法院关于适用〈中华人民共和国海商法〉时间效力的若干规定》（2026年5月1日施行）。特别说明：一、该司法解释第四条援引的「海商法第五十六条」系依1992年海商法，2026年5月1日新法施行后，赔偿责任限制的对应条文为第五十七条，条文援引存在错位，实务中应按新法条文理解，该解释是否作技术性修正尚待核实；二、司法解释第六条与修订后海商法第五十六条在赔偿额计算口径上不一致，何者优先适用尚无统一裁判规则，实务中存在争议；三、记名提单项下承运人依托运人指示交付的免责规则，与修订后海商法第九十六条托运人变更运输权之间的关系，尚待司法实践厘清；四、本文所引条号依现行有效文本标注，如遇修订请以全国人大、最高人民法院官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>货被提走了，提单还在我手上，该找谁赔</h3><p>承运人、实际提货人、出具保函的一方，三条索赔线可以并行。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="chengyunren-shibie-guize.html" class="related-card"><div class="rc-tag">海事海商</div><h4>海上货物运输中的承运人识别：缔约承运人、实际承运人与货运代理人的责任划分</h4></a><a href="qingjie-tidan-pizhu-yu-baohan.html" class="related-card"><div class="rc-tag">海事海商</div><h4>清洁提单与托运人保函：承运人批注的效力、保函能否对抗收货人</h4></a><a href="haishang-huodai-zeren-jiufen.html" class="related-card"><div class="rc-tag">海事海商</div><h4>海上货运代理纠纷的责任认定：身份识别、扣单权的边界与无船承运人的连带责任</h4></a><a href="gangkou-huowu-liuzhiquan.html" class="related-card"><div class="rc-tag">海事海商</div><h4>港口经营人对货物的留置权：成立要件、六十日宽限期与权利冲突的处理</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../maritime.html">海事海商</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "无正本提单放货的责任认定：赔偿范围、责任限制的排除与承运人抗辩", "description": "承运人未收回正本提单即交付货物，正本提单持有人可以直接索赔。本文梳理该责任的请求权基础、赔偿额的计算口径在新海商法下的变化、承运人不能主张责任限制的规则，以及七类法定免责与实务抗辩。", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "datePublished": "2026-11-27", "dateModified": "2026-11-27"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "问：货到港被提走了，正本提单还在我手里，能直接告承运人吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：可以。依《最高人民法院关于审理无正本提单交付货物案件适用法律若干问题的规定》（法释〔2009〕1号）第二条，承运人违反法律规定无正本提单交付货物，损害正本提单持有人提单权利的，持有人可以要求承运人承担由此造成损失的民事责任。第三条规定，持有人可以要求承运人承担违约责任或者侵权责任，二者择一。诉讼中不必先证明谁提的货，只要证明承运人未凭正本提单交付即可。"
+}
+},
+{
+"@type": "Question",
+"name": "问：承运人说提单是记名的，托运人让他放货，所以不赔，成立吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：记名提单项下可以成立。该司法解释第九条规定，承运人按照记名提单托运人的要求中止运输、返还货物、变更到达地或者将货物交给其他收货人，持有记名提单的收货人要求承运人承担无正本提单交付货物民事责任的，人民法院不予支持。但这一免责仅限记名提单，指示提单与不记名提单项下，承运人仍须凭单交货，不能以托运人指示为由免责。"
+}
+},
+{
+"@type": "Question",
+"name": "问：无单放货能不能适用承运人的赔偿责任限额？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：不能。该司法解释第四条明确规定，承运人因无正本提单交付货物承担民事责任的，不适用海商法关于限制赔偿责任的规定。理由是此类责任源于承运人违反法定交货义务，不属于海上特殊风险范畴，不应享受限额保护。需要注意的是，该条援引的条文序号系依修订前的海商法，2026年5月1日起施行的新海商法条文序号已整体调整，援引时应按新法对应条文理解。"
+}
+},
+{
+"@type": "Question",
+"name": "问：赔偿金额按什么算，是货物价值还是合同价？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：先按交付地的市场价，不能确定时按装船时的价值加运费加保险费。这一口径依据2025年修订的《海商法》第五十六条，该条把货物灭失的赔偿额从原来的「装船时价值加保险费加运费」调整为「交货地交付时的市场价格优先」。司法解释第六条仍表述为装船时价值加运费加保险费，属旧口径表述。两者如何衔接，实务中存在争议，主张按交货地市场价计算的，应就当地市场价格充分举证。"
+}
+},
+{
+"@type": "Question",
+"name": "问：提货人出具了保函，我还能不能同时告他和承运人？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "答：可以。该司法解释第十一条规定，正本提单持有人可以要求无正本提单交付货物的承运人与无正本提单提取货物的人承担连带赔偿责任。提货人出具的提货保函只在其与承运人之间产生效力，不能对抗正本提单持有人。此外，若承运人已凭保函放货，其向出具保函一方的追偿属于另一法律关系，不影响持有人向承运人主张。"
+}
+}
+]
+}
+</script>
+</body></html>
