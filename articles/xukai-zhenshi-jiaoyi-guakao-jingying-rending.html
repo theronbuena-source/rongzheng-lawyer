@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="虚开增值税专用发票罪的核心是「没有实际业务」或者「开具与实际业务不符的发票」。「真实交易」抗辩要同时打通三个层次：业务真实、票货相符、主体相符。本文梳理挂靠经营的四个认定要件、如实代开与三流不一致的区别、控方证据链与反证方法、十万元起点与三档数额。">
+<meta name="keywords" content="虚开增值税专用发票,真实交易抗辩,挂靠经营,如实代开,三流一致,法释2024年4号,虚开数额标准">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/xukai-zhenshi-jiaoyi-guakao-jingying-rending.html" />
+<title>虚开案件中的「真实交易」抗辩与挂靠经营认定：主体、票货与资金的三重核对</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../criminal.html">刑事辩护</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../criminal.html">刑事辩护</a> &rsaquo; 真实交易与挂靠</div><div class="cat">Criminal Defense • Tax Crime</div><h1>虚开案件中的「真实交易」抗辩与挂靠经营认定：主体、票货与资金的三重核对</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年11月</div></header>
+<article class="article-body">
+
+<p><strong>结论先行：</strong>依《最高人民法院、最高人民检察院关于办理危害税收征管刑事案件适用法律若干问题的解释》（法释〔2024〕4号）第十条，「虚开」包括五类情形：没有实际业务而开具；有实际应抵扣业务但开具超过对应税额的发票；对依法不能抵扣税款的业务通过虚构交易主体开具；非法篡改发票相关电子信息；违反规定以其他手段虚开。第十一条规定，虚开税款数额十万元以上的应当依《刑法》第二百零五条定罪，五十万元以上、五百万元以上分别认定为「数额较大」「数额巨大」。「真实交易」抗辩要同时打通业务真实、票货相符、主体相符三层，任何一层断裂，都可能被认定为虚开。</p>
+<p>这类案件的辩护，很少输在法条上，多半输在证据结构上：口供承认「没有真实业务」，而书证无法还原交易的完整链条，辩点就无从落地。</p>
+
+<h2>一、真实交易抗辩的三层结构</h2>
+<p>很多当事人把「真实交易」理解为「确实有货物往来」，这只打通了第一层。完整的抗辩需要三层同时成立。</p>
+<table>
+<tr><th>层次</th><th>要证明的内容</th><th>核心证据</th><th>断裂后的后果</th></tr>
+<tr><td>业务真实</td><td>确实发生了货物销售或者服务提供</td><td>合同、订单、出入库单、过磅单、运单、验收单</td><td>直接被认定为「没有实际业务」</td></tr>
+<tr><td>票货相符</td><td>发票记载的品名、规格、数量、金额与实际一致</td><td>发票清单与出入库、运输记录的逐笔对应表</td><td>落入「开具与实际业务不符」</td></tr>
+<tr><td>主体相符</td><td>开票方即实际销售方，受票方即实际购买方</td><td>资金流水、发货主体、人员与场地归属、资质使用</td><td>落入「虚构交易主体开具」</td></tr>
+</table>
+<p>三层的证明难度递增。业务真实靠物流单据，票货相符靠逐笔比对，主体相符最难——它要求解释「为什么发票由这家开、货由那家发、钱付给第三家」。这也是挂靠经营成为抗辩核心的原因：挂靠关系一旦成立，主体错位就有了合理解释。</p>
+
+<h2>二、挂靠经营：四个要件与对应证据</h2>
+<p>挂靠经营在税法上并非当然违法，其经济实质是实际经营人以被挂靠方的名义对外经营，由被挂靠方开具发票、收取管理费并申报纳税。认定挂靠成立，通常需要四个要件。</p>
+<ul>
+<li><strong>挂靠合意。</strong>存在挂靠协议、管理费约定、内部承包合同或者长期合作的书面安排；仅有口头说明而无任何书面痕迹的，证明力薄弱。</li>
+<li><strong>名义使用。</strong>对外以被挂靠方名义签约、投标、收款、开具发票，交易相对方认知的交易主体是被挂靠方。</li>
+<li><strong>实际经营。</strong>实际经营人自行组织货源、人员、资金并承担盈亏；被挂靠方不参与具体经营，只收取管理费。</li>
+<li><strong>税款承担。</strong>增值税及相关税费由被挂靠方申报缴纳，管理费之外的经济利益归实际经营人。</li>
+</ul>
+<p>证据组织应围绕上述四要件展开：挂靠协议与管理费支付凭证、被挂靠方的资质与许可文件、实际经营人的采购与用工记录、税款申报与完税凭证、交易相对方的证言。需要注意的是，挂靠经营本身可能违反资质管理规定（例如建筑领域的借用资质），会引发行政责任甚至合同无效的后果，但这与「有无实际业务」是两个问题，不应混为一谈。</p>
+
+<h2>三、如实代开与「三流不一致」不是同一件事</h2>
+<p>如实代开，是指没有挂靠关系的第三方，替实际销售方开具与实际交易相符的发票。它与挂靠的区别在于「名义」：挂靠是实际经营人以被挂靠方名义经营，代开则是交易主体与开票主体彻底分离。</p>
+<p>对如实代开的定性，实务中存在争议。一种观点认为，既然发票记载的销售方并非实际销售方，就属于「开具与实际经营业务不符的发票」，符合第十条第三项「通过虚构交易主体开具」；另一种观点强调，此类行为没有骗抵税款的目的，也未造成税款损失，应依第十条第二款的但书出罪，或者按虚开发票罪等轻罪处理。目前不能把如实代开当作无风险方案，尤其在受票方已实际抵扣的情况下。</p>
+<p>「三流不一致」则是另一回事。资金流、票流、货流不一致只是稽查与侦查的异常线索，本身不是定罪标准。实践中大量正常交易存在三流不一致：集团统一采购由关联公司付款、委托第三方物流、代收代付、票据背书转让。反过来，三流一致也不能单独证明无罪——完全虚构的交易同样可以把合同、发票、资金做得严丝合缝。真正决定定性的，仍是有无实际业务与票面是否相符。</p>
+
+<h2>四、控方证据链与反证方法</h2>
+<p>虚开案件的控方证据通常由四块构成：一是受票方的抵扣申报数据，确定数额；二是开票方与受票方之间的资金流水，寻找回流；三是税务机关的稽查报告与认定意见；四是言词证据，包括财务人员、业务人员、法定代表人的供述。</p>
+<p>反证要针对四块分别下手。<strong>对数额</strong>，逐笔核对发票与业务单据，剔除有真实交易对应的部分，主张按「虚开税款数额」而非票面金额计算。<strong>对资金回流</strong>，解释回流的性质：借款、代付、返利、股东往来、保证金退还，均需有对应的合同或者账务处理支撑；无法解释的回流是最不利的事实。<strong>对税务认定</strong>，指出行政认定不能替代刑事认定，稽查报告属于行政机关的专业意见，仍需接受证据规则的审查。<strong>对言词证据</strong>，核对供述是否与书证矛盾、是否存在指供诱供、是否在未告知权利的情况下取得。</p>
+<p>还有一条常被忽略的路径：区分单位犯罪与自然人犯罪。以单位名义、为单位利益、违法所得归单位的，应认定单位犯罪，对直接负责的主管人员与其他直接责任人员量刑；这一区分直接影响责任主体的范围与刑罚幅度。</p>
+
+<h2>五、数额、情节与出罪空间</h2>
+<p>数额是量刑的主线。依第十一条，虚开税款数额十万元以上应当定罪；五十万元以上为「数额较大」，五百万元以上为「数额巨大」。此外还有「其他严重情节」「其他特别严重情节」：提起公诉前无法追回的税款数额达到三十万元、三百万元以上，或者五年内因虚开发票受过刑事处罚、二次以上行政处罚又虚开的，均可能升档。</p>
+<p>出罪空间主要有三处。其一，第十条第二款的但书：为虚增业绩、融资、贷款等不以骗抵税款为目的，没有因抵扣造成税款被骗损失的，不以本罪论处；构成其他犯罪的，以其他犯罪追究刑事责任。其二，数额未达十万元且不具备其他严重情节的，不构成犯罪，可能转入行政处罚。其三，事实不清、证据不足的，依法应当不起诉或者宣告无罪——在「有真实业务但主体存疑」的案件中，这一路径最常用。</p>
+<p>程序上还可以争取合规不起诉与补缴退赔。补缴税款、滞纳金并接受行政处罚，是重要的从宽情节，但不能替代对事实与定性的辩护；先认罪认罚再主张无罪的策略，往往两头落空，需谨慎评估。</p>
+
+<h2>六、常见问题</h2>
+<h3>有真实货物交易，为什么还被认定虚开？</h3>
+<p>因为虚开评价的是「票面与业务是否相符」，包括开票主体、货物品名、数量与金额。货物真实但由无关第三方开票，仍属「开具与实际经营业务不符的发票」，只是主观目的与税款损失会影响定性与量刑。</p>
+<h3>挂靠经营开的票一定不构成虚开吗？</h3>
+<p>不绝对。真实挂靠、以被挂靠方名义经营、由被挂靠方开票并申报纳税的，通常认为有实际业务、不构成虚开。但挂靠关系虚假、仅借用资质开票而无实际经营的，仍可能被认定虚开。</p>
+<h3>「三流不一致」是不是定罪标准？</h3>
+<p>不是。资金流、票流、货流不一致只是异常线索，是否构成犯罪仍要看有无实际业务、票面是否与实际相符、有无骗抵税款的目的与损失。反过来，三流一致也不能单独证明无罪。</p>
+<h3>如实代开和虚开怎么区分？</h3>
+<p>如实代开指无挂靠关系的第三方代为开具与实际交易相符的发票。实务中对定性存在争议：一种观点认为主体不符仍属虚开，另一种观点强调无骗税目的与损失。目前不能视为无风险方案。</p>
+<h3>虚开的数额标准是多少？</h3>
+<p>依现行司法解释，虚开税款数额十万元以上的应当定罪；五十万元以上、五百万元以上分别认定为「数额较大」「数额巨大」。数额按虚开的税款计算，不是按票面金额。</p><h2>七、法条与依据核验</h2>
+<p>本文引用的主要依据：《刑法》第二百零五条（虚开增值税专用发票、用于骗取出口退税、抵扣税款发票罪）、第二百零五条之一（虚开发票罪）、第二百零一条（逃税罪）、第三十条至第三十一条（单位犯罪）；《最高人民法院、最高人民检察院关于办理危害税收征管刑事案件适用法律若干问题的解释》（法释〔2024〕4号，2024年3月20日施行）第十条（五类虚开情形与目的性但书）、第十一条（十万元起点、五十万元与五百万元两档、其他严重情节）、第十二条（虚开普通发票的认定）、第十三条（虚开普通发票的情节标准）；《国家税务总局关于纳税人对外开具增值税专用发票有关问题的公告》（2014年第39号）关于同时符合三项条件不属于虚开的规定；《发票管理办法》关于如实开具发票的要求。</p>
+<p>需说明三点：其一，第十条第二款的但书只解决「不以本罪论处」，未指明构成何罪，实务中对以逃税为目的虚开专票的行为，存在无罪、非法出售与购买发票罪、虚开发票罪三条处理路径，属实务中存在争议的问题。其二，如实代开的定性在各地裁判中不统一，本文已标注争议，不作为确定性结论引用。其三，数额标准按法释〔2024〕4号表述，个案还应结合办案地口径与是否属于单位犯罪综合判断。上述条号均按现行有效文本核对。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>有真实业务，不等于开票合法</h3><p>业务、票货、主体三层，缺一层就可能被认定虚开。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="xukai-zengzhishui-fapiao-zui.html" class="related-card"><div class="rc-tag">Criminal Defense &middot; Tax Crimes</div><h4>虚开增值税专用发票罪的入罪与数额标准：五类虚开情形、十万元起点与目的性出罪抗辩</h4></a><a href="sheshui-sanliu-yizhi-zhengju-jiegou.html" class="related-card"><div class="rc-tag">Criminal Defense • Tax Crime</div><h4>涉税案件的「三流一致」：资金流、票流、货流的证明作用与反证方法</h4></a><a href="xukai-hangye-zhuanxiang-shiyou-yiyao-zaisheng.html" class="related-card"><div class="rc-tag">Criminal Defense • Tax Crime</div><h4>石化、医药、再生资源三个行业的虚开风险：行业性特征与四类通用辩点</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../criminal.html">刑事辩护</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "虚开案件中的「真实交易」抗辩与挂靠经营认定：主体、票货与资金的三重核对", "description": "虚开增值税专用发票罪的核心是「没有实际业务」或者「开具与实际业务不符的发票」。「真实交易」抗辩要同时打通三个层次：业务真实、票货相符、主体相符。本文梳理挂靠经营的四个认定要件、如实代开与三流不一致的区别、控方证据链与反证方法、十万元起点与三档数额。", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "datePublished": "2026-11-30", "dateModified": "2026-11-30"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "有真实货物交易，为什么还被认定虚开？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "因为虚开评价的是「票面与业务是否相符」，包括开票主体、货物品名、数量与金额。货物真实但由无关第三方开票，仍属「开具与实际经营业务不符的发票」，只是主观目的与税款损失会影响定性与量刑。"
+}
+},
+{
+"@type": "Question",
+"name": "挂靠经营开的票一定不构成虚开吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不绝对。真实挂靠、以被挂靠方名义经营、由被挂靠方开票并申报纳税的，通常认为有实际业务、不构成虚开。但挂靠关系虚假、仅借用资质开票而无实际经营的，仍可能被认定虚开。"
+}
+},
+{
+"@type": "Question",
+"name": "「三流不一致」是不是定罪标准？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不是。资金流、票流、货流不一致只是异常线索，是否构成犯罪仍要看有无实际业务、票面是否与实际相符、有无骗抵税款的目的与损失。反过来，三流一致也不能单独证明无罪。"
+}
+},
+{
+"@type": "Question",
+"name": "如实代开和虚开怎么区分？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "如实代开指无挂靠关系的第三方代为开具与实际交易相符的发票。实务中对定性存在争议：一种观点认为主体不符仍属虚开，另一种观点强调无骗税目的与损失。目前不能视为无风险方案。"
+}
+},
+{
+"@type": "Question",
+"name": "虚开的数额标准是多少？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "依现行司法解释，虚开税款数额十万元以上的应当定罪；五十万元以上、五百万元以上分别认定为「数额较大」「数额巨大」。数额按虚开的税款计算，不是按票面金额。"
+}
+}
+]
+}
+</script>
+</body></html>
