@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="维持担保比例低于约定平仓线（实践中多为130%），证券公司应通知客户在约定期限内追加担保物；客户未按期补足或到期未偿债，证券公司可按约定处分担保物。已履行通知与适当性义务的，平仓损失由投资者承担；未按约定通知、超范围平仓或平仓时机明显不当造成损失扩大的，证券公司应赔偿。本文梳理四个争点与举证清单。">
+<meta name="keywords" content="融资融券强制平仓,维持担保比例130%,两融平仓线,通知义务,证券公司适当性义务,平仓损失承担,两融绕标">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/rongziquan-qiangzhi-pingcang-zeren.html" />
+<title>融资融券强制平仓：130%平仓线、通知义务与亏损由谁承担</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../corporate.html">公司股权</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../corporate.html">公司股权与并购重组</a> &rsaquo; 融资融券强制平仓</div><div class="cat">Corporate & Finance • Margin Trading</div><h1>融资融券强制平仓：130%平仓线、通知义务与亏损由谁承担</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年11月</div></header>
+<article class="article-body">
+
+<p><strong>结论先行：</strong>强制平仓不是证券公司的任意权利，而是合同约定加监管规则共同设定的处置程序，须同时满足三个前提：维持担保比例低于约定平仓线、证券公司已按约定通知客户在期限内追加担保物、客户未按期补足担保物或者到期未偿还债务。三个前提齐备，证券公司可以按照约定处分担保物（《证券公司融资融券业务管理办法》第二十六条）。已履行通知义务与适当性义务的，平仓损失由投资者承担；未按约定通知、超出授权范围平仓、或者在具备处置条件后明显迟延处置导致损失扩大的，证券公司与投资者按过错分担，扩大部分由证券公司赔偿。</p>
+<p>实务中围绕强平的争议，几乎都落在四个点上：比例怎么算、通知算不算到位、平仓时机是否合理、以及绕标等违规操作能不能成为索赔理由。以下逐项展开。</p>
+
+<h2>一、强制平仓的三个前提</h2>
+<p>融资融券交易的本质是客户以担保物担保融资融券债务。担保物价值与所欠债务的比例即维持担保比例，计算公式为（现金＋信用证券账户内证券市值等）÷（融资买入金额＋融券卖出证券数量×市价＋利息及费用）。比例越低，证券公司风险敞口越大，因此合同会设定警戒线与平仓线两档。</p>
+<p>第一个前提是比例触发。证券公司应当逐日计算，收市后比例低于约定平仓线的，触发处置条件。第二个前提是通知。监管规则要求证券公司在比例低于约定维持担保比例时，通知客户在约定期限内补交担保物；客户经证券公司认可，可以提交除可充抵保证金证券以外的其他证券、不动产、股权等依法可以担保的财产。第三个前提是期限届满未补足。三个前提是递进关系，缺一不可；跳过通知直接平仓，属于程序违规。</p>
+
+<h2>二、130% 是合同约定，不是法定硬指标</h2>
+<p>常被误认为「法定平仓线」的 130%，实际上是交易所规则与合同约定结合的产物。监管规章要求的是「逐日计算＋低于约定比例时通知补交＋未补足可处分担保物」这一套程序，具体比例由证券公司与客户在合同中约定，行业普遍采用警戒线 140% 至 150%、平仓线 130% 的做法。因此，判断某次平仓是否合规，第一步不是看 130%，而是翻合同：约定的平仓线是多少、追保期限是几个交易日、通知方式有哪些、平仓的范围与顺序如何。</p>
+<table>
+<tr><th>争点</th><th>投资者常见主张</th><th>证券公司的抗辩</th><th>裁判倾向</th></tr>
+<tr><td>比例计算</td><td>折算率被单方下调，导致虚假触发</td><td>折算率调整依合同与交易所规则，属正常风险管理</td><td>看调整是否有依据、是否按约告知；无依据调整可能被认定不当</td></tr>
+<tr><td>通知是否到位</td><td>只发了系统消息，本人没看到</td><td>合同约定的通知方式包含系统消息、短信、邮件</td><td>按约定方式发出即视为履行；约定不明时券商负更重举证责任</td></tr>
+<tr><td>追保期限</td><td>期限过短，来不及筹钱</td><td>期限由合同约定，与交易所规则一致</td><td>尊重约定；明显短于行业惯例且未提示的，可酌减投资者责任</td></tr>
+<tr><td>平仓时机</td><td>跌停期间不卖，反弹后砸盘</td><td>跌停无法成交，不构成迟延</td><td>不可归责于券商；具备条件后仍迟延的，扩大部分由券商承担</td></tr>
+<tr><td>平仓范围</td><td>超量平仓，卖掉了不必卖的证券</td><td>为覆盖全部负债一次性处置</td><td>超出清偿必要范围的，构成违约，应赔偿相应损失</td></tr>
+</table>
+
+<h2>三、损失怎么分：四类情形</h2>
+<p><strong>情形一：程序合规、损失自担。</strong>比例触发、通知到位、期限届满未补足、按约平仓，损失由投资者承担。此时投资者以「券商未提示风险」「平仓价格太低」抗辩，通常不被支持——融资融券是杠杆交易，价格波动属投资者应自行承担的市场风险。</p>
+<p><strong>情形二：未通知或通知不当。</strong>证券公司未按约定方式通知，或者通知内容未载明追保期限、追保后应达到的比例，导致投资者丧失补仓机会的，对其间扩大的损失应承担赔偿责任。举证责任上，证券公司应就「已按约定发出通知」承担举证责任，这也是实务中券商普遍对通话录音、短信回执、系统日志做长期留存的原因。</p>
+<p><strong>情形三：超范围或明显不当处置。</strong>平仓本应以清偿债务为限，若一次性卖出全部证券、或者在市场流动性充足时以明显不利于客户的方式集中抛售，超出必要限度的部分构成违约。此类案件中，投资者需就「若按合理方式处置本可减少多少损失」举证，常需借助交易数据回测或专家意见。</p>
+
+<h2>四、绕标交易：券商有没有拦截义务</h2>
+<p>「两融绕标」是指投资者通过「融券卖出—融资买入—现券还券」等组合操作，把融资款项转化为信用账户内的自有资金，用于买入非标的证券，从而规避「融资融券只能针对标的证券」的监管限制。一旦标的证券暴跌，投资者往往反过来主张券商明知绕标却放任，应共担损失。</p>
+<p>对此，人民法院案例库入库案例（某证券股份有限公司诉叶某融资融券合同纠纷案，一审案号（2018）沪0106民初29128号）的裁判要旨是：投资者参与绕标交易的目的在于规避监管限制而获利，证券公司不具有限制投资者参与绕标交易的法定拦截义务；证券公司是否承担责任，取决于其是否已履行法定或约定义务，已履行的，因规避监管导致风险扩大产生的损失由投资者自行承担。该案一审判决投资者归还融资本金、利息及费用，二审维持。</p>
+
+<h2>五、被强平后的举证清单</h2>
+<ul>
+<li>融资融券合同及全部附件、授信确认书、风险揭示书、适当性测评问卷与回访记录，用于核对平仓线、追保期限、通知方式与授权范围。</li>
+<li>触发日前后的信用账户对账单、维持担保比例逐日记录、折算率调整公告，用于核对比例计算是否准确。</li>
+<li>通知留痕：通话录音、短信与邮件记录、APP 弹窗与站内信截图、追保通知的具体内容，用于判断通知是否载明期限与目标比例。</li>
+<li>平仓成交明细：时间、价格、数量、成交对手方分布，用于判断是否存在超量处置或明显不当的集中抛售。</li>
+<li>损失计算表：以「若按合理方式处置」为假设的对比测算，说明扩大损失的金额与因果关系。</li>
+</ul>
+<div class="tip">风险提示：强平后仍有差额债务的，证券公司通常会起诉追偿本金、利息、罚息与实现债权费用。投资者若认为平仓违规，应在该案中提出抗辩或反诉，而不是另案单独起诉后消极应诉——两案分离容易导致「债务已判、赔偿未定」的被动局面。另需注意，融资融券纠纷的诉讼时效为三年，自权利人知道或应当知道权利受损之日起算。</div>
+
+<h2>六、常见问题</h2>
+<h3>130% 是法律规定的平仓线吗？</h3>
+<p>不是法定统一数字，而是合同约定与交易所规则的结合。《证券公司融资融券业务管理办法》要求证券公司逐日计算担保物价值与所欠债务的比例，低于约定的维持担保比例时通知客户补交；130% 是实践中普遍约定的平仓线。</p>
+<h3>券商没打电话通知就平仓，损失能要回来吗？</h3>
+<p>可以主张，但要看合同约定的通知方式。合同通常约定电话、短信、邮件、系统消息等多种方式，券商只要按约定方式发出即视为履行；未按约定通知导致客户失去补仓机会的，券商对扩大部分损失承担责任。</p>
+<h3>平仓后还欠钱，券商会起诉吗？</h3>
+<p>会。强制平仓只是处分担保物，平仓所得不足清偿融资本金、利息与费用的，差额部分仍属客户债务，证券公司可依融资融券合同起诉追偿，并可主张逾期利息与实现债权费用。</p>
+<h3>行情连续跌停平不掉，责任算谁的？</h3>
+<p>原则上由投资者承担。连续跌停属于市场风险，券商无法卖出不构成违约；但券商在具备卖出条件后仍迟迟不处置，导致损失扩大的，扩大部分可主张由其承担。</p>
+<h3>两融绕标亏损，能要求券商赔吗？</h3>
+<p>一般不能。人民法院案例库入库案例明确，证券公司对投资者规避监管的绕标交易不具有法定拦截义务，已履行法定与约定义务的，因规避监管扩大风险产生的损失由投资者自行承担。</p><h2>七、法条与依据核验</h2>
+<p>本文引用规范与核验情况如下：</p>
+<ul>
+<li>《证券公司融资融券业务管理办法》第二十六条（逐日计算担保物价值与债务比例、低于约定比例时通知补交担保物、客户未按期交足或到期未偿还时可处分担保物）。该条为监管规章层面的核心依据，条文表述以中国证监会现行公布文本为准。</li>
+<li>《中华人民共和国民法典》第五百零九条（按约定全面履行）、第五百七十七条（违约责任）、第五百八十四条（损失赔偿范围与可预见规则）、第五百九十一条（减损义务）。</li>
+<li>《全国法院民商事审判工作会议纪要》（法〔2019〕254号）关于金融机构适当性义务的规则，用于判断证券公司是否尽到了解客户、了解产品、告知说明与适当推荐义务。</li>
+<li>案例：某证券股份有限公司诉叶某融资融券合同纠纷案，一审（2018）沪0106民初29128号，裁判要旨为证券公司对投资者绕标交易不具有法定拦截义务，已履行法定与约定义务的损失由投资者自行承担。该案已入选人民法院案例库，本文仅引用其公开裁判要旨，未涉及当事人隐私信息。</li>
+</ul>
+<p>需说明：融资融券担保物处分的法律性质（让与担保、质押或信托占有）在学理与裁判中仍有分歧，实务中存在争议；不同法院对「平仓时机是否合理」的审查强度不一。具体案件应以合同约定与办案地法院口径为准，本文不构成对具体案件结果的承诺。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>被强平之后，先分清是市场风险还是券商违规</h3><p>通知、比例、时机三处留痕，决定亏损能不能要回来。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="jinrong-jiekuan-faxi-fuli-weiyuejin.html" class="related-card"><div class="rc-tag">Corporate &amp; M&amp;A</div><h4>金融借款合同的罚息、复利与违约金：四倍LPR不适用的边界与违约金酌减</h4></a><a href="jinrong-shidangxing-yiwu-peichang.html" class="related-card"><div class="rc-tag">Corporate &amp; Finance &bull; Suitability Duty</div><h4>金融机构适当性义务的认定标准与赔偿责任：产品风险分级、投资者分类与举证责任</h4></a><a href="baodi-gangdui-tiaokuan-xiaoli.html" class="related-card"><div class="rc-tag">Banking &amp; Finance &bull; Asset Management</div><h4>资管产品保底与刚兑条款的效力：条款无效后的损失分担与三条抗辩路径</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../corporate.html">公司股权</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "融资融券强制平仓：130%平仓线、通知义务与亏损由谁承担", "description": "维持担保比例低于约定平仓线（实践中多为130%），证券公司应通知客户在约定期限内追加担保物；客户未按期补足或到期未偿债，证券公司可按约定处分担保物。已履行通知与适当性义务的，平仓损失由投资者承担；未按约定通知、超范围平仓或平仓时机明显不当造成损失扩大的，证券公司应赔偿。本文梳理四个争点与举证清单。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/rongziquan-qiangzhi-pingcang-zeren.html"}, "datePublished": "2026-12-01", "dateModified": "2026-12-01"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "130% 是法律规定的平仓线吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不是法定统一数字，而是合同约定与交易所规则的结合。《证券公司融资融券业务管理办法》要求证券公司逐日计算担保物价值与所欠债务的比例，低于约定的维持担保比例时通知客户补交；130% 是实践中普遍约定的平仓线。"
+}
+},
+{
+"@type": "Question",
+"name": "券商没打电话通知就平仓，损失能要回来吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以主张，但要看合同约定的通知方式。合同通常约定电话、短信、邮件、系统消息等多种方式，券商只要按约定方式发出即视为履行；未按约定通知导致客户失去补仓机会的，券商对扩大部分损失承担责任。"
+}
+},
+{
+"@type": "Question",
+"name": "平仓后还欠钱，券商会起诉吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "会。强制平仓只是处分担保物，平仓所得不足清偿融资本金、利息与费用的，差额部分仍属客户债务，证券公司可依融资融券合同起诉追偿，并可主张逾期利息与实现债权费用。"
+}
+},
+{
+"@type": "Question",
+"name": "行情连续跌停平不掉，责任算谁的？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "原则上由投资者承担。连续跌停属于市场风险，券商无法卖出不构成违约；但券商在具备卖出条件后仍迟迟不处置，导致损失扩大的，扩大部分可主张由其承担。"
+}
+},
+{
+"@type": "Question",
+"name": "两融绕标亏损，能要求券商赔吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "一般不能。人民法院案例库入库案例明确，证券公司对投资者规避监管的绕标交易不具有法定拦截义务，已履行法定与约定义务的，因规避监管扩大风险产生的损失由投资者自行承担。"
+}
+}
+]
+}
+</script>
+</body></html>

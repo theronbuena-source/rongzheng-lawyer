@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="FOB、CIF、CFR 都是装运港交货术语，风险均在货物装上船时转移给买方，区别只在谁支付主运费、谁办理保险。风险转移不等于责任转移：装船后发生的货损，仍要区分承运人责任、保险人责任与买卖双方责任三层。本文用一张责任矩阵说明三个术语的费用划分、保险义务与索赔对象，并列出五个高频误区。">
+<meta name="keywords" content="FOB CIF CFR 区别,国际贸易术语,Incoterms2020,风险转移,装运港交货,保险义务,货损索赔对象">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/fob-cif-cfr-fengxian-feiyong-huafen.html" />
+<title>FOB、CIF、CFR 三个贸易术语的风险与费用分界：装船前后的责任归属与索赔对象</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../maritime.html">海事海商</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../maritime.html">海事海商</a> &rsaquo; FOB·CIF·CFR 责任分界</div><div class="cat">Maritime • Trade Terms</div><h1>FOB、CIF、CFR 三个贸易术语的风险与费用分界：装船前后的责任归属与索赔对象</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年11月</div></header>
+<article class="article-body">
+
+<p><strong>结论先行：</strong>FOB、CIF、CFR 同属装运港交货术语，三者的风险转移时点完全相同——货物在装运港装上船时，风险由卖方转移给买方（Incoterms 2020 已删除「越过船舷」的表述，统一为「置于船上」）。三者的区别只在两项义务的分配：谁支付从装运港到目的港的主运费、谁办理货物运输保险。FOB 由买方订舱付运费并自行投保；CFR 由卖方支付主运费、买方投保；CIF 由卖方支付主运费并投保最低险别。费用划分点不等于风险转移点，也不等于索赔对象的确定点——装船后发生货损，仍应按「承运人责任、保险人责任、买卖双方责任」三层依次判断。</p>
+<p>实务中的失误，多半不是记错术语，而是把三件事混成一件：以为谁付运费谁承担途中风险、以为 CIF 下卖方买了保险就要赔付、以为风险转移后买方就再也找不到卖方。以下按共同点、差异点、索赔路径、常见误区四条线说明。</p>
+
+<h2>一、三个术语的共同点：装运港交货，装上船即转移风险</h2>
+<p>三个术语的交货地点都在装运港船上，卖方完成交货的标志是把货物装到买方指定或卖方安排的船上。Incoterms 2010 起已取消「船舷」这一虚拟界线，改用「货物置于船上」（on board）作为风险转移的节点，原因是集装箱运输下货物往往先堆存于码头再统一装船，船舷标准难以适用。</p>
+<p>这一共同点带来两个直接后果。第一，装船前的风险由卖方承担，包括内陆运输、仓储、码头堆存期间发生的货损；装船后由买方承担，包括海上运输途中的灭失、损坏与迟延。第二，风险转移与实际交付提单、转移所有权的时点并不一致。提单在装船后签发，往往晚于风险转移；所有权转移则依合同约定与准据法判断，可能更晚。因此在途货物发生货损时，「谁承担风险」与「谁持有提单」可能指向不同的人，这正是保险利益判断的难点。</p>
+
+<h2>二、区别只有两项：主运费与保险</h2>
+<p>把三个术语排在一起看，差异一目了然。出口清关、装船费用、装船前的检验与包装，三者均由卖方负责；进口清关与目的地卸货后的费用，三者均由买方负责。真正变化的只有中间两栏。</p>
+<table>
+<tr><th>项目</th><th>FOB</th><th>CFR</th><th>CIF</th></tr>
+<tr><td>交货地点</td><td>装运港船上</td><td>装运港船上</td><td>装运港船上</td></tr>
+<tr><td>风险转移</td><td>装上船时</td><td>装上船时</td><td>装上船时</td></tr>
+<tr><td>主运费（至目的港）</td><td>买方</td><td>卖方</td><td>卖方</td></tr>
+<tr><td>运输保险</td><td>买方（无投保义务约束卖方）</td><td>买方</td><td>卖方投保最低险别，保额一般为合同价 110%</td></tr>
+<tr><td>出口清关</td><td>卖方</td><td>卖方</td><td>卖方</td></tr>
+<tr><td>进口清关与关税</td><td>买方</td><td>买方</td><td>买方</td></tr>
+<tr><td>装船后货损的主要索赔对象</td><td>买方向承运人、保险人索赔</td><td>买方向承运人、保险人索赔</td><td>买方向承运人、保险人索赔，特定情形可向卖方主张</td></tr>
+</table>
+<p>表格里最容易被误读的是最后一行。CIF 下卖方虽然买了保险，但保险是代买方投保、保障买方利益，索赔主体仍是买方；卖方并不因此成为货损的赔偿责任人。反过来，FOB 下卖方虽不负责运输与保险，但如果其交付的货物本身在装船时已存在内在缺陷，或者包装不符合约定导致运输途中损坏，买方仍可依买卖合同向卖方主张质量责任——这是「风险转移」无法切断的卖方责任。</p>
+
+<h2>三、货损发生后找谁赔：三层判断</h2>
+<p><strong>第一层，看承运人。</strong>货物在承运人责任期间发生灭失或损坏，收货人可依提单向承运人索赔。承运人的责任期间、免责事由与单位责任限制，依《海商法》海上货物运输合同一章确定；2025 年修订的《海商法》自 2026 年 5 月 1 日起施行，免责事由、单位限额等条号有调整，起诉时应按行为发生时施行的文本主张。索赔时需注意货损通知期限与一年诉讼时效。</p>
+<p><strong>第二层，看保险人。</strong>投保人可就承保风险造成的损失向保险人索赔。这里的关键是保险利益与险别范围：投保最低险别时，仅覆盖主要风险造成的全损与部分损失，对于偷窃、淡水雨淋、包装不当等附加风险不予赔付；买方需要更宽保障，应在合同中约定更高的险别或者自行加保。索赔时须提交保单、提单、商业发票、检验报告与索赔清单。</p>
+<p><strong>第三层，看买卖合同的相对方。</strong>能向卖方主张的情形主要有四种：货损发生在装船前、货物在装船时已存在内在缺陷或包装不当、卖方未按约定投保或投保金额不足、卖方交付的单证不符导致买方无法提货或无法索赔。这四种情形都不属于「风险转移后买方自担」的范围，而是卖方自身义务的违反。</p>
+<div class="tip">风险提示：三个术语的风险转移以「装上船」为界，但装船时点由谁举证，常成为争议焦点。卖方应保存装船通知、大副收据、码头理货报告与装船照片；买方应保存提单签发日期与清洁批注情况。承运人签发清洁提单，通常可作为装船时货物表面状况良好的初步证据，但允许承运人以相反证据推翻。</div>
+
+<h2>四、提单与贸易术语相互独立</h2>
+<p>贸易术语约束的是买卖双方，提单约束的是托运人、承运人与收货人，两套关系不能互相替代。常见误解是「FOB 下我是买方，所以我是托运人，可以要求承运人按我的指示放货」。实际上，FOB 下的托运人可能是卖方（实际交付货物的人），也可能是买方（与承运人订约的人），身份识别要依提单记载与订舱事实判断，不能仅凭贸易术语推定。</p>
+<p>同理，CIF 下卖方虽然安排运输，但运输合同的托运人是卖方、收货人是买方，提单流转到买方后，买方取得对承运人的提货请求权与索赔权。若承运人无单放货，索赔主体是合法持有提单的人；若提单已流转至买方，卖方通常不再享有该请求权，只能依买卖合同主张货款。</p>
+
+<h2>五、五个高频误区</h2>
+<ul>
+<li>误区一：把「费用划分点」当成「风险转移点」。CFR、CIF 下卖方付运费到目的港，但风险在装运港就转移了，途中货损不由卖方承担。</li>
+<li>误区二：认为 CIF 下卖方必须投保一切险。Incoterms 2020 只要求最低险别，需要一切险应明确约定并相应调整价格。</li>
+<li>误区三：CFR 下买方忘记投保，事后要求卖方分担损失。风险已转移，保险义务在买方，该主张难以成立。</li>
+<li>误区四：集装箱货物套用 FOB。集装箱货物在堆场交接，卖方难以控制装船，建议改用 FCA，避免风险转移时点争议。</li>
+<li>误区五：术语约定与信用证条款冲突。信用证要求提交保险单而合同约定 FOB 的，卖方将陷入「不投保则单证不符、投保则超合同义务」的两难，签约时就应保持术语、信用证与单证要求三者一致。</li>
+</ul>
+
+<h2>六、常见问题</h2>
+<h3>三个术语的风险转移时点一样吗？</h3>
+<p>一样。FOB、CIF、CFR 都是装运港交货，风险均在货物于装运港装上船时由卖方转移给买方，与谁付运费、谁买保险无关。这是三者最容易被忽视的共同点。</p>
+<h3>CIF 下卖方投保，货损该找卖方赔吗？</h3>
+<p>原则上不找卖方。CIF 下卖方仅有投保义务，投保的是买方利益，索赔对象是保险人；除非货损发生在装船前、或卖方未按约定投保、或投保金额不足以覆盖损失。</p>
+<h3>CIF 的保险要保多少、保什么险别？</h3>
+<p>Incoterms 2020 要求卖方投保最低险别（通常为协会货物条款 C 款或类似条款），保险金额一般为合同价格的 110%，并覆盖合同约定的全程运输。买方需要更高险别应另行约定并承担费用。</p>
+<h3>CFR 下买方忘了买保险，货损谁承担？</h3>
+<p>买方承担。CFR 下风险自装船时转移，保险义务在买方。买方未投保即自担风险，不能反过来要求卖方赔偿；卖方仅在其未履行交货或单证义务时承担责任。</p>
+<h3>集装箱货物为什么不宜用 FOB？</h3>
+<p>因为集装箱货物通常在集装箱堆场交接，而非直接装上船，卖方难以控制装船环节，风险转移时点模糊。Incoterms 2020 建议集装箱货物采用 FCA，由卖方在指定地点交付给承运人即完成交货。</p><h2>七、法条与依据核验</h2>
+<p>本文引用规范与核验情况如下：</p>
+<ul>
+<li>国际商会《国际贸易术语解释通则 2020》（Incoterms 2020）：FOB、CFR、CIF 的交货地点、风险转移、费用划分与保险义务。上述内容为国际商会规则，非我国法律，当事人约定适用方产生约束力；本文所述「风险于货物置于船上时转移」系 2010 年版起的统一表述。</li>
+<li>《中华人民共和国民法典》第六百零四条（风险负担的一般规则：交付主义）、第六百零七条（需要运输的标的物交付第一承运人后风险由买受人承担）、第六百零八条（在途货物的风险负担）、第六百一十五条至第六百一十七条（质量要求与瑕疵担保）。</li>
+<li>《中华人民共和国海商法》海上货物运输合同一章关于承运人责任期间、免责事由、货物灭失损坏的通知与诉讼时效的规定。2025 年修订的《海商法》自 2026 年 5 月 1 日起施行，条号有调整（免责事由、单位责任限制、货损通知等），本文未逐一标注具体条号，起诉时应按行为发生时施行的文本核对。</li>
+<li>《中华人民共和国保险法》第十二条（保险利益）、第十六条（如实告知义务）、第二十二条至第二十五条（索赔与核赔程序）。</li>
+</ul>
+<p>需说明：贸易术语的选择与信用证条款、运输合同、保险合同之间的衔接，在实务中常有冲突，处理结果取决于合同解释与准据法，存在争议；《海商法》2025 年修订后新旧法适用的衔接问题，最高人民法院相关司法解释尚未全部出台，具体案件应以现行有效文本与办案地法院口径为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>货在海上坏了，先看术语，再看提单，最后看保单</h3><p>风险转移时点、运费与保险义务，三句话决定找谁赔。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="fob-tuoyunren-shibie-tidan.html" class="related-card"><div class="rc-tag">Maritime &bull; Bill of Lading</div><h4>FOB出口中的托运人识别：缔约托运人与实际托运人的区分及提单签发请求权</h4></a><a href="qingjie-tidan-pizhu-yu-baohan.html" class="related-card"><div class="rc-tag">Maritime • Bill of Lading</div><h4>清洁提单与托运人保函：承运人批注的效力、保函能否对抗收货人</h4></a><a href="guoji-maoyi-xinyongzheng.html" class="related-card"><div class="rc-tag">Maritime &bull; Letter of Credit</div><h4>信用证拒付的应对：UCP600严格相符原则与信用证欺诈例外</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../maritime.html">海事海商</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FOB、CIF、CFR 三个贸易术语的风险与费用分界：装船前后的责任归属与索赔对象", "description": "FOB、CIF、CFR 都是装运港交货术语，风险均在货物装上船时转移给买方，区别只在谁支付主运费、谁办理保险。风险转移不等于责任转移：装船后发生的货损，仍要区分承运人责任、保险人责任与买卖双方责任三层。本文用一张责任矩阵说明三个术语的费用划分、保险义务与索赔对象，并列出五个高频误区。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/fob-cif-cfr-fengxian-feiyong-huafen.html"}, "datePublished": "2026-12-01", "dateModified": "2026-12-01"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "三个术语的风险转移时点一样吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "一样。FOB、CIF、CFR 都是装运港交货，风险均在货物于装运港装上船时由卖方转移给买方，与谁付运费、谁买保险无关。这是三者最容易被忽视的共同点。"
+}
+},
+{
+"@type": "Question",
+"name": "CIF 下卖方投保，货损该找卖方赔吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "原则上不找卖方。CIF 下卖方仅有投保义务，投保的是买方利益，索赔对象是保险人；除非货损发生在装船前、或卖方未按约定投保、或投保金额不足以覆盖损失。"
+}
+},
+{
+"@type": "Question",
+"name": "CIF 的保险要保多少、保什么险别？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Incoterms 2020 要求卖方投保最低险别（通常为协会货物条款 C 款或类似条款），保险金额一般为合同价格的 110%，并覆盖合同约定的全程运输。买方需要更高险别应另行约定并承担费用。"
+}
+},
+{
+"@type": "Question",
+"name": "CFR 下买方忘了买保险，货损谁承担？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "买方承担。CFR 下风险自装船时转移，保险义务在买方。买方未投保即自担风险，不能反过来要求卖方赔偿；卖方仅在其未履行交货或单证义务时承担责任。"
+}
+},
+{
+"@type": "Question",
+"name": "集装箱货物为什么不宜用 FOB？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "因为集装箱货物通常在集装箱堆场交接，而非直接装上船，卖方难以控制装船环节，风险转移时点模糊。Incoterms 2020 建议集装箱货物采用 FCA，由卖方在指定地点交付给承运人即完成交货。"
+}
+}
+]
+}
+</script>
+</body></html>
