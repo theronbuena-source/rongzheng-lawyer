@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="承租人在租期内单方搬离，不产生「通知即解除」的效果。除合同约定或《民法典》第五百六十三条法定情形外，提前退租构成违约，出租人可以请求继续履行，也可以解除合同并请求赔偿损失。押金只能抵扣欠租、损坏赔偿等实际损失，不能直接等同于违约金；空置期损失属可得利益，受可预见规则与减损义务双重限制。本文梳理三种终止路径、押金结算顺序、空置期损失算法与违约金调减的举证要点。">
+<meta name="keywords" content="提前退租,押金能否没收,空置期损失,违约金过高调减,民法典第五百八十五条,减损义务,房屋租赁合同解除">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/chengzuren-tiqian-tuizu-zeren.html" />
+<title>承租人提前退租的违约责任：押金能否没收、空置期损失怎么算、违约金过高如何调减</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../construction.html">建设工程</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../construction.html">建设工程与房地产</a> &rsaquo; 承租人提前退租的责任</div><div class="cat">Construction & Real Estate • Lease Termination</div><h1>承租人提前退租的违约责任：押金能否没收、空置期损失怎么算、违约金过高如何调减</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<p><strong>结论先行：</strong>承租人在租期内单方搬离，不产生「通知即解除」的效果。除合同约定解除条件成就或出现《民法典》第五百六十三条规定的法定情形外，提前退租构成违约，出租人可以请求继续履行，也可以解除合同并请求赔偿损失（第五百七十七条、第五百六十五条）。押金不是「违约金预备款」，出租人只能就欠付租金、房屋损坏、逾期腾退等实际损失从中抵扣，并负举证责任；约定「提前退租押金不退」的条款，若实际具有违约金性质且过分高于损失，承租人可依第五百八十五条第二款请求调减。空置期损失属于可得利益，受第五百八十四条可预见规则与第五百九十一条减损义务双重限制，出租人坐视房屋空置、拒绝配合交接的，扩大部分的损失不予支持。</p>
+
+
+<h2>一、提前退租在法律上是什么：违约，而不是解除</h2>
+<p>租赁合同是出租人将租赁物交付承租人使用、收益，承租人支付租金的合同（第七百零三条）。租期内的使用收益是承租人的主要权利，按期支付租金是其主要义务。承租人提前搬离，本质是「不再继续履行」，属于债务不履行，而不是行使解除权。</p>
+<p>承租人想合法退出，只有三条路径。<strong>第一，约定解除。</strong>合同约定「提前三十日书面通知即可退租」或约定了解除条件的，条件成就时通知到达即解除（第五百六十二条第二款、第五百六十五条）。<strong>第二，法定解除。</strong>因不可抗力致使不能实现合同目的、出租人迟延交付或交付的房屋不符合约定用途致使不能实现合同目的、租赁物危及承租人安全或健康等情形（第五百六十三条、第七百三十一条），承租人可以解除。<strong>第三，协商解除。</strong>双方就退租时间、押金与补偿达成一致，形成新的合意。</p>
+<p>三条路径之外的单方搬离，法律效果是：合同并未终止，租金继续计算至出租人解除或双方合意终止之日；出租人可选择要求继续履行，也可以依第五百六十三条第一款第四项（迟延履行债务或有其他违约行为致使不能实现合同目的）或合同约定解除，并请求赔偿损失。</p>
+<div class="tip">风险提示：不少承租人搬离后发一条「房子我不要了，押金你留着」的微信，就认为两清。这在法律上既不是解除通知（无解除权），也不构成有效的债务清偿协议。出租人未作回应时，租金仍在累计；出租人以行为接受（如收回钥匙、另行出租）时，才可能被认定为合意解除，但解除时间与责任范围仍需另行确定。</div>
+
+<h2>二、押金不是违约金：能扣什么、谁举证</h2>
+<p>我国法律没有对「押金」作专门规定，实务中按履约担保处理：交付押金的目的，是担保承租人履行租金支付、房屋保管与期满返还义务。因此押金的处置逻辑是「先算账、后抵扣」，而不是「违约即没收」。</p>
+<table>
+<tr><th>可抵扣项目</th><th>举证要点</th><th>常见争议</th></tr>
+<tr><td>欠付租金、物业费、水电燃气费</td><td>合同、账单、缴费记录、催告函</td><td>押金抵租后是否还计违约金</td></tr>
+<tr><td>房屋及附属设施损坏的修复费用</td><td>入住与退租时的交接单、照片视频、维修发票</td><td>自然损耗与人为损坏的区分（第七百一十条）</td></tr>
+<tr><td>逾期腾退期间的占用使用费</td><td>返还时间证据、催告记录</td><td>占用费标准能否高于租金</td></tr>
+<tr><td>约定的违约金</td><td>合同条款、实际损失证据</td><td>条款性质是违约金还是「押金不退」的特别约定</td></tr>
+<tr><td>欠缴的违约金、滞纳金</td><td>合同依据与计算过程</td><td>与违约金重复计算</td></tr>
+</table>
+<p>抵扣的顺序建议为：费用类欠款（水电物业）——租金——损坏赔偿——违约金——余额退还。这一顺序并非法定，但符合「先填补实际损失、后承担违约责任」的逻辑，也便于在诉讼中说明计算过程。</p>
+<p>举证责任分配上，出租人主张从押金中扣除的，应就扣除项目及金额举证；承租人主张押金应予全额退还的，应就房屋返还状态举证。交接单是最关键的一份证据——入住时的房屋状况表、家电清单、读表照片，直接决定退租时能否证明「损坏由承租人造成」。</p>
+
+<h2>三、空置期损失：可得利益、可预见规则与减损义务</h2>
+<p>出租人最关心的「房子空了几个月，租金谁承担」，法律上的定位是可得利益损失。依第五百八十四条，损失赔偿额应当相当于因违约造成的损失，包括合同履行后可以获得的利益，但不得超过违约方订立合同时预见到或应当预见到的损失。租金标准写进合同，剩余租期可计算，预见性通常不成问题；真正的限制在第五百九十一条。</p>
+<p>第五百九十一条要求守约方采取适当措施防止损失扩大，未采取致使损失扩大的，不得就扩大部分请求赔偿；因防止损失扩大支出的合理费用，由违约方负担。落到租赁场景，出租人的义务是三件事：及时收回房屋、及时挂牌另行招租、保留招租过程的证据。空置期一般以「合理寻租期」为限，实务中常参照当地同类房屋的平均成交周期，并结合季节因素（如毕业季、春节前后）判断。</p>
+<p>计算上还有两处必须扣减。<strong>一是已节省的成本。</strong>房屋未出租期间，出租人省去了本应支出的物业费、供暖费、经纪佣金、房屋维护费用等，这部分属于「因违约而节省」的利益，应从损失中扣除。<strong>二是新租约的收益。</strong>若空置期后以更高租金另行出租，超出部分是否抵扣存在争议，多数观点认为应在可得利益范围内作相应扣减，避免守约方因违约获利。</p>
+
+<h2>四、违约金过高：百分之三十参照线与司法调减</h2>
+<p>合同常约定「提前退租支付两个月租金作为违约金」。此类条款属于第五百八十五条第一款的违约金约定。依该条第二款，约定违约金过分高于造成的损失的，人民法院或仲裁机构可以根据当事人请求予以适当减少。</p>
+<p>「过分高于」的判断标准，依《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》第六十五条，以第五百八十四条规定的损失为基础，兼顾合同履行情况、当事人过错程度、预期利益等因素衡量；约定违约金超过造成损失百分之三十的，一般可以认定为「过分高于造成的损失」。这一条是双向的：出租人应举证实际损失以支撑违约金，承租人应举证损失较小以请求调减。</p>
+
+
+<h2>五、常见问题</h2>
+<h3>承租人发微信说「不租了」，合同当天就解除了吗？</h3>
+<p>不是。《民法典》第五百六十五条要求解除通知到达对方时才发生解除效力，但前提是通知人享有解除权。承租人无法定或约定解除权而单方通知，只是违约的意思表示，不产生解除效果。</p>
+<h3>押金可以直接当成违约金不退吗？</h3>
+<p>不能直接等同。押金在法律上无专门规定，实务按履约担保处理，出租人只能就欠租、损坏赔偿、逾期腾退等实际损失从中抵扣并举证。约定「提前退租押金不退」若实为违约金且过分高于损失，承租人可请求调减。</p>
+<h3>空置期损失能要到剩余全部租期的租金吗？</h3>
+<p>通常不能。剩余租金属可得利益，受《民法典》第五百八十四条可预见规则与第五百九十一条减损义务限制。出租人应及时另行招租，空置期一般以合理寻租期为限，并扣减已节省的成本。</p>
+<h3>承租人走了，房东能不能拒绝收钥匙、就让房子空着？</h3>
+<p>不建议。拒绝受领并放任空置，违反第五百九十一条的减损义务，扩大部分的损失难以获赔。正确做法是书面催告交接、留存房屋状况证据、同步挂牌出租并记录招租过程。</p>
+<h3>违约金约定「两个月租金」，法院会调低吗？</h3>
+<p>要看与实际损失的比例。依《民法典合同编通则解释》第六十五条，约定违约金超过造成损失百分之三十的，一般可认定「过分高于损失」。出租人应举证空置期、重新招租费用、欠租等实际损失。</p><h2>六、法条与依据核验</h2>
+<p>本文引用的规范与核验情况如下，供对照查证：</p>
+<ul>
+<li>《中华人民共和国民法典》第七百零三条（租赁合同定义）、第七百零四条（合同内容）、第七百零七条（六个月以上应采书面形式）、第七百一十条（正常损耗不赔）、第七百一十一条（未按约定方法使用致损可解除并赔偿）、第七百二十二条（欠租催告后解除）、第七百三十条（不定期租赁随时解除）、第七百三十一条（租赁物危及安全健康可解除）、第七百三十三条（期满返还及返还状态）、第五百六十二条（约定解除）、第五百六十三条（法定解除五种情形）、第五百六十五条（解除通知到达生效、起诉状副本送达解除）、第五百六十六条（解除后果）、第五百七十七条（违约责任）、第五百八十四条（损失赔偿与可预见规则）、第五百八十五条（违约金及调减）、第五百九十一条（减损义务）。上述条文已按民法典正式文本逐条比对。</li>
+<li>《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则若干问题的解释》（法释〔2023〕13号）第六十五条（违约金过高的衡量因素与百分之三十参照）。该条为现行有效文本，具体表述以最高人民法院公布的正式文本为准。</li>
+<li>本文未引用具体案例。空置期「合理寻租期」的认定、新租约超额租金是否抵扣、押金条款的性质认定，各地裁判尺度不完全一致，实务中存在争议。</li>
+</ul>
+<p>需要说明的是：押金在我国缺乏专门立法，其性质（担保、违约金预备、附条件返还）在学理与裁判中仍有分歧；本文按主流实务口径处理，具体案件应以合同约定与办案地法院的裁判倾向为准，本文不作为对具体案件结果的承诺。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>房客提前搬走，房东能扣多少、能要多少</h3><p>押金、空置期损失、违约金三笔账，算法各不相同，不能混在一起算。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="zulin-zhuangxiu-kuojian-feiyong-chuli.html" class="related-card"><div class="rc-tag">Construction &amp; Real Estate &bull; Leasehold Improvement</div><h4>房屋租赁中的装饰装修与扩建费用：合同无效、解除、届满三种结局的处理规则</h4></a><a href="youxian-chengzuquan-shijian.html" class="related-card"><div class="rc-tag">Real Estate &bull; Lease Renewal</div><h4>承租人优先承租权的适用条件与救济：同等条件、通知义务与赔偿范围</h4></a><a href="maimai-bupo-zulin-liwai.html" class="related-card"><div class="rc-tag">Construction &amp; Real Estate &bull; Lease Survives Sale</div><h4>「买卖不破租赁」的适用条件与例外：租赁在先、占有在先与抵押权、查封的时点判断</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../construction.html">建设工程</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "承租人提前退租的违约责任：押金能否没收、空置期损失怎么算、违约金过高如何调减", "description": "承租人在租期内单方搬离，不产生「通知即解除」的效果。除合同约定或《民法典》第五百六十三条法定情形外，提前退租构成违约，出租人可以请求继续履行，也可以解除合同并请求赔偿损失。押金只能抵扣欠租、损坏赔偿等实际损失，不能直接等同于违约金；空置期损失属可得利益，受可预见规则与减损义务双重限制。本文梳理三种终止路径、押金结算顺序、空置期损失算法与违约金调减的举证要点。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/chengzuren-tiqian-tuizu-zeren.html"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "承租人发微信说「不租了」，合同当天就解除了吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不是。《民法典》第五百六十五条要求解除通知到达对方时才发生解除效力，但前提是通知人享有解除权。承租人无法定或约定解除权而单方通知，只是违约的意思表示，不产生解除效果。"
+}
+},
+{
+"@type": "Question",
+"name": "押金可以直接当成违约金不退吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不能直接等同。押金在法律上无专门规定，实务按履约担保处理，出租人只能就欠租、损坏赔偿、逾期腾退等实际损失从中抵扣并举证。约定「提前退租押金不退」若实为违约金且过分高于损失，承租人可请求调减。"
+}
+},
+{
+"@type": "Question",
+"name": "空置期损失能要到剩余全部租期的租金吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "通常不能。剩余租金属可得利益，受《民法典》第五百八十四条可预见规则与第五百九十一条减损义务限制。出租人应及时另行招租，空置期一般以合理寻租期为限，并扣减已节省的成本。"
+}
+},
+{
+"@type": "Question",
+"name": "承租人走了，房东能不能拒绝收钥匙、就让房子空着？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不建议。拒绝受领并放任空置，违反第五百九十一条的减损义务，扩大部分的损失难以获赔。正确做法是书面催告交接、留存房屋状况证据、同步挂牌出租并记录招租过程。"
+}
+},
+{
+"@type": "Question",
+"name": "违约金约定「两个月租金」，法院会调低吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "要看与实际损失的比例。依《民法典合同编通则解释》第六十五条，约定违约金超过造成损失百分之三十的，一般可认定「过分高于损失」。出租人应举证空置期、重新招租费用、欠租等实际损失。"
+}
+}
+]
+}
+</script>
+</body></html>
