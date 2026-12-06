@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="人民法院强制执行股东股权时，应当通知公司及全体股东，其他股东在同等条件下有优先购买权；自法院通知之日起满二十日不行使的，视为放弃（《公司法》第八十五条）。股权处置依次经过冻结、评估、拍卖、成交与变更登记五个环节，认缴未实缴的股权、出资不实的股权在评估与责任承继上均有特殊规则。">
+<meta name="keywords" content="股权冻结,股权拍卖,优先购买权,公司法第八十五条,股权评估,流拍,以物抵债,股东资格确认,强制执行">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/guquan-dongjie-qiangzhi-zhixing.html" />
+<title>有限责任公司股权的冻结与强制拍卖：评估、优先购买权与流拍后的处理</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../civil.html">民商事诉讼</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../civil.html">民商事诉讼与执行</a> &rsaquo; 股权冻结与拍卖</div><div class="cat">Civil Litigation &bull; Enforcement of Equity</div><h1>有限责任公司股权的冻结与强制拍卖：评估、优先购买权与流拍后的处理</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<p><strong>结论先行：</strong>有限责任公司的股权是执行程序中最常见的“可变价财产”之一，处置链条固定为<strong>冻结、评估、拍卖（或变卖、抵债）、成交确认、变更登记</strong>五步。三条硬规则先记住：其一，法院强制执行股东股权时，应当通知公司及全体股东，其他股东在<strong>同等条件下有优先购买权</strong>，自法院通知之日起满<strong>二十日</strong>不行使的视为放弃（《公司法》第八十五条，2024年7月1日施行的修订后条文）；其二，冻结限制的是处分权，效力及于股权本身及其<strong>股息、红利等孳息</strong>；其三，认缴未实缴的股权可以处置，但受让人承继缴纳出资义务，受让人未按期足额缴纳的，转让人对未缴部分承担<strong>补充责任</strong>（《公司法》第八十八条第一款）。此外，新修订的《公司法》第八十四条把对外转让的通知义务改为“通知其他股东、三十日内未答复视为放弃”，与强制执行中的“二十日”形成两套期间，不可混用。</p>
+
+<h2>一、冻结：冻什么、冻多久、能不能续</h2>
+<p>冻结的对象不是“股东身份”，而是股权这一财产权。执行法院通常向公司登记机关送达协助执行通知书，同时在<strong>国家企业信用信息公示系统</strong>公示股权冻结信息；对未上市股份公司，还会向公司送达冻结裁定，要求其不得办理股东名册变更。</p>
+<p>冻结的效力有三层：禁止转让、出质等处分行为；禁止公司办理变更登记与股东名册变更；效力及于股权产生的孳息。但冻结<strong>不当然限制</strong>公司的正常经营决策，公司仍可召开股东会、董事会。问题出在“足以影响股权价值的行为”上——增资稀释、减资退出、突击分配利润，都可能被认定为规避执行，申请执行人可提出执行异议或另行主张。</p>
+<p>冻结期限方面，冻结股权等财产权属于“冻结其他财产权”，期限为三年，期满可续行冻结；续冻应在期限届满前办理，逾期未续的冻结自动解除，重新冻结将丧失原有的顺位利益。</p>
+<div class="tip"><strong>实务要点：</strong>同一股权被多家法院冻结时，处置权原则上由<strong>首封法院</strong>行使，轮候查封自首封解除时才发生效力。申请执行人应尽早查询公示信息，确认是否存在在先冻结，避免“赢了官司、排在队尾”。</div>
+
+<h2>二、评估：净资产法之外，还要扣减未缴出资</h2>
+<p>股权评估常见三种方法：资产基础法、收益法、市场法。有限责任公司缺乏活跃交易市场，争议最大的是<strong>资产基础法下的资产重估</strong>——土地、房产、知识产权按账面值还是评估值计入，直接决定股权价值。</p>
+<table>
+<tr><th>评估方法</th><th>适用情形</th><th>主要争点</th><th>常见抗辩</th></tr>
+<tr><td>资产基础法</td><td>重资产公司、持股平台、亏损企业</td><td>资产重估口径、负债完整性、关联方往来</td><td>无形资产未入账、隐性负债未扣除</td></tr>
+<tr><td>收益法</td><td>持续盈利、现金流可预测的企业</td><td>折现率、增长率、预测期</td><td>预测过于乐观、未考虑行业周期</td></tr>
+<tr><td>市场法</td><td>存在可比股权交易</td><td>可比性调整、流动性折价</td><td>可比案例不具可比性</td></tr>
+</table>
+<p>两个特殊扣减不能漏：一是<strong>认缴未实缴的出资</strong>，受让人取得股权即承继缴纳义务，评估值应扣减该负债；二是<strong>出资不实</strong>的部分，若原股东非货币出资显著低于认缴额，受让人知情时与原股东在出资不足范围内承担连带责任（《公司法》第八十八条第二款），评估时同样应作扣减。</p>
+<p>评估报告作出后，当事人可在异议期内提出书面异议，要求评估机构说明或补正；对评估方法、参数有实质异议的，可申请重新评估。仅对结论高低不满、不指出方法与参数问题的异议，通常不被采纳。</p>
+
+<h2>三、拍卖与优先购买权：二十日是硬期限</h2>
+<p>股权拍卖的公告应载明优先购买权主体的范围与行使方式。其他股东行使优先购买权，须以<strong>同一价格、同一付款方式与期限</strong>参与，不能以“我愿意按评估价买”对抗更高的成交价。多个股东主张优先购买时，协商确定购买比例，协商不成的按转让时各自出资比例分配。</p>
+<p>期间的计算要注意起算点：二十日自<strong>法院通知之日</strong>起算，而非公告之日、拍卖之日。通知应送达公司及其他全体股东；因股东下落不明而公告送达的，公告期满视为送达，期间自期满之日起算。</p>
+<p>优先购买权受侵害的救济路径存在分歧：一种观点认为拍卖本身不因此无效，受侵害股东只能向有过错方主张赔偿；另一种观点认为应撤销拍卖、重新处置。<strong>实务中存在争议</strong>，多数法院倾向于维护拍卖形成的交易秩序，对撤销持谨慎态度。</p>
+
+<h2>四、成交、变更登记与股东资格的取得</h2>
+<p>拍卖成交后，法院出具成交裁定书，买受人交付价款，法院向登记机关送达协助执行通知书办理变更登记。股东资格的取得时点，依《公司法》第八十六条，受让人<strong>自记载于股东名册时</strong>起可以向公司主张行使股东权利；登记机关的变更登记具有对抗效力，未办理不得对抗善意相对人。</p>
+<p>买受人需注意三点：章程可能对股权转让设有特别限制，其能否对抗司法拍卖<strong>实务中存在争议</strong>，多数观点认为章程不能实质剥夺法院的处置权；原股东未全面履行出资义务的，买受人可能被追加为被执行人，在未出资范围内担责；公司未披露的对外担保、诉讼与欠税，应在竞买前通过尽调排查。</p>
+<div class="tip"><strong>实务要点：</strong>竞买前的尽调清单至少包括：公司章程与股东会决议、验资与出资凭证、近三年财务报表、对外担保与诉讼查询、税务欠缴情况、股权是否存在代持或让与担保。代持情形下，名义股东的债权人申请执行该股权时，实际出资人能否排除执行，需依《公司法解释（三）》及执行异议之诉规则单独判断。</div>
+
+<h2>五、流拍、抵债与再次拍卖</h2>
+<p>第一次拍卖无人应买的，可以降价再次拍卖；每次降低的保留价幅度受司法解释限制（一般不超过前次保留价的百分之二十）。仍无人应买时，申请执行人或其他执行债权人可以申请以该次拍卖的保留价<strong>以物抵债</strong>；不接受抵债且无法变卖的，法院可以解除查封、冻结，将财产退还被执行人，但可以再次启动处置。</p>
+<p>以物抵债涉及抵债价格（以保留价为准，不足清偿部分继续执行）、差价补交与税费负担（股权转让的印花税、原股东的所得税通常由法定纳税义务人承担，不得概括转由买受人承担）三个问题。</p>
+
+<h2>六、常见问题</h2>
+<h3>法院拍卖股权，其他股东有优先购买权吗？</h3>
+<p>有。人民法院强制执行股东股权时应通知公司及全体股东，其他股东在同等条件下有优先购买权；自法院通知之日起满二十日不行使的，视为放弃（《公司法》第八十五条）。</p>
+<h3>“同等条件”指什么？</h3>
+<p>通常指同一价格、同一付款方式与期限等成交条件。股东须按拍卖成交的同等条件行使，不能以更低价格优先购买；多个股东主张时按转让时各自出资比例协商或分配。</p>
+<h3>认缴未实缴的股权可以拍卖吗？</h3>
+<p>可以。但受让人承继缴纳出资的义务，受让人未按期足额缴纳的，转让人对未缴部分承担补充责任（《公司法》第八十八条第一款）。评估时应扣减未缴出资，否则成交价虚高。</p>
+<h3>流拍之后还能怎么办？</h3>
+<p>可由申请执行人申请以该次拍卖保留价抵债，或降价再次拍卖、变卖。每次降价的幅度受司法解释限制，仍无人应买且申请执行人不接受抵债的，可能解除查封、退还被执行人。</p>
+<h3>股权被冻结期间，公司能增资或分红吗？</h3>
+<p>冻结限制的是处分权，不当然限制公司正常经营。但增资、减资、利润分配足以影响股权价值的，可能被认定为规避执行；冻结效力及于股权及其孳息（股息、红利）。</p><h2>七、法条与依据核验</h2>
+<p>1.《中华人民共和国公司法》（2023年12月29日第二次修订，2024年7月1日施行）第八十四条（有限责任公司股权转让与通知、三十日答复期）、第八十五条（人民法院强制执行股权时通知公司及全体股东、二十日优先购买权期间）、第八十六条（股东名册记载与股东权利行使、变更登记的对抗效力）、第八十七条（注销原出资证明书、签发新出资证明书）、第八十八条（未届出资期限股权转让的出资义务承继与补充责任；出资不足时转让人与受让人的连带责任）。</p>
+<p>2.《中华人民共和国民事诉讼法》（2023年修正）第二百五十三条（查询存款、债券、股票、基金份额等财产，查封、扣押、冻结、拍卖、变卖被执行人应履行义务部分的财产）。</p>
+<p>3.《最高人民法院关于人民法院民事执行中查封、扣押、冻结财产的规定》（法释〔2004〕15号，2020年修正）关于冻结其他财产权的期限与续行冻结的规定。</p>
+<p>4.《最高人民法院关于人民法院网络司法拍卖若干问题的规定》（法释〔2016〕18号）关于拍卖公告、竞价规则与悔拍后果的规定。</p>
+<p>5.《最高人民法院关于人民法院民事执行中拍卖、变卖财产的规定》（法释〔2004〕16号）关于再次拍卖降价幅度、以物抵债与变卖的规定。</p>
+<p>6.《最高人民法院关于适用〈中华人民共和国公司法〉若干问题的规定（三）》（2020年修正）关于实际出资人与名义股东、股权代持关系的规定。</p>
+<p>特别说明：本文所引《公司法》条文依2023年修订、2024年7月1日施行的现行文本标注，2018年修正版第七十二条、第七十三条已被替代；股权拍卖中章程限制的对抗力、优先购买权受侵害的救济方式，各地裁判尺度并不统一，已在正文标注“实务中存在争议”。具体执行措施以受理法院的执行裁定与协助执行通知书为准，请以全国人大、最高人民法院官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>股权被冻结或被拍卖，股东怎么办</h3><p>优先购买权只有二十日，错过即视为放弃；认缴未实缴的股权另有责任承继问题。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="lunhou-chafeng-shoufeng-chuzhiquan.html" class="related-card"><div class="rc-tag">Civil Litigation</div><h4>轮候查封的效力、首封法院处置权与查封期限：多债权人竞争同一财产的规则</h4></a><a href="zhixing-biangeng-zhuijia-beizhixingren.html" class="related-card"><div class="rc-tag">Civil Litigation &bull; Enforcement</div><h4>执行程序中变更、追加被执行人的法定情形与救济路径：复议与执行异议之诉的区分</h4></a><a href="liupai-yiwu-dizhai-guize.html" class="related-card"><div class="rc-tag">Civil Litigation & Enforcement</div><h4>拍卖流拍后的以物抵债：抵债价格、补交差价、物权变动时点与税费负担</h4></a><a href="zhixing-yiyi-zhi-su.html" class="related-card"><div class="rc-tag">Civil &amp; Commercial &bull; Enforcement</div><h4>案外人执行异议之诉：十五日起诉期、三项起诉条件与排除执行的实体标准</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../civil.html">民商事诉讼</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "有限责任公司股权的冻结与强制拍卖：评估、优先购买权与流拍后的处理", "description": "人民法院强制执行股东股权时，应当通知公司及全体股东，其他股东在同等条件下有优先购买权；自法院通知之日起满二十日不行使的，视为放弃（《公司法》第八十五条）。股权处置依次经过冻结、评估、拍卖、成交与变更登记五个环节，认缴未实缴的股权、出资不实的股权在评估与责任承继上均有特殊规则。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/guquan-dongjie-qiangzhi-zhixing.html"}, "datePublished": "2026-12-06", "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "法院拍卖股权，其他股东有优先购买权吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "有。人民法院强制执行股东股权时应通知公司及全体股东，其他股东在同等条件下有优先购买权；自法院通知之日起满二十日不行使的，视为放弃（《公司法》第八十五条）。"
+}
+},
+{
+"@type": "Question",
+"name": "“同等条件”指什么？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "通常指同一价格、同一付款方式与期限等成交条件。股东须按拍卖成交的同等条件行使，不能以更低价格优先购买；多个股东主张时按转让时各自出资比例协商或分配。"
+}
+},
+{
+"@type": "Question",
+"name": "认缴未实缴的股权可以拍卖吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以。但受让人承继缴纳出资的义务，受让人未按期足额缴纳的，转让人对未缴部分承担补充责任（《公司法》第八十八条第一款）。评估时应扣减未缴出资，否则成交价虚高。"
+}
+},
+{
+"@type": "Question",
+"name": "流拍之后还能怎么办？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可由申请执行人申请以该次拍卖保留价抵债，或降价再次拍卖、变卖。每次降价的幅度受司法解释限制，仍无人应买且申请执行人不接受抵债的，可能解除查封、退还被执行人。"
+}
+},
+{
+"@type": "Question",
+"name": "股权被冻结期间，公司能增资或分红吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "冻结限制的是处分权，不当然限制公司正常经营。但增资、减资、利润分配足以影响股权价值的，可能被认定为规避执行；冻结效力及于股权及其孳息（股息、红利）。"
+}
+}
+]
+}
+</script>
+</body></html>
