@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="2025年修订的《海商法》第十条明确，建造中船舶的所有权有约定从约定，没有约定或者约定不明的归造船人；第十四条允许建造中船舶设立抵押权；第三十条、第三十一条赋予造船人留置权与六十日后变价权。本文结合《民法典》承揽合同规则，梳理付款节点、试航交付、质量责任与船东弃单的处理。">
+<meta name="keywords" content="船舶建造合同,在建船舶所有权,造船人留置权,建造中船舶抵押,试航交付,船东弃单,海商法第十条,海商法第三十条,承揽合同,船舶融资">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/chuanbo-jianzao-hetong-suoyouquan-liuzhi.html" />
+<title>船舶建造合同的付款、交付与在建船舶归属：约定优先、留置六十日与弃单止损</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../maritime.html">海事海商</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../maritime.html">海事海商</a> &rsaquo; 船舶建造合同的所有权与留置权</div><div class="cat">Maritime &bull; Shipbuilding</div><h1>船舶建造合同的付款、交付与在建船舶归属：约定优先、留置六十日与弃单止损</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：四个条文决定造船纠纷的基本盘</h2>
+<p>船舶建造合同金额大、周期长、技术性强，但法律框架并不复杂。2025年10月28日修订、2026年5月1日施行的《海商法》给了四条直接可用的规则，配合《民法典》承揽合同一章，基本可以覆盖绝大多数争议。</p>
+<ol>
+<li><strong>在建船舶的所有权：约定优先，无约定归造船人。</strong>《海商法》第十条规定，建造中的船舶的所有权，当事人对其归属有约定的，按照约定；没有约定或者约定不明确的，归造船人所有。这一条改变了以往实践中“谁出资谁所有”的模糊认识，把判断标准前移到合同文本。</li>
+<li><strong>在建船舶可以抵押。</strong>《海商法》第十四条规定，建造中的船舶可以设立船舶抵押权；办理抵押权登记应当向船舶登记机关提交有关文件。船厂以在建船舶融资、船东以在建船舶为付款义务提供担保，均有法律依据。</li>
+<li><strong>造船人享有船舶留置权。</strong>《海商法》第三十条规定，造船人、修船人在合同另一方未按照约定支付船舶建造或者修理费用时，留置已经合法占有的船舶，并就该船舶优先受偿；留置权在造船人不再占有船舶时消灭。同条明确，船舶留置权先于船舶抵押权受偿，后于船舶优先权受偿。</li>
+<li><strong>留置满六十日可以变价。</strong>《海商法》第三十一条规定，除另有约定外，造船人留置船舶满六十日后，债务人仍不履行债务的，可以与债务人协议以留置船舶折价，也可以就拍卖、变卖留置船舶所得的价款优先受偿。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>第三十条的留置权有一个致命的失效条件——“不再占有”。船舶一旦交付或者被以其他方式转移占有，留置权即消灭。因此船厂在付款条件未满足时，<strong>不要为了配合船东办理证书、融资或者试航便利而先行交船</strong>，否则留置权归零，只能转为一普通债权。</div>
+
+<h2>二、合同定性与法律适用：承揽，但不是普通承揽</h2>
+<table>
+<tr><th>争点</th><th>通行观点</th><th>依据</th></tr>
+<tr><td>合同性质</td><td>承揽合同（按定作人要求完成工作、交付工作成果、支付报酬）</td><td>《民法典》第七百七十条</td></tr>
+<tr><td>成果交付与验收</td><td>造船人交付船舶并提交技术资料与质量证明，定作人应当验收</td><td>《民法典》第七百八十条</td></tr>
+<tr><td>质量不符合约定</td><td>定作人可请求修理、重作、减少报酬、赔偿损失</td><td>《民法典》第七百八十一条</td></tr>
+<tr><td>报酬支付</td><td>按约定期限支付；约定不明且不能确定时，于交付时支付，部分交付的相应支付</td><td>《民法典》第七百八十二条</td></tr>
+<tr><td>未付报酬的救济</td><td>对完成的工作成果享有留置权或者有权拒绝交付，当事人另有约定的除外</td><td>《民法典》第七百八十三条；《海商法》第三十条</td></tr>
+<tr><td>定作人任意解除</td><td>定作人在承揽人完成工作前可以随时解除，造成损失应当赔偿</td><td>《民法典》第七百八十七条</td></tr>
+</table>
+<p>争议最大的是最后一行。造船合同能否适用定作人的任意解除权，<strong>实务中存在争议</strong>。支持适用的观点认为《民法典》未作排除；限制适用的观点认为船舶造价高、专用性强、船厂需按船东要求排产并锁定设备，任意解除将造成巨大损失，应参照建设工程施工合同的思路限制解除。稳妥的处理不是争论“能不能解除”，而是在合同中约定解除条件、解除程序与损失计算方式，把不确定性前置消解。</p>
+<h2>三、付款节点设计：五段式与风险对冲</h2>
+<p>造船合同的付款结构直接决定风险分配。常见的五段式安排及其法律含义如下。</p>
+<ol>
+<li><strong>签约预付款（通常百分之十至百分之二十）。</strong>性质上是合同履行担保与排产启动资金。应当约定退款保函或者预付款保函，明确船东违约时船厂可以没收或抵扣的条件。</li>
+<li><strong>开工款。</strong>切钢板或者开工节点支付，对应船厂开始实际投入。此节点应附船级社或船东代表的开工确认。</li>
+<li><strong>下水款。</strong>船舶下水节点支付，对应主体结构完成。此节点之后船舶价值大幅提升，也是抵押权设立与调整的关键时点。</li>
+<li><strong>交船款（通常占比最高）。</strong>试航通过、交船议定书签署时支付。此节点应明确“付清交船”还是“交船后付清”，两者在留置权与风险转移上后果完全不同。</li>
+<li><strong>质保金。</strong>交船后按约定期间留存，对应保修责任。质保金的返还条件、期限与抵扣方式应当明确，避免与保修期混同。</li>
+</ol>
+<h2>四、试航、交付与质量责任：三个时点要写清</h2>
+<ul>
+<li><strong>试航与验收标准。</strong>航速、油耗、载重吨、振动噪声、排放指标等应当量化写入合同并附测试方法。指标未达成的后果应分级：轻微偏差按减价处理，重大偏差赋予解除权。不写分级的结果是任何一点偏差都被船东用来拒收。</li>
+<li><strong>风险转移时点。</strong>交船前船舶毁损灭失的风险原则上由造船人承担（其占有并控制船舶），交船后转移给船东。建造期的保险安排应当与此匹配，避免出现“风险在船厂、保单在船东”的错配。</li>
+<li><strong>质量责任期间。</strong>交船后的保修范围、期限与响应时限应当明确，并与质保金的返还节点挂钩。涉及船级社规范与法定检验的项目，还应约定以船级社意见或者主管机关检验结论为准。</li>
+</ul>
+
+<h2>五、船东弃单（终止建造）的处理路径</h2>
+<p>船东因市场下行、融资落空或者自身资金链问题终止建造的，船厂应按四步处置。</p>
+<ol>
+<li><strong>固定已完成工程量与投入。</strong>包括分段建造进度、已采购设备与材料清单、专用工装与模具、设计图纸与技术服务投入。证据以月度进度报告、监理或船东代表签认、采购合同与发票为主。</li>
+<li><strong>行使留置权并保持占有。</strong>依《海商法》第三十条留置船舶，注意不得交付；留置期间船舶被法院扣押并拍卖、变卖的，不影响留置权人优先受偿（第三十二条）。</li>
+<li><strong>满六十日后变价或协议折价。</strong>依第三十一条，留置满六十日债务人仍不履行的，可以协议折价或者申请拍卖、变卖并优先受偿。变价前应评估船舶残值与后续完工成本，避免低价处置引发争议。</li>
+<li><strong>主张损失赔偿。</strong>除已完成工程价款外，可主张材料设备积压、专用工装损失、停工期间的管理费用与融资成本。依《民法典》第七百八十七条，定作人解除造成承揽人损失的应当赔偿；损失范围受可预见规则限制，合同中预先约定的违约金或者损失计算方式更容易获得支持。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>在建船舶处置的最大难点不是法律，而是市场。一艘半成品船的买家极为有限，拍卖流拍概率高。因此船厂在缔约阶段就应当争取“船东违约时船厂有权自行选择继续建造并转售”的条款，并为转售时的船级社衔接、图纸与设备供应商变更预留操作空间。这类条款在纠纷发生后再谈，几乎没有谈判余地。</div>
+
+<h2>六、常见问题</h2>
+<h3>船舶还没造完，所有权归谁？</h3>
+<p>先看约定。《海商法》第十条规定，建造中的船舶的所有权，当事人对其归属有约定的，按照约定；没有约定或者约定不明确的，归造船人所有。</p>
+<h3>船东不付进度款，船厂能把船扣下吗？</h3>
+<p>可以。《海商法》第三十条规定，造船人、修船人在合同另一方未按照约定支付船舶建造或者修理费用时，留置已经合法占有的船舶，并就该船舶优先受偿；留置权在不再占有船舶时消灭。</p>
+<h3>留置后多久可以处置船舶？</h3>
+<p>《海商法》第三十一条规定，除另有约定外，造船人、修船人留置船舶满六十日后，债务人仍不履行债务的，可以与债务人协议以留置船舶折价，也可以就拍卖、变卖所得价款优先受偿。</p>
+<h3>船东中途弃单，船厂能主张哪些损失？</h3>
+<p>可主张已完成工程的价款、已投入的材料与设备款、专用工装与设计费用、合理的停工损失及利息。定作人依《民法典》第七百八十七条可随时解除，但造成承揽人损失的应当赔偿。</p>
+<h3>在建船舶能抵押融资吗？</h3>
+<p>可以。《海商法》第十四条规定，建造中的船舶可以设立船舶抵押权；办理抵押权登记应当向船舶登记机关提交有关文件。</p>
+<h3>试航没通过，船东能拒收吗？</h3>
+<p>取决于合同约定的技术指标与验收标准。未达约定指标的，可依《民法典》第七百八十一条要求修理、重作、减少报酬或赔偿损失；构成根本违约的，可以解除合同并索赔。</p><h2>七、法条与依据核验</h2>
+<p style="font-size:13px;color:var(--text-muted);text-indent:0;margin-top:32px;border-top:1px solid var(--rule);padding-top:20px"><strong>法条与依据核验：</strong>《中华人民共和国海商法》（1992年11月7日通过，2025年10月28日第十四届全国人民代表大会常务委员会第十八次会议修订，2026年5月1日施行）第七条（船舶所有权的内容）、第八条（船舶所有权登记与转让书面形式）、第十条（建造中船舶的所有权归属）、第十一条（船舶抵押权定义）、第十三条（抵押权登记）、第十四条（建造中的船舶可以设立抵押权）、第十七条（抵押船舶转让）、第十九条（同一船舶多个抵押权的清偿顺序）、第二十二条至第二十三条（船舶优先权的项目与受偿顺序）、第三十条（船舶留置权的成立、消灭与顺位）、第三十一条（留置满六十日的折价与变价）、第三十二条（留置期间船舶被拍卖不影响优先受偿）；《中华人民共和国民法典》第七百七十条（承揽合同定义）、第七百八十条（成果交付与验收）、第七百八十一条（质量不符合约定的违约责任）、第七百八十二条（报酬支付期限）、第七百八十三条（留置权与拒绝交付）、第七百八十七条（定作人任意解除权）。请以全国人大官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>造船合同发生付款或交付争议</h3><p>在建船舶归属、留置与变价、弃单损失计算，可先做一次合同条款与付款节点核对。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="chuanbo-diyaquan-sheli-dengji.html" class="related-card"><div class="rc-tag">Maritime &amp; Admiralty</div><h4>船舶抵押权的设立与登记对抗，登记项目、在建船舶抵押与转让规则</h4></a><a href="chuanbo-youxianquan-diya.html" class="related-card"><div class="rc-tag">Maritime Law &bull; Priority of Claims</div><h4>船舶优先权、抵押权与留置权的受偿顺序规则</h4></a><a href="chuanbo-maimai-jiuge.html" class="related-card"><div class="rc-tag">Maritime Law</div><h4>二手船买卖的尽职调查：船舶优先权与抵押权的排查与合同条款</h4></a><a href="haishang-huowu-chiyan-jiaofu.html" class="related-card"><div class="rc-tag">Maritime &bull; Delay in Delivery</div><h4>海上货物运输的迟延交付：界定标准、六十日通知与以运费为限的赔偿</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../maritime.html">海事海商</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "船舶建造合同的付款、交付与在建船舶归属：约定优先、留置六十日与弃单止损", "description": "2025年修订的《海商法》第十条明确，建造中船舶的所有权有约定从约定，没有约定或者约定不明的归造船人；第十四条允许建造中船舶设立抵押权；第三十条、第三十一条赋予造船人留置权与六十日后变价权。本文结合《民法典》承揽合同规则，梳理付款节点、试航交付、质量责任与船东弃单的处理。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/chuanbo-jianzao-hetong-suoyouquan-liuzhi.html"}, "datePublished": "2026-12-14", "dateModified": "2026-12-14"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "船舶还没造完，所有权归谁？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "先看约定。《海商法》第十条规定，建造中的船舶的所有权，当事人对其归属有约定的，按照约定；没有约定或者约定不明确的，归造船人所有。"
+}
+},
+{
+"@type": "Question",
+"name": "船东不付进度款，船厂能把船扣下吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以。《海商法》第三十条规定，造船人、修船人在合同另一方未按照约定支付船舶建造或者修理费用时，留置已经合法占有的船舶，并就该船舶优先受偿；留置权在不再占有船舶时消灭。"
+}
+},
+{
+"@type": "Question",
+"name": "留置后多久可以处置船舶？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "《海商法》第三十一条规定，除另有约定外，造船人、修船人留置船舶满六十日后，债务人仍不履行债务的，可以与债务人协议以留置船舶折价，也可以就拍卖、变卖所得价款优先受偿。"
+}
+},
+{
+"@type": "Question",
+"name": "船东中途弃单，船厂能主张哪些损失？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可主张已完成工程的价款、已投入的材料与设备款、专用工装与设计费用、合理的停工损失及利息。定作人依《民法典》第七百八十七条可随时解除，但造成承揽人损失的应当赔偿。"
+}
+},
+{
+"@type": "Question",
+"name": "在建船舶能抵押融资吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以。《海商法》第十四条规定，建造中的船舶可以设立船舶抵押权；办理抵押权登记应当向船舶登记机关提交有关文件。"
+}
+},
+{
+"@type": "Question",
+"name": "试航没通过，船东能拒收吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "取决于合同约定的技术指标与验收标准。未达约定指标的，可依《民法典》第七百八十一条要求修理、重作、减少报酬或赔偿损失；构成根本违约的，可以解除合同并索赔。"
+}
+}
+]
+}
+</script>
+</body></html>
