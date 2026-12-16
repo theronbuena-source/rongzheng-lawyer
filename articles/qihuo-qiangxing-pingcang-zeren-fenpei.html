@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="《期货和衍生品法》第三十九条、第四十一条对客户保证金不足时通知追加与强行平仓作出规定；《最高人民法院关于审理期货纠纷案件若干问题的规定》第三十一条至第四十一条细化透支交易的认定、通知义务、保留持仓、平仓数量与方式过错，以及未按约定通知追加保证金时期货公司承担主要赔偿责任、赔偿额不超过损失百分之八十的规则。本文拆解责任分配与举证要点。">
+<meta name="keywords" content="期货强行平仓,保证金不足,追加保证金通知,期货和衍生品法第三十九条,期货纠纷规定第三十二条,透支交易,穿仓损失,期货公司赔偿,期货经纪合同,平仓损失,百分之八十,过错">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/qihuo-qiangxing-pingcang-zeren-fenpei.html" />
+<title>期货强行平仓的损失由谁承担：保证金不足的通知义务、平仓条件与期货公司的赔偿边界</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../corporate.html">公司股权</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../corporate.html">公司股权与并购重组</a> &rsaquo; 期货强行平仓与透支交易的损失分配</div><div class="cat">Corporate &amp; M&amp;A &bull; Futures and Derivatives</div><h1>期货强行平仓的损失由谁承担：保证金不足的通知义务、平仓条件与期货公司的赔偿边界</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：强行平仓是否合规，按“通知—追加—平仓—清算”四步审查</h2>
+<p>期货交易实行保证金制度，客户保证金不足时，期货公司面临两条路径：通知客户追加保证金，或者按约定强行平仓。损失由谁承担，取决于期货公司在每一步是否履行了约定义务。</p>
+<ol>
+<li><strong>通知义务。</strong>《期货和衍生品法》第三十九条、第四十一条对客户保证金不足时的通知追加与强行平仓作出规定；《最高人民法院关于审理期货纠纷案件若干问题的规定》第三十二条进一步明确，期货公司未按约定通知客户追加保证金，因行情向持仓不利方向变化导致客户透支发生扩大损失的，期货公司承担主要赔偿责任。</li>
+<li><strong>追加期限。</strong>第三十三条规定，客户保证金不足，期货公司履行通知义务而客户未及时追加，客户要求保留持仓并经书面协商一致的，保留持仓期间的损失由客户承担，穿仓造成的损失由期货公司承担。</li>
+<li><strong>平仓条件。</strong>第三十六条规定，客户保证金不足又未能按合同约定时间追加的，按约定处理；约定不明确的，期货公司有权强行平仓，损失由客户承担。客户违规超仓的，依第三十七条损失亦由客户承担。</li>
+<li><strong>平仓方式。</strong>第三十九条要求平仓数额与需追加的保证金数额基本相当，超量平仓的损失由平仓者承担；第四十条规定未按规定或者约定的条件、时间、方式平仓造成损失的，应承担赔偿责任。</li>
+</ol>
+
+<h2>二、透支交易的认定：审查基准是保证金比例</h2>
+<p>透支交易并非只看账户余额是否为负。第三十一条规定，期货交易所在期货公司没有保证金或者保证金不足的情况下，允许期货公司开仓交易或者继续持仓，应当认定为透支交易；期货公司在客户没有保证金或者保证金不足的情况下允许客户开仓或者继续持仓，同样认定为透支交易。审查是否透支，应以期货交易所规定的保证金比例为基准，而不是期货公司自行设定的比例。</p>
+<p>透支交易的后果分两种情形：一是期货公司允许客户开仓透支（第三十四条），对透支交易造成的损失，期货公司承担主要赔偿责任，赔偿额不超过损失的百分之八十；二是双方约定分享利益、共担风险的（第三十五条），期货公司承担相应的赔偿责任。前者是法定上限，后者按过错与约定比例承担。</p>
+
+<h2>三、各类情形的责任分配与赔偿上限对照</h2>
+<table>
+<tr><th>情形</th><th>规范依据</th><th>责任分配</th><th>赔偿上限</th></tr>
+<tr><td>期货公司未按约定通知追加保证金，客户透支扩大损失</td><td>第三十二条</td><td>期货公司承担主要赔偿责任</td><td>不超过损失的百分之八十</td></tr>
+<tr><td>期货交易所未按规定通知期货公司追加保证金</td><td>第三十二条</td><td>期货交易所承担主要赔偿责任</td><td>不超过损失的百分之六十</td></tr>
+<tr><td>期货公司允许客户开仓透支</td><td>第三十四条</td><td>期货公司承担主要赔偿责任</td><td>不超过损失的百分之八十</td></tr>
+<tr><td>期货公司允许客户透支并约定分享利益、共担风险</td><td>第三十五条</td><td>按相应责任承担</td><td>无固定上限，按过错酌定</td></tr>
+<tr><td>已通知追加，客户要求保留持仓并经书面协商</td><td>第三十三条</td><td>保留期间损失由客户承担，穿仓损失由期货公司承担</td><td>按实际损失</td></tr>
+<tr><td>客户保证金不足未追加，合同未明确约定</td><td>第三十六条</td><td>期货公司有权强行平仓，损失由客户承担</td><td>不适用</td></tr>
+<tr><td>强行平仓超量</td><td>第三十九条</td><td>超量部分损失由强行平仓者承担</td><td>按超量部分计算</td></tr>
+<tr><td>未按约定条件、时间、方式平仓</td><td>第四十条</td><td>期货公司赔偿责任</td><td>按过错程度确定</td></tr>
+</table>
+<p>表中的“主要赔偿责任”不等于全部损失。第三十二条明确以损失的一定比例为上限，法院在认定损失总额后按上限裁量；若客户对损失扩大也有过错，可适当减轻期货公司责任。平仓费用按第四十一条处理：期货公司依法或者依约定强行平仓发生的费用由客户承担，期货公司承担责任后有权向有过错的客户追偿。</p>
+
+<h2>四、客户维权：三个审查节点与举证方法</h2>
+<ol>
+<li><strong>通知是否到达。</strong>审查通知方式是否符合期货经纪合同约定（电话、短信、交易系统弹窗、书面），是否留痕。实务中存在争议的是，期货公司主张已通过系统发送而客户否认收到的，应由期货公司举证证明发送记录与到达状态。</li>
+<li><strong>追加期限是否合理。</strong>合同约定的追加时间过短、仅数分钟且行情剧烈波动的，可能被认定为未给予合理处置时间。可结合当日行情涨跌幅、结算单发送时间、客户实际看到通知的时间综合判断。</li>
+<li><strong>平仓时间与数量是否匹配。</strong>期货公司有义务在风险率达到约定标准后及时处置；故意拖延导致穿仓扩大，或一次性平掉全部持仓超过所需追加保证金对应数量，均可能构成过错。</li>
+</ol>
+<p>举证上，客户应第一时间向期货公司调取并固定交易结算单、追加保证金通知记录、风险率监控数据、强行平仓指令记录，必要时申请法院调取后台日志。损失计算以实际平仓价格与合理处置时点价格的差额为基础，同时扣除客户本应追加而未追加的保证金。</p>
+
+<h2>五、期货公司的合规要点</h2>
+<ul>
+<li><strong>合同条款要可执行。</strong>在期货经纪合同中明确通知方式、追加期限、风险率阈值、强行平仓的触发条件与执行顺序，避免出现“约定不明确”。</li>
+<li><strong>留痕管理。</strong>每次通知均应保存发送与到达记录；协商保留持仓的，必须签署书面协议，否则第三十三条不适用。</li>
+<li><strong>平仓数量与方式匹配。</strong>平仓数额与需追加保证金数额基本相当，按风险等级由高到低执行，并记录指令下达时间。</li>
+<li><strong>不得允许透支。</strong>无保证金或保证金不足时不得允许客户开仓或者继续持仓，否则一旦发生损失，可能承担主要赔偿责任且最高赔偿额达到损失的百分之八十。</li>
+</ul>
+
+<h2>六、常见问题</h2>
+<h3>客户保证金不足，期货公司没通知就强行平仓，损失谁承担？</h3>
+<p>《期货纠纷规定》第三十二条规定，客户交易保证金不足，期货公司未按约定通知客户追加保证金，因行情向持仓不利方向变化导致客户透支发生扩大损失的，期货公司承担主要赔偿责任，赔偿额不超过损失的百分之八十。</p>
+<h3>客户收到通知后没追加也没平仓，穿仓损失谁承担？</h3>
+<p>《期货纠纷规定》第三十六条规定，客户保证金不足又未按期货经纪合同约定时间追加的，按约定处理；约定不明确的，期货公司有权强行平仓，损失由客户承担。已履行通知义务并给予合理处置时间的，穿仓损失通常由客户承担。</p>
+<h3>期货公司超量平仓或者未按约定时间平仓，要赔吗？</h3>
+<p>第三十九条规定强行平仓数额应与需追加的保证金数额基本相当，因超量平仓引起的损失由强行平仓者承担；第四十条规定未按交易规则或者合同约定的条件、时间、方式平仓造成损失的，应当承担赔偿责任。</p>
+<h3>客户主张强行平仓损失，需要准备哪些证据？</h3>
+<p>应调取期货经纪合同、交易结算单、追加保证金通知的发送与签收记录、账户风险率数据，证明未收到通知或者通知时间不足、平仓时点与数量违反约定；损失按实际平仓价与合理处置价格的差额计算。</p><h2>七、法条与依据核验</h2>
+<p style="font-size:13px;color:var(--text-muted);text-indent:0;margin-top:32px;border-top:1px solid var(--rule);padding-top:20px"><strong>法条与依据核验：</strong>《中华人民共和国期货和衍生品法》第三十九条、第四十一条（保证金不足时的通知追加与强行平仓）；《最高人民法院关于审理期货纠纷案件若干问题的规定》（2020年修正）第三十一条（透支交易的认定及以交易所保证金比例为审查基准）、第三十二条（未按约定通知追加保证金，交易所与期货公司分别在损失百分之六十、百分之八十范围内承担主要赔偿责任）、第三十三条（履行通知义务后保留持仓的损失与穿仓损失分配）、第三十四条（允许开仓透支的赔偿上限）、第三十五条（透支并约定分享利益、共担风险的相应责任）、第三十六条（客户保证金不足未追加时强行平仓及损失承担）、第三十七条（违规超仓强行平仓的损失承担）、第三十八条（应当自行平仓而未平仓的扩大损失自担）、第三十九条（平仓数额相当要求与超量平仓损失）、第四十条（未按条件、时间、方式平仓的赔偿责任）、第四十一条（平仓费用的承担与追偿）。其中“通知是否到达”“追加期限是否合理”在个案中认定标准不一，实务中存在争议，本文已在正文标注；条文序号请以最高人民法院公报公布的修正文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>被期货公司强行平仓，或客户穿仓后被追偿</h3><p>通知是否送达、追加期限是否合理、平仓时间与数量是否合规，可先调取交易结算单核对。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="weituo-daikuan-xiaoli-lilv.html" class="related-card"><div class="rc-tag">Banking &amp; Finance &bull; Entrusted Loans</div><h4>委托贷款的效力认定、利率上限与受托银行的责任边界：名委实贷的识别标准</h4></a><a href="duli-baohan-jiansuo-jifu-qizha-lieuwai.html" class="related-card"><div class="rc-tag">Corporate &bull; Banking &amp; Finance</div><h4>独立保函的见索即付与欺诈例外：银行拒付的正当理由、止付裁定条件与三十日起诉期</h4></a><a href="yinhang-cunkuan-dixiao-daikuan.html" class="related-card"><div class="rc-tag">Banking &amp; Finance &bull; Set-off</div><h4>银行扣划存款抵销贷款的适用条件与边界：抵销适状、破产撤销与不当扣划的返还</h4></a><a href="rongzi-zulin-jiufen-guize.html" class="related-card"><div class="rc-tag">Banking &amp; Finance &bull; Financial Leasing</div><h4>融资租赁合同的认定标准、售后回租的效力与欠租时的行权选择</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../corporate.html">公司股权</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "期货强行平仓的损失由谁承担：保证金不足的通知义务、平仓条件与期货公司的赔偿边界", "description": "《期货和衍生品法》第三十九条、第四十一条对客户保证金不足时通知追加与强行平仓作出规定；《最高人民法院关于审理期货纠纷案件若干问题的规定》第三十一条至第四十一条细化透支交易的认定、通知义务、保留持仓、平仓数量与方式过错，以及未按约定通知追加保证金时期货公司承担主要赔偿责任、赔偿额不超过损失百分之八十的规则。本文拆解责任分配与举证要点。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/qihuo-qiangxing-pingcang-zeren-fenpei.html"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "客户保证金不足，期货公司没通知就强行平仓，损失谁承担？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "《期货纠纷规定》第三十二条规定，客户交易保证金不足，期货公司未按约定通知客户追加保证金，因行情向持仓不利方向变化导致客户透支发生扩大损失的，期货公司承担主要赔偿责任，赔偿额不超过损失的百分之八十。"
+}
+},
+{
+"@type": "Question",
+"name": "客户收到通知后没追加也没平仓，穿仓损失谁承担？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "《期货纠纷规定》第三十六条规定，客户保证金不足又未按期货经纪合同约定时间追加的，按约定处理；约定不明确的，期货公司有权强行平仓，损失由客户承担。已履行通知义务并给予合理处置时间的，穿仓损失通常由客户承担。"
+}
+},
+{
+"@type": "Question",
+"name": "期货公司超量平仓或者未按约定时间平仓，要赔吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "第三十九条规定强行平仓数额应与需追加的保证金数额基本相当，因超量平仓引起的损失由强行平仓者承担；第四十条规定未按交易规则或者合同约定的条件、时间、方式平仓造成损失的，应当承担赔偿责任。"
+}
+},
+{
+"@type": "Question",
+"name": "客户主张强行平仓损失，需要准备哪些证据？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "应调取期货经纪合同、交易结算单、追加保证金通知的发送与签收记录、账户风险率数据，证明未收到通知或者通知时间不足、平仓时点与数量违反约定；损失按实际平仓价与合理处置价格的差额计算。"
+}
+}
+]
+}
+</script>
+</body></html>
