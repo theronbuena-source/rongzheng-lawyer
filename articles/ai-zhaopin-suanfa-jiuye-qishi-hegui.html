@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="用人单位用算法筛选简历、AI面试评分或者按模型定价薪酬，属于《个人信息保护法》第二十四条规定的自动化决策：应保证决策透明度和结果公平公正，不得在交易条件上实行不合理差别待遇；对个人权益有重大影响的决定，个人有权要求说明并拒绝仅由自动化决策作出。招聘广告限定男性、询问婚育情况、以传染病病原携带者为由拒录，可能构成就业歧视。本文拆解三类义务与落地清单。">
+<meta name="keywords" content="AI招聘,自动化决策,个人信息保护法第二十四条,就业歧视,妇女权益保障法第四十三条,就业促进法第二十六条,简历筛选,算法歧视,告知同意,影响评估,招聘平台义务,个人拒绝权,网络招聘服务管理规定">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/ai-zhaopin-suanfa-jiuye-qishi-hegui.html" />
+<title>AI筛选简历的合规边界：自动化决策的告知与拒绝权、就业歧视认定与招聘平台义务</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../datacompliance.html">数据合规</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../datacompliance.html">数据合规</a> &rsaquo; AI筛选简历的自动化决策与就业歧视合规</div><div class="cat">Data Compliance &bull; Automated Decision-Making</div><h1>AI筛选简历的合规边界：自动化决策的告知与拒绝权、就业歧视认定与招聘平台义务</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：AI招聘的三类法律关系与三套规则</h2>
+<p>企业使用人工智能筛选简历、视频面试评分、职业测评或者算法定薪，表面上是一个招聘工具，法律上同时落入三类关系，适用三套规则：</p>
+<ol>
+<li><strong>个人信息处理关系。</strong>企业是个人信息处理者，招聘平台、算法供应商可能是受托处理者或者共同处理者；处理简历、身份信息、面部特征、健康信息，须有合法性基础并履行告知义务（《个人信息保护法》第十三条、第十七条、第二十一条、第二十三条）。</li>
+<li><strong>自动化决策关系。</strong>利用个人信息进行自动化决策的，应当保证决策的透明度和结果公平、公正，不得对个人在交易价格等交易条件上实行不合理的差别待遇；对个人权益有重大影响的决定，个人有权要求说明并拒绝仅由自动化决策作出（第二十四条）。</li>
+<li><strong>就业歧视规制。</strong>招聘广告、筛选标准、面试问题和录用决定不得违反《就业促进法》《妇女权益保障法》《残疾人保障法》等反歧视规定，否则可能面临行政处理、民事赔偿和舆情风险。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>AI招聘合规不是单纯的技术问题。算法模型把“历史数据中的偏好”固化成分数，恰好是《个人信息保护法》第二十四条和就业歧视规则同时关注的风险点。</div>
+
+<h2>二、自动化决策的三项法定义务</h2>
+<p>《个人信息保护法》第二十四条为自动化决策设定了三层义务，招聘场景逐层对应：</p>
+<ul>
+<li><strong>透明度与结果公平。</strong>企业应当公开或向求职者说明使用自动化决策的事实、主要逻辑和影响因素，不得在性别、户籍、年龄、婚育、健康状况等与岗位无关的条件上实行不合理的差别待遇。通过模型给候选人打“稳定性”低分并直接淘汰的，可能构成差别待遇。</li>
+<li><strong>信息推送与商业营销选择权。</strong>通过自动化决策向求职者推送岗位、培训或者营销信息的，应同时提供不针对个人特征的选项，或者提供便捷的拒绝方式，不能以关闭短信、退订链接难以找到的方式变相强制。</li>
+<li><strong>重大影响的说明与拒绝权。</strong>AI面试评分直接淘汰候选人、算法定薪显著影响录用条件的，属于对个人权益有重大影响的决定，求职者有权要求企业说明，并拒绝仅由算法作出决定。企业应设置人工复核和替代评估通道。</li>
+</ul>
+<p>此外，利用个人信息进行自动化决策，属于应当事前开展个人信息保护影响评估的情形（第五十五条），评估报告和处理记录至少保存三年（第五十六条）。处理不满十四周岁未成年人的个人信息、医疗健康信息、生物识别信息等敏感个人信息的，还应取得单独同意并满足特定的目的、充分必要性要求（第二十八条至第三十条）。</p>
+
+<h2>三、就业歧视的法定情形与认定</h2>
+<p>招聘环节的歧视认定以法律明文禁止为基础，同时结合岗位合理需求判断。常见类型对比如下：</p>
+<table>
+<tr><th>歧视类型</th><th>常见表现</th><th>法律依据与后果</th></tr>
+<tr><td>性别与婚育歧视</td><td>招聘信息写“限男性”“男性优先”；询问婚育情况；将妊娠测试列为入职体检；以限制生育为录用条件</td><td>《妇女权益保障法》第四十三条；《就业促进法》第二十六条、第六十二条，劳动者可以起诉</td></tr>
+<tr><td>传染病病原携带者歧视</td><td>入职体检检测乙肝项目并以此拒绝录用</td><td>《就业促进法》第三十条；除法定禁止从事的岗位外不得拒录</td></tr>
+<tr><td>民族、种族、宗教信仰歧视</td><td>招聘条件限定特定民族或者宗教身份且与岗位无关</td><td>《就业促进法》第三条、第二十六条</td></tr>
+<tr><td>残疾人歧视</td><td>能够胜任岗位的残疾人被直接排除</td><td>《残疾人保障法》关于按比例就业和平等就业的规定</td></tr>
+<tr><td>年龄、学历、院校歧视</td><td>笼统设定“三十五岁以下”“仅限双一流”</td><td>不属于上述法定禁止事由，是否构成就业歧视实务中存在争议，但可能被认定违反公平就业原则</td></tr>
+</table>
+<p>判断是否构成歧视，核心是看限制条件与岗位内在需求是否相关。例如高空作业对健康状况的要求、涉密岗位对国籍或身份的要求，可能具有正当性；与岗位无关的性别、婚育限制，则难以通过合法性审查。企业应在岗位说明书中写明岗位职责和任职能力要求，作为筛选条件合理性的依据。</p>
+
+<h2>四、招聘平台的义务与责任</h2>
+<p>网络招聘服务机构应当依法审核用人单位资质、招聘信息真实性，不得发布含有歧视性内容的招聘信息，并履行个人信息保护义务（《网络招聘服务管理规定》）。平台使用算法推荐岗位或者对求职者进行匹配的，同时受《个人信息保护法》第二十四条和算法推荐管理相关规定约束。</p>
+<ul>
+<li><strong>信息审核义务。</strong>对用人单位提交的招聘简章、岗位条件进行审核，发现“限男性”“不招某某省份”“要求提供婚育证明”等内容的，应拒绝发布或者要求修改。</li>
+<li><strong>告知与同意。</strong>平台向企业提供简历库、人才画像服务的，应告知求职者信息用途、接收方和处理方式，涉及向第三方提供的应取得单独同意（第二十三条）。</li>
+<li><strong>共同处理与连带责任。</strong>平台与企业共同决定处理目的和方式的，对侵害个人信息权益造成的损害承担连带责任（第二十条）；仅按企业指示处理的，属受托处理，按委托合同和责任分工处理（第二十一条）。</li>
+</ul>
+
+<h2>五、企业落地清单</h2>
+<ol>
+<li><strong>改招聘广告。</strong>删除性别、婚育、户籍、年龄等与岗位无关的限制性表述，保留岗位职责和能力要求。</li>
+<li><strong>改告知文本。</strong>在简历投递、AI面试、测评环节分别告知处理目的、方式、信息种类、保存期限和自动化决策的存在。</li>
+<li><strong>设人工通道。</strong>保留人工筛选、人工复核和人工面试替代方案，明确求职者要求说明和拒绝仅由算法决定的渠道。</li>
+<li><strong>管模型与数据。</strong>清理模型中的敏感字段，定期检测不同群体的通过率差异，留存模型版本、训练数据来源和人工复核记录。</li>
+<li><strong>补评估与合同。</strong>事前完成个人信息保护影响评估，与算法供应商签订委托处理协议，明确处理目的、期限、安全措施和不得转委托。</li>
+</ol>
+
+<h2>六、常见问题</h2>
+<h3>企业用算法筛选简历，要告知求职者吗？</h3>
+<p>要。《个人信息保护法》第十七条要求处理前以显著方式、清晰易懂的语言告知处理目的、方式、种类和保存期限；利用个人信息进行自动化决策的，还应保证决策透明度和结果公平公正（第二十四条）。</p>
+<h3>求职者被AI面试系统淘汰，能要求说明理由吗？</h3>
+<p>可以。通过自动化决策方式作出对个人权益有重大影响的决定，个人有权要求个人信息处理者予以说明，并有权拒绝仅通过自动化决策的方式作出决定（第二十四条第三款）。</p>
+<h3>招聘简章写“限男性”“男性优先”违法吗？</h3>
+<p>可能构成就业歧视。《妇女权益保障法》第四十三条禁止在招录中限定男性或者规定男性优先、询问婚育情况、将妊娠测试作为入职体检项目等；《就业促进法》第二十六条要求提供平等就业机会，第六十二条规定劳动者可以起诉。</p>
+<h3>以乙肝携带者为由拒绝录用，可以吗？</h3>
+<p>不可以。《就业促进法》第三十条规定，用人单位不得以是传染病病原携带者为由拒绝录用，但经医学鉴定在治愈前或者排除嫌疑前，不得从事法律、行政法规和国务院卫生行政部门规定禁止从事的易使传染病扩散的工作的除外。</p>
+<h3>用AI筛选简历要不要做个人信息保护影响评估？</h3>
+<p>应当事前进行。利用个人信息进行自动化决策、处理敏感个人信息、委托处理个人信息等情形，均属于《个人信息保护法》第五十五条规定应当事前开展影响评估并记录处理情况的情形。</p><h2>七、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国个人信息保护法》第十三条、第十七条、第二十条、第二十一条、第二十三条、第二十四条、第二十八条至第三十条、第五十五条、第五十六条；《中华人民共和国就业促进法》第三条、第二十六条、第三十条、第六十二条；《中华人民共和国妇女权益保障法》（2022年修订）第四十三条；《中华人民共和国残疾人保障法》相关条款；《网络招聘服务管理规定》（人力资源社会保障部令第44号）。关于年龄、学历、院校限制是否构成就业歧视，现行法律未作明文列举，司法和执法实践存在差异，属实务中存在争议的问题。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>企业用算法筛简历被质疑歧视，或求职者被AI面试淘汰</h3><p>招聘广告用语、告知文本、人工复核记录、模型决策依据与拒绝渠道，是合规整改与争议应对的重点。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="zidonghua-juece-hegui-bianjie.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Automated Decision-making</div><h4>自动化决策的合规边界：差别待遇、说明义务与拒绝权——《个人信息保护法》第二十四条的三项要求</h4></a><a href="yuangong-gerenxinxi-chuli-bianjie.html" class="related-card"><div class="rc-tag">Data Compliance • Employee Data</div><h4>用人单位处理员工个人信息的边界：职场监控、考勤生物识别与离职背景调查</h4></a><a href="mingan-geren-xinxi-shibie-chuli-guize.html" class="related-card"><div class="rc-tag">Data Compliance • Personal Information</div><h4>敏感个人信息的识别与处理：范围界定、特定目的与充分必要性、单独同意</h4></a><a href="dandu-tongyi-guize.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Separate Consent</div><h4>个人信息「单独同意」的适用场景与取得方式：五项法定情形与常见瑕疵</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../datacompliance.html">数据合规</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI筛选简历的合规边界：自动化决策的告知与拒绝权、就业歧视认定与招聘平台义务", "description": "用人单位用算法筛选简历、AI面试评分或者按模型定价薪酬，属于《个人信息保护法》第二十四条规定的自动化决策：应保证决策透明度和结果公平公正，不得在交易条件上实行不合理差别待遇；对个人权益有重大影响的决定，个人有权要求说明并拒绝仅由自动化决策作出。招聘广告限定男性、询问婚育情况、以传染病病原携带者为由拒录，可能构成就业歧视。本文拆解三类义务与落地清单。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/ai-zhaopin-suanfa-jiuye-qishi-hegui.html"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "企业用算法筛选简历，要告知求职者吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "要。《个人信息保护法》第十七条要求处理前以显著方式、清晰易懂的语言告知处理目的、方式、种类和保存期限；利用个人信息进行自动化决策的，还应保证决策透明度和结果公平公正（第二十四条）。"
+}
+},
+{
+"@type": "Question",
+"name": "求职者被AI面试系统淘汰，能要求说明理由吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以。通过自动化决策方式作出对个人权益有重大影响的决定，个人有权要求个人信息处理者予以说明，并有权拒绝仅通过自动化决策的方式作出决定（第二十四条第三款）。"
+}
+},
+{
+"@type": "Question",
+"name": "招聘简章写“限男性”“男性优先”违法吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可能构成就业歧视。《妇女权益保障法》第四十三条禁止在招录中限定男性或者规定男性优先、询问婚育情况、将妊娠测试作为入职体检项目等；《就业促进法》第二十六条要求提供平等就业机会，第六十二条规定劳动者可以起诉。"
+}
+},
+{
+"@type": "Question",
+"name": "以乙肝携带者为由拒绝录用，可以吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不可以。《就业促进法》第三十条规定，用人单位不得以是传染病病原携带者为由拒绝录用，但经医学鉴定在治愈前或者排除嫌疑前，不得从事法律、行政法规和国务院卫生行政部门规定禁止从事的易使传染病扩散的工作的除外。"
+}
+},
+{
+"@type": "Question",
+"name": "用AI筛选简历要不要做个人信息保护影响评估？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "应当事前进行。利用个人信息进行自动化决策、处理敏感个人信息、委托处理个人信息等情形，均属于《个人信息保护法》第五十五条规定应当事前开展影响评估并记录处理情况的情形。"
+}
+}
+]
+}
+</script>
+</body></html>
