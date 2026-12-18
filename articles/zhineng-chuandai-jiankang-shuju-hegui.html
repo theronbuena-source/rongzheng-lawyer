@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="心率、血氧、睡眠、体温等数据能够反映自然人健康状况，属于《个人信息保护法》第二十八条列举的医疗健康类敏感个人信息。处理此类数据应当具有特定的目的和充分的必要性，取得个人的单独同意，并告知处理敏感个人信息的必要性以及对个人权益的影响（第二十九条、第三十条）；事前应进行个人信息保护影响评估并对评估报告保存三年（第五十五条、第五十六条）。设备厂商与 App 运营者应按各自处理目的分别履行告知同意义务，构成共同处理的依法承担连带责任。">
+<meta name="keywords" content="智能穿戴,健康数据,敏感个人信息,单独同意,个人信息保护影响评估,个人信息保护法第二十八条,第二十九条,第五十五条,设备厂商,App运营者,血氧心率,个人信息泄露">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/zhineng-chuandai-jiankang-shuju-hegui.html" />
+<title>智能手表、手环采集健康数据的合规边界：敏感个人信息认定、设备与 App 的责任划分及单独同意</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../datacompliance.html">数据合规</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../datacompliance.html">数据合规</a> &rsaquo; 智能手表手环健康数据的合规边界</div><div class="cat">Data Compliance &amp; Privacy &bull; Wearable Health Data</div><h1>智能手表、手环采集健康数据的合规边界：敏感个人信息认定、设备与 App 的责任划分及单独同意</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：三项定性、三张清单</h2>
+<p>可穿戴设备的健康数据合规，绕不开三个判断：数据是不是敏感个人信息、谁是处理者、义务履行到什么程度。</p>
+<ol>
+<li><strong>定性：健康数据原则上属于敏感个人信息。</strong>《个人信息保护法》第二十八条以“生物识别、宗教信仰、特定身份、医疗健康、金融账户、行踪轨迹等信息，以及不满十四周岁未成年人的个人信息”界定敏感个人信息。可穿戴设备的心率、血氧、睡眠、运动、体温等数据，能够反映健康状况与疾病风险，落入“医疗健康”范畴，适用敏感个人信息规则。</li>
+<li><strong>主体：设备厂商、App 运营者、平台三方分离。</strong>在设备端采集并传输数据的厂商属于个人信息处理者；App 运营者独立决定处理目的和方式的，也是处理者；双方共同决定处理目的和方式的，构成共同处理（第二十条）。委托他人处理的，应当约定委托处理的目的、期限、种类、保护措施与双方权利义务（第二十一条）。</li>
+<li><strong>义务：告知、单独同意、影响评估与安全保障。</strong>处理敏感个人信息，应当具有特定的目的和充分的必要性，取得个人单独同意（第二十九条），并告知必要性及对个人权益的影响（第三十条）；事前进行个人信息保护影响评估，评估报告与处理记录至少保存三年（第五十五条、第五十六条）；同时采取法定安全措施（第五十一条）。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>“一揽子隐私政策勾选”不能替代单独同意。健康数据采集通常涉及多项功能（监测、报告、社交分享、保险或健康服务对接），应当按功能分别设置开关并逐项取得同意，且同意应当便于撤回。</div>
+
+<h2>二、为什么健康数据必须按敏感个人信息处理</h2>
+<p>判断是否属于敏感个人信息，核心不是数据是否“重要”，而是是否“一旦泄露或者非法使用，容易导致自然人的人格尊严受到侵害或者人身、财产安全受到危害”。可穿戴健康数据同时具备四项特征：</p>
+<ul>
+<li><strong>持续性与纵深性。</strong>设备以分钟级频率采集，较单次医疗检查更易形成完整的健康画像；</li>
+<li><strong>识别性。</strong>结合设备编号、账号、IP 等信息，可直接关联到特定自然人；</li>
+<li><strong>推断性。</strong>算法可从睡眠与心率推断心律异常、妊娠、压力或情绪状态，推断结果同样属于个人信息；</li>
+<li><strong>跨场景使用风险。</strong>数据常用于保险定价、健康管理、营销推送，一旦泛化使用，可能造成歧视性待遇。</li>
+</ul>
+<p>因此，即便企业在隐私政策中标注“数据已去标识化”，只要仍可结合其他信息重新识别个人，或者未达到无法识别且不能复原的程度，就不能主张排除个人信息保护规则的适用。</p>
+
+<h2>三、设备厂商、App 运营者与平台的责任划分</h2>
+<table>
+<tr><th>角色</th><th>典型行为</th><th>主要义务</th><th>责任形态</th></tr>
+<tr><td>设备厂商</td><td>设备端采集、固件级传输、云端存储</td><td>告知采集范围与用途；取得单独同意；保障传输安全；不得默认开启高频采集</td><td>独立处理者责任</td></tr>
+<tr><td>App 运营者</td><td>账号管理、报告生成、社交与增值服务</td><td>区分基础功能与附加功能；逐项同意；撤回同意与删除便利</td><td>独立处理者责任</td></tr>
+<tr><td>厂商与 App 共同决策</td><td>联合开发健康服务、数据共享</td><td>约定各自权利义务，向用户明确告知双方名称与联系方式</td><td>共同处理，连带责任（第二十条）</td></tr>
+<tr><td>受托处理方</td><td>云服务、算法分析</td><td>按约定处理，不得超出约定目的；协助履行义务</td><td>委托处理关系（第二十一条）</td></tr>
+</table>
+<p>实务中常见“设备归厂商、App 归第三方”的合作模式。若厂商在 App 首次启动时强制绑定账号并同步上传数据，即使 App 由第三方运营，厂商仍可能被认定为共同处理者，需就数据泄露等损害承担连带责任。</p>
+
+<h2>四、告知与单独同意的落地要求</h2>
+<p>依法处理敏感个人信息，告知义务比一般个人信息更重。《个人信息保护法》第三十条规定，除第十七条第一款规定的事项外，还应当向个人告知处理敏感个人信息的必要性以及对个人权益的影响。落地时把握四点：</p>
+<ol>
+<li><strong>告知分层。</strong>隐私政策作总体说明，弹窗就健康数据采集目的、范围、保存期限、是否共享作单独提示，不得以“详见隐私政策”一笔带过。</li>
+<li><strong>单独同意。</strong>不能与普通个人信息处理的同意合并；增加新用途或者向第三方提供时，应重新取得单独同意。</li>
+<li><strong>不得强迫同意。</strong>不同意处理健康数据而拒绝提供计步、时间显示等基础功能的，可能构成“以不同意即拒绝服务”的不当捆绑；撤回同意后应当提供删除或者匿名化处理路径。</li>
+<li><strong>不得强制收集无关信息。</strong>运动社交功能索取通讯录、位置信息应有明确必要性，超出范围的构成过度收集。</li>
+</ol>
+
+<h2>五、影响评估、安全措施与合规审计</h2>
+<p>依据第五十五条，处理敏感个人信息、利用个人信息进行自动化决策、委托处理、向他人提供个人信息、向境外提供等情形，应当事前进行个人信息保护影响评估，并对处理情况进行记录。评估内容包括：处理目的、处理方式等是否合法、正当、必要；对个人权益的影响及安全风险；所采取的保护措施是否合法、有效并与风险程度相适应（第五十六条第一款）；评估报告与处理记录至少保存三年（第二款）。</p>
+<p>此外，依据《个人信息保护合规审计管理办法》（国家互联网信息办公室令第18号，2025年5月1日施行），处理超过1000万人个人信息的个人信息处理者，应当每两年至少开展一次合规审计（第四条）；处理100万人以上个人信息的，应当指定个人信息保护负责人，负责合规审计工作（第十二条）。发生个人信息安全事件导致100万人以上个人信息或者10万人以上敏感个人信息泄露、篡改、丢失、毁损等情形，保护部门可以要求委托专业机构开展合规审计（第五条）。企业不得以“数据存储在境外”或者“用户自行选择同步”为由免除评估义务。</p>
+
+<h2>六、违规后果与争议抗辩的边界</h2>
+<ul>
+<li><strong>行政责任。</strong>违法处理敏感个人信息或者违反影响评估义务的，由履行个人信息保护职责的部门责令改正、给予警告、没收违法所得，拒不改正的处一百万元以下罚款；情节严重的，依第六十六条处五千万元以下或者上一年度营业额百分之五以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可或者营业执照。</li>
+<li><strong>民事责任。</strong>侵害个人信息权益造成损害的，处理者不能证明自己没有过错的，应当承担损害赔偿等侵权责任（第六十九条）；多主体共同侵权的，承担连带责任。</li>
+<li><strong>刑事责任。</strong>违反国家规定出售、提供或者非法获取健康数据，情节严重的，可能构成侵犯公民个人信息罪；拒不履行信息网络安全管理义务，造成严重后果的，亦可追责。</li>
+</ul>
+<p>抗辩层面，“用户已同意”并非万能。涉及处理目的超出必要范围、把健康数据用于保险核保或者精准营销的，即便取得同意，也可能因违反诚信原则与必要原则被认定无效。对于“是否属于敏感个人信息”“单独同意是否有效”等定性问题，各地执法与司法认定标准不完全一致，<strong>实务中存在争议</strong>。</p>
+
+<h2>七、常见问题</h2>
+<h3>手环、手表采集的心率、血氧、睡眠数据属于什么信息？</h3>
+<p>属于敏感个人信息。医疗健康信息是《个人信息保护法》第二十八条明确列举的敏感个人信息类型，可穿戴设备通过传感器持续采集并推算出健康状况、疾病风险的数据，具有同等的识别性与敏感性。</p>
+<h3>设备厂商和 App 谁对用户负责？</h3>
+<p>各自就其处理行为负责。设备厂商在设备端采集并上传数据的，属于个人信息处理者；App 运营者独立决定处理目的和方式的，亦为处理者；二者共同决定处理目的和方式的，构成共同处理，依法承担连带责任（第二十条）。</p>
+<h3>只让用户勾选一次隐私政策，够不够？</h3>
+<p>不够。处理敏感个人信息应当取得单独同意（第二十九条），不能以概括同意替代；还应当向个人告知处理敏感个人信息的必要性以及对个人权益的影响（第三十条）。同意应当是自愿、明确的，不得以拒绝提供其他功能为要挟。</p>
+<h3>企业处理这些数据前必须做影响评估吗？</h3>
+<p>必须。处理敏感个人信息、向他人提供个人信息等情形，应当事前进行个人信息保护影响评估并记录处理情况（第五十五条）；评估报告和处理记录应当至少保存三年（第五十六条）。</p>
+<h3>违规处理健康数据会有什么后果？</h3>
+<p>违法处理敏感个人信息，情节严重的，可处五千万元以下或者上一年度营业额百分之五以下罚款，并可责令暂停相关业务、吊销业务许可或营业执照；对直接负责的主管人员和其他直接责任人员可处罚款并禁止任职（第六十六条），构成犯罪的依法追究刑事责任。</p><h2>八、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国个人信息保护法》第四条、第十三条、第十四条、第十七条、第二十条、第二十一条、第二十八条、第二十九条、第三十条、第五十一条、第五十五条、第五十六条、第六十六条、第六十九条；《中华人民共和国数据安全法》第二十一条、第二十七条、第四十五条；《个人信息保护合规审计管理办法》（国家互联网信息办公室令第18号，2025年5月1日施行）第四条、第五条、第十二条。特别提示：可穿戴设备若具有医疗器械功能（如心电分析提示），还须遵守医疗器械注册与网络数据安全相关规定，具体目录与要求以药品监督管理部门公布为准；各地对健康数据是否属于“医疗健康信息”的个案认定存在差异，实务中存在争议。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>手环 App 收集心率睡眠数据，怎样才算合规授权</h3><p>设备端采集说明、App 隐私政策、授权弹窗与数据流向记录，是合规审查的四项基础材料。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="mingan-geren-xinxi-shibie-chuli-guize.html" class="related-card"><div class="rc-tag">Data Compliance • Personal Information</div><h4>敏感个人信息的识别与处理：范围界定、特定目的与充分必要性、单独同意</h4></a><a href="dandu-tongyi-guize.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Separate Consent</div><h4>个人信息「单独同意」的适用场景与取得方式：五项法定情形与常见瑕疵</h4></a><a href="yiliao-jiankang-shuju.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Health Data</div><h4>医疗健康数据处理的特殊规则与电子病历管理要求</h4></a><a href="geren-xinxi-yingxiang-pinggu.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Impact Assessment</div><h4>个人信息保护影响评估：五项法定情形、三项评估内容与三年记录保存要求</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../datacompliance.html">数据合规</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "智能手表、手环采集健康数据的合规边界：敏感个人信息认定、设备与 App 的责任划分及单独同意", "description": "心率、血氧、睡眠、体温等数据能够反映自然人健康状况，属于《个人信息保护法》第二十八条列举的医疗健康类敏感个人信息。处理此类数据应当具有特定的目的和充分的必要性，取得个人的单独同意，并告知处理敏感个人信息的必要性以及对个人权益的影响（第二十九条、第三十条）；事前应进行个人信息保护影响评估并对评估报告保存三年（第五十五条、第五十六条）。设备厂商与 App 运营者应按各自处理目的分别履行告知同意义务，构成共同处理的依法承担连带责任。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/zhineng-chuandai-jiankang-shuju-hegui.html"}, "datePublished": "2026-12-18", "dateModified": "2026-12-18"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "手环、手表采集的心率、血氧、睡眠数据属于什么信息？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "属于敏感个人信息。医疗健康信息是《个人信息保护法》第二十八条明确列举的敏感个人信息类型，可穿戴设备通过传感器持续采集并推算出健康状况、疾病风险的数据，具有同等的识别性与敏感性。"
+}
+},
+{
+"@type": "Question",
+"name": "设备厂商和 App 谁对用户负责？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "各自就其处理行为负责。设备厂商在设备端采集并上传数据的，属于个人信息处理者；App 运营者独立决定处理目的和方式的，亦为处理者；二者共同决定处理目的和方式的，构成共同处理，依法承担连带责任（第二十条）。"
+}
+},
+{
+"@type": "Question",
+"name": "只让用户勾选一次隐私政策，够不够？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不够。处理敏感个人信息应当取得单独同意（第二十九条），不能以概括同意替代；还应当向个人告知处理敏感个人信息的必要性以及对个人权益的影响（第三十条）。同意应当是自愿、明确的，不得以拒绝提供其他功能为要挟。"
+}
+},
+{
+"@type": "Question",
+"name": "企业处理这些数据前必须做影响评估吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "必须。处理敏感个人信息、向他人提供个人信息等情形，应当事前进行个人信息保护影响评估并记录处理情况（第五十五条）；评估报告和处理记录应当至少保存三年（第五十六条）。"
+}
+},
+{
+"@type": "Question",
+"name": "违规处理健康数据会有什么后果？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "违法处理敏感个人信息，情节严重的，可处五千万元以下或者上一年度营业额百分之五以下罚款，并可责令暂停相关业务、吊销业务许可或营业执照；对直接负责的主管人员和其他直接责任人员可处罚款并禁止任职（第六十六条），构成犯罪的依法追究刑事责任。"
+}
+}
+]
+}
+</script>
+</body></html>
