@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="协议控制（VIE）架构本身不当然无效，其效力取决于三层判断：是否违反外商投资准入负面清单（《外商投资法》第四条、第二十八条）、相关协议是否违反法律行政法规的强制性规定或者违背公序良俗（《民法典》第一百五十三条）、以及是否履行境外上市备案与数据合规义务。本文梳理 VIE 协议群的构成、效力认定规则、三类领域的差异及拆除回归的操作要点。">
+<meta name="keywords" content="VIE架构,协议控制,外商投资准入负面清单,外商投资法第二十八条,民法典第一百五十三条,境外上市备案,协议控制效力,股权代持,独家购买权,表决权委托,拆除VIE,红筹回归,外商投资安全审查">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/xieyi-kongzhi-vie-jiegou-xiaoli.html" />
+<title>协议控制（VIE）架构的效力与风险：外商投资准入、控制协议效力与回归上市的合规路径</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../corporate.html">公司股权与并购重组</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../corporate.html">公司股权与并购重组</a> &rsaquo; VIE协议控制架构是否有效</div><div class="cat">Corporate &amp; M&amp;A &bull; VIE Structure</div><h1>协议控制（VIE）架构的效力与风险：外商投资准入、控制协议效力与回归上市的合规路径</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：协议控制不当然无效，但要过“准入”与“公序良俗”两道关</h2>
+<p>协议控制（VIE，Variable Interest Entity）通常用于境外上市或者境外融资：境外上市主体在境内设立外商独资企业（WFOE），WFOE 与境内运营实体及其股东签署一系列协议，实现利润转移、表决权控制与股权回购安排。它的法律效力不是“一揽子认定”，而应分层判断：</p>
+<ol>
+<li><strong>行业准入层。</strong>《外商投资法》第四条确立准入前国民待遇加负面清单管理制度；第二十八条规定，外商投资准入负面清单规定禁止投资的领域，外国投资者不得投资；限制投资的领域，应当符合负面清单规定的条件。</li>
+<li><strong>协议效力层。</strong>依《民法典》第一百五十三条，违反法律、行政法规的强制性规定的民事法律行为无效，但是该强制性规定不导致该民事法律行为无效的除外；违背公序良俗的民事法律行为无效。</li>
+<li><strong>监管程序层。</strong>境内企业直接或者间接（包括协议控制）在境外发行证券或者上市，应当履行境外上市备案；涉及数据出境、网络安全审查、经营者集中的，还应履行相应程序。</li>
+</ol>
+<p>因此，在<strong>不属于外商投资准入负面清单</strong>的行业，VIE 架构本身一般不因“协议控制”而无效；在<strong>禁止或者限制外资</strong>的领域，以协议控制实质规避准入规定的，存在被认定无效或者被监管责令整改的风险。</p>
+<div class="tip"><strong>实务要点：</strong>判断 VIE 架构风险，第一步不是看协议怎么写，而是看境内运营实体的业务对应哪一条外商投资准入负面清单；第二步看控制协议是否具备真实商业目的、是否损害社会公共利益；第三步看境外上市备案与数据合规是否完成。</div>
+
+<h2>二、VIE协议群的构成与控制机制</h2>
+<p>VIE 不是单一合同，而是一组相互衔接的协议。常见文件包括：</p>
+<ul>
+<li><strong>独家服务协议。</strong>WFOE 向境内运营实体提供技术、咨询等服务，收取服务费，实现利润向 WFOE 转移。</li>
+<li><strong>独家购买权协议。</strong>WFOE 或者其指定主体享有在政策允许时购买境内运营实体股权的权利。</li>
+<li><strong>股权质押协议。</strong>境内股东将其持有的运营实体股权质押给 WFOE，担保协议履行。</li>
+<li><strong>表决权委托协议。</strong>境内股东将其股东会表决权、董事提名权委托给 WFOE 指定人员行使。</li>
+<li><strong>借款协议与配偶同意函。</strong>WFOE 向股东提供借款用于出资，股东配偶确认股权处置与质押安排。</li>
+</ul>
+<p>上述协议共同构成“利润转移—表决控制—股权锁定”的闭环。其效力分别按《民法典》合同编判断：一般民事合同只要不违反法律、行政法规的强制性规定，不违背公序良俗，即属有效；但若协议的目的整体在于规避外资准入，法院可能否定其效力。</p>
+
+<h2>三、效力认定的三条规则</h2>
+<p><strong>规则一：负面清单优先。</strong>《外商投资法》第二十八条与《外商投资准入特别管理措施（负面清单）》是判断外资能否投资的直接依据。负面清单之外的领域，按照内外资一致原则实施管理；负面清单之内的领域，禁止投资的不得投资，限制投资的应当符合股比、高管等要求。</p>
+<p><strong>规则二：区分“协议本身”与“协议目的”。</strong>法院通常不因协议采取控制结构而一概否定其效力，而是审查是否存在真实业务、是否实际规避准入、是否损害国家利益或者社会公共利益。涉及增值电信、新闻出版、广播电视等禁止或者限制领域的，风险显著高于一般制造业、消费行业。</p>
+<p><strong>规则三：监管备案不能替代民事效力。</strong>完成境外上市备案，只解决证券监管程序问题，不等于协议在民事上当然有效；反之，未备案也不当然导致协议无效，但可能面临行政处罚与上市障碍。</p>
+
+<h2>四、三类领域的效力风险对照</h2>
+<table>
+<tr><th>行业类型</th><th>外资准入</th><th>协议控制效力风险</th><th>主要风险点</th></tr>
+<tr><td>负面清单之外的一般行业</td><td>允许外资投资</td><td>低，通常不因架构本身无效</td><td>协议条款设计、税务与外汇合规</td></tr>
+<tr><td>限制类领域（要求中方控股、股比限制）</td><td>限制投资</td><td>中高，可能被认定规避准入</td><td>协议控制是否实质突破股比要求</td></tr>
+<tr><td>禁止类领域</td><td>禁止投资</td><td>高，可能被认定无效或者责令整改</td><td>公序良俗、国家利益、监管整改</td></tr>
+</table>
+<p>需要说明的是，VIE 架构的效力判断在司法实践中尚未形成统一规则，不同法院对“是否规避准入”“协议能否强制执行”存在不同认识，实务中存在争议。境外上市审核与境内监管也处于动态调整中，不能仅凭过往案例推断当前结论。</p>
+
+<h2>五、境外上市备案与拆除回归的操作要点</h2>
+<ol>
+<li><strong>境外上市备案。</strong>《境内企业境外发行证券和上市管理试行办法》要求境内企业直接或者间接在境外发行证券或者上市履行备案；协议控制企业应当如实说明架构安排、行业准入与合规情况，并提交法律意见与承诺。</li>
+<li><strong>数据与网络合规。</strong>VIE 企业若掌握重要数据、个人信息达到法定数量或者属于关键信息基础设施运营者，应履行数据出境安全评估、标准合同或者认证义务；涉及网络安全的，还应评估网络安全审查风险。</li>
+<li><strong>拆除（回归）安排。</strong>常见路径包括：境外投资者向境内人民币基金或者产业方转让股权、WFOE 回购运营实体股权、解除控制协议、办理外汇注销登记。拆除前应测算股权转让所得税、资金出境路径与员工期权处理。</li>
+<li><strong>控制协议的完善。</strong>协议应明确服务费定价依据、违约责任、争议解决条款（仲裁或者法院管辖）、协议终止与回购触发条件；避免出现显失公平、抽逃出资或者损害债权人利益的安排。</li>
+<li><strong>合规边界。</strong>协议控制不得用于规避出口管制、数据安全、反垄断审查等义务；涉及经营者集中的，应当依法申报（《反垄断法》第二十六条以下）。</li>
+</ol>
+<div class="tip"><strong>风险提示：</strong>VIE 架构的核心风险不是“协议签没签”，而是行业准入与监管政策变化。涉及外资准入、外汇、税务、数据出境等多个领域，且各地监管口径存在差异；境外上市备案与行业主管部门意见可能影响架构存续。投资并购中应当进行专项尽职调查，对效力风险作出独立判断。</div>
+
+<h2>六、常见问题</h2>
+<h3>VIE协议控制架构本身违法吗？</h3>
+<p>不当然违法。协议控制是境外上市主体通过外商独资企业（WFOE）与境内运营实体及其股东签署一系列控制协议实现的安排。</p>
+<h3>哪些行业的VIE架构效力风险最高？</h3>
+<p>外商投资准入负面清单中禁止投资的领域，以及限制投资且要求中方控股的领域，例如部分增值电信业务、新闻出版、广播电视等领域。法院会审查是否以协议控制实质规避外资准入；实务中存在争议，个案裁判并不统一。</p>
+<h3>协议控制协议一般包括哪些文件？</h3>
+<p>通常包括独家服务协议、独家购买权协议、股权质押协议、表决权委托协议、借款协议、配偶同意函等。各协议相互配合，实现利润转移、表决权控制与股权回购安排。协议效力按《民法典》合同编判断，但不得违反外商投资准入的强制性规定。</p>
+<h3>VIE企业去境外上市需要备案吗？</h3>
+<p>需要。境内企业直接或者间接（含VIE架构）在境外发行证券或者上市，应当依照《境内企业境外发行证券和上市管理试行办法》履行备案程序；同时涉及数据出境、网络安全审查等合规义务的，应当一并办理。</p>
+<h3>拆除VIE（回归境内）主要处理哪些问题？</h3>
+<p>需要处理外资准入、境外投资者退出、境内运营实体股权回购、外汇登记与资金出境、税务处理以及员工股权激励安排。拆除过程中要重点关注股权转让价格公允性、外资股东退出路径与人民币基金接盘的资金安排。</p><h2>七、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国外商投资法》第四条、第二十八条；《中华人民共和国民法典》第一百五十三条、第一百五十四条、第五百零二条；《中华人民共和国反垄断法》关于经营者集中申报的规定；《境内企业境外发行证券和上市管理试行办法》（中国证监会2023年发布，2023年3月31日施行）关于备案主体与备案程序的规定；《网络安全法》《数据安全法》《个人信息保护法》关于数据出境与安全评估的规定。上述规范性文件中，《外商投资法》《民法典》《反垄断法》《网络安全法》《数据安全法》《个人信息保护法》为法律，境外上市办法为部门规章。VIE 协议控制的民事效力、负面清单的具体适用以及备案审查尺度，实务中存在争议且监管政策动态调整，本文不构成对特定架构有效性的保证；请以全国人大、国务院、证监会及行业主管部门官方公布文本与最新监管口径为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>VIE协议控制架构是否合法有效</h3><p>行业准入目录、协议群文本、境外上市备案材料与数据合规评估，是判断架构风险的四个切入点。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="waishang-touzi-fumian-qingdan-xinxibaogao.html" class="related-card"><div class="rc-tag">Corporate & M&A • Foreign Investment</div><h4>外商投资的三道关口：准入负面清单、信息报告义务与并购境内企业的审查叠加</h4></a><a href="jingnei-qiye-jingwai-shangshi-beian-yiwu.html" class="related-card"><div class="rc-tag">Corporate &bull; Overseas Listing</div><h4>境内企业境外发行上市的备案义务：间接上市的认定标准与三个工作日时限</h4></a><a href="guquan-daichi-falv-fengxian.html" class="related-card"><div class="rc-tag">Corporate Law</div><h4>股权代持协议的效力认定、名义股东风险与隐名股东显名化路径</h4></a><a href="gudong-xieyi-yu-zhangcheng-chongtu.html" class="related-card"><div class="rc-tag">Corporate &amp; M&amp;A &bull; Shareholders Agreement</div><h4>股东协议与公司章程冲突时的适用顺序与救济路径</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../corporate.html">公司股权与并购重组</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "协议控制（VIE）架构的效力与风险：外商投资准入、控制协议效力与回归上市的合规路径", "description": "协议控制（VIE）架构本身不当然无效，其效力取决于三层判断：是否违反外商投资准入负面清单（《外商投资法》第四条、第二十八条）、相关协议是否违反法律行政法规的强制性规定或者违背公序良俗（《民法典》第一百五十三条）、以及是否履行境外上市备案与数据合规义务。本文梳理 VIE 协议群的构成、效力认定规则、三类领域的差异及拆除回归的操作要点。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/xieyi-kongzhi-vie-jiegou-xiaoli.html"}, "datePublished": "2026-12-20", "dateModified": "2026-12-20"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "VIE协议控制架构本身违法吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不当然违法。协议控制是境外上市主体通过外商独资企业（WFOE）与境内运营实体及其股东签署一系列控制协议实现的安排。"
+}
+},
+{
+"@type": "Question",
+"name": "哪些行业的VIE架构效力风险最高？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "外商投资准入负面清单中禁止投资的领域，以及限制投资且要求中方控股的领域，例如部分增值电信业务、新闻出版、广播电视等领域。法院会审查是否以协议控制实质规避外资准入；实务中存在争议，个案裁判并不统一。"
+}
+},
+{
+"@type": "Question",
+"name": "协议控制协议一般包括哪些文件？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "通常包括独家服务协议、独家购买权协议、股权质押协议、表决权委托协议、借款协议、配偶同意函等。各协议相互配合，实现利润转移、表决权控制与股权回购安排。协议效力按《民法典》合同编判断，但不得违反外商投资准入的强制性规定。"
+}
+},
+{
+"@type": "Question",
+"name": "VIE企业去境外上市需要备案吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "需要。境内企业直接或者间接（含VIE架构）在境外发行证券或者上市，应当依照《境内企业境外发行证券和上市管理试行办法》履行备案程序；同时涉及数据出境、网络安全审查等合规义务的，应当一并办理。"
+}
+},
+{
+"@type": "Question",
+"name": "拆除VIE（回归境内）主要处理哪些问题？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "需要处理外资准入、境外投资者退出、境内运营实体股权回购、外汇登记与资金出境、税务处理以及员工股权激励安排。拆除过程中要重点关注股权转让价格公允性、外资股东退出路径与人民币基金接盘的资金安排。"
+}
+}
+]
+}
+</script>
+</body></html>

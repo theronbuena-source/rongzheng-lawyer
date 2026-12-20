@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="网络货运平台（无车承运）以承运人身份与托运人签订运输合同并开具增值税专用发票，是否构成虚开，取决于运输业务是否真实。依《最高人民法院、最高人民检察院关于办理危害税收征管刑事案件适用法律若干问题的解释》（法释〔2024〕4号）第十条，没有实际业务开票、有实际业务但超过实际应抵扣税额开票等五种情形属于虚开；第十一条规定虚开税款数额十万元以上入罪、五十万元以上为数额较大、五百万元以上为数额巨大。本文梳理业务真实性认定、资金回流识别与辩护要点。">
+<meta name="keywords" content="网络货运平台,无车承运,虚开增值税专用发票,法释2024年4号第十条,运输业务真实性,资金回流,平台代开,个体司机,进项抵扣,刑法第二百零五条,虚开数额标准,交运规2019年12号,税总函2019年405号">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/wangluo-huoyun-pingtai-xukai-rending.html" />
+<title>网络货运平台虚开增值税专用发票的认定：运输业务真实性、平台代开与司机进项的边界</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../criminal.html">刑事辩护</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../criminal.html">刑事辩护</a> &rsaquo; 网络货运平台虚开怎么认定</div><div class="cat">Criminal Defense &bull; Tax Crime</div><h1>网络货运平台虚开增值税专用发票的认定：运输业务真实性、平台代开与司机进项的边界</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：运输业务是否真实，是网络货运平台虚开的分水岭</h2>
+<p>网络货运（俗称“无车承运”）是指经营者依托互联网平台整合配置运输资源，以承运人身份与托运人签订运输合同，委托实际承运人完成道路货物运输，承担承运人责任的道路货物运输经营活动（《网络平台道路货物运输经营管理暂行办法》）。平台向货主开具增值税专用发票，是否构成虚开，应按以下顺序判断：</p>
+<ol>
+<li><strong>有没有真实运输业务。</strong>平台实际组织运输、货主实际取得运输服务、司机实际完成运输的，属于真实业务，开具发票具有交易基础；没有实际业务而开票，或者有业务但开具超过实际应抵扣税额的发票，属于虚开。</li>
+<li><strong>是否符合法释〔2024〕4号第十条的虚开情形。</strong>（一）没有实际业务开票；（二）有实际应抵扣业务，但开具超过实际应抵扣业务对应税款的发票；（三）对依法不能抵扣税款的业务，通过虚构交易主体开票；（四）非法篡改发票相关电子信息；（五）违反规定以其他手段虚开。</li>
+<li><strong>是否达到数额标准。</strong>依第十一条，虚开税款数额在十万元以上，依照《刑法》第二百零五条定罪处罚；五十万元以上、五百万元以上，分别认定为“数额较大”“数额巨大”。</li>
+</ol>
+<p>特别要注意第十条第二款的但书：<strong>为虚增业绩、融资、贷款等不以骗抵税款为目的，没有因抵扣造成税款被骗损失的，不以本罪论处</strong>，构成其他犯罪的依法以其他犯罪追究刑事责任。这一但书为部分“有票无财”型平台案件提供了出罪或者改变定性的空间。</p>
+<div class="tip"><strong>实务要点：</strong>网络货运平台案件的核心证据不是发票本身，而是“运单—轨迹—司机—车辆—结算—回单”能否形成闭环。平台把业务真实链条保存得越完整，越能抵御虚开指控；反之，仅有发票和资金流水，风险极高。</div>
+
+<h2>二、网络货运的开票链条与常见风险模式</h2>
+<p>典型的网络货运业务链条是：货主在平台下单—平台以承运人身份接单—平台委托个体司机或者车队实际运输—司机通过平台结算运费—平台向货主开具增值税专用发票。由于个体司机大多为小规模纳税人，无法自行开具增值税专用发票，试点政策允许符合条件的网络货运企业为会员司机代开增值税专用发票（税总函〔2019〕405号）。平台的进项主要来自代开司机发票、油卡、通行费以及地方财政奖补。</p>
+<p>常见高风险模式包括：</p>
+<ul>
+<li><strong>空转开票。</strong>平台没有实际运输，仅与货主签订形式合同，按开票金额收取“点子费”，资金走账后回流至货主或者其关联方。</li>
+<li><strong>虚增里程与吨位。</strong>存在真实运输，但平台按照货主要求虚增运费金额或者拆分订单，超过实际业务对应税额开票。</li>
+<li><strong>借用司机身份。</strong>平台收集、购买司机身份信息与车辆信息，伪造注册与接单记录，用于代开发票。</li>
+<li><strong>运单与轨迹脱节。</strong>运单显示起运地、目的地与车辆轨迹明显不符，或者同一车辆在同一时段承接多笔跨省运输。</li>
+<li><strong>财政奖补异化。</strong>平台以地方税收返还为主要利润来源，放松业务审核，甚至主动招揽“开票客户”。</li>
+</ul>
+
+<h2>三、业务真实性的证据审查：六组材料</h2>
+<p>判断运输业务是否真实，应当围绕以下六组材料交叉核对：</p>
+<ol>
+<li><strong>合同与订单。</strong>货主与平台之间的运输合同、平台与司机之间的承运或者撮合记录，关注合同主体、费率、结算方式是否与实际一致。</li>
+<li><strong>运单与轨迹。</strong>平台运单、北斗或者 GPS 轨迹、装卸货定位、电子围栏记录；轨迹应当覆盖起运地至目的地的合理路线。</li>
+<li><strong>货物与单证。</strong>出库单、过磅单、装箱单、签收单、回单、保险单，核对货物名称、数量、时间与运单是否吻合。</li>
+<li><strong>司机与车辆。</strong>司机实名注册信息、驾驶证、行驶证、车辆营运证、接单与完单记录；排查是否借用、冒用他人身份。</li>
+<li><strong>资金结算。</strong>货主付款、平台向司机结算的银行流水、第三方支付记录、油卡与通行费充值记录；关注是否存在资金回流、扣除开票费后返款。</li>
+<li><strong>发票流。</strong>平台开票明细与运单、结算单的对应关系，税率与征收率，是否存在无对应业务的“汇总开票”。</li>
+</ol>
+
+<h2>四、真实业务与虚开业务的对照</h2>
+<table>
+<tr><th>审查项</th><th>真实运输业务</th><th>虚开高风险特征</th><th>证据要点</th></tr>
+<tr><td>货主需求</td><td>有真实的货物运输需求与贸易背景</td><td>无货可运，或货主仅为取得进项发票</td><td>贸易合同、出库单、上下游流水</td></tr>
+<tr><td>运输过程</td><td>有运单、轨迹、装卸货与回单</td><td>运单与轨迹不符、无回单、轨迹缺失</td><td>北斗/GPS 轨迹、回单、签收记录</td></tr>
+<tr><td>司机与车辆</td><td>司机实名注册、车辆信息真实</td><td>借用身份、同一司机大量异常接单</td><td>注册信息、驾驶证、行驶证、完单记录</td></tr>
+<tr><td>资金结算</td><td>按运费标准结算，流向合理</td><td>资金回流、扣除开票费、金额与运单不符</td><td>银行流水、支付记录、油卡通行费</td></tr>
+<tr><td>发票</td><td>开票金额与实际运费一致</td><td>超实际业务开票、集中顶额开票、无对应运单</td><td>开票明细、运单匹配表、税务稽查报告</td></tr>
+</table>
+<p>对“有真实业务但超额开票”的，应当将真实部分与虚增部分分开核算；对“同一购销业务既虚开进项又虚开销项”的，依第十一条以其中较大的数额计算，不重复累计。虚开税款数额的计算应以实际虚开税额为基础，已转出进项或者补缴税款的，可以在量刑时评价，但不当然扣减虚开数额。</p>
+
+<h2>五、辩护要点与合规路径</h2>
+<ol>
+<li><strong>业务真实性抗辩。</strong>调取平台后台数据、轨迹、回单、司机证言与结算记录，证明存在真实运输；对控方证据的完整性提出质疑，特别是仅有资金回流而无业务反证的案件。</li>
+<li><strong>主观目的之辩。</strong>结合第十条第二款但书，审查平台是否以骗取国家税款为目的、是否造成税款被骗损失。为虚增业绩、融资、贷款而开票，或者受票方未实际抵扣的，争取不以虚开增值税专用发票罪论处，或者按其他罪名评价。</li>
+<li><strong>补缴与合规从宽。</strong>及时补缴税款、滞纳金，配合税务机关追缴，开展合规整改；符合条件的，依认罪认罚从宽制度、涉案企业合规改革争取从宽处理。</li>
+</ol>
+<div class="tip"><strong>风险提示：</strong>网络货运平台涉及的罪名不限于虚开增值税专用发票罪，还可能涉及虚开发票罪、非法出售增值税专用发票罪、逃税罪以及帮助信息网络犯罪活动罪等；受票货主可能面临进项转出、补税、罚款乃至刑事追诉。平台业务真实性的认定、但书的适用以及数额计算在各地裁判中存在差异，实务中存在争议；具体应以法释〔2024〕4号现行有效文本及办案地口径为准。</div>
+
+<h2>六、常见问题</h2>
+<h3>网络货运平台给货主开运输发票，一定构成虚开吗？</h3>
+<p>不一定。网络货运经营者以承运人身份与托运人签订运输合同、组织实际承运人完成运输并承担承运人责任的，属于真实运输业务，开具增值税专用发票具有业务基础。</p>
+<h3>平台有真实业务，但部分订单是刷出来的，怎么计算虚开数额？</h3>
+<p>应当剔除有真实运输对应的部分，仅就无真实业务或者超过实际应抵扣税额的部分计算。法释〔2024〕4号第十一条还规定，以同一购销业务名义既虚开进项又虚开销项的，以其中较大的数额计算，不能重复累计。</p>
+<h3>资金回流是否必然证明虚开？</h3>
+<p>资金回流是重要线索，但不是充分条件。要结合回流的原因、时间、金额与运输业务的对应关系判断：正常垫付、代收代付、油卡结算也可能形成资金往来。控方仍需证明没有真实运输业务或者超过实际业务开票。</p>
+<h3>个体司机不能开专票，平台代开合法吗？</h3>
+<p>在符合网络货运经营及代开试点规定的条件下，平台可以为会员司机代开增值税专用发票；超出试点范围、为无真实业务的司机或者货主虚开，或者以代开名义收取开票费的，存在刑事风险。</p>
+<h3>平台被查，普通员工和财务人员会被追责吗？</h3>
+<p>取决于其是否明知虚开、是否参与决策与实施、在共同犯罪中的地位作用。仅按流程操作、不知情且未获额外利益的员工，可主张不构成犯罪；明知并参与的，可结合其作用争取从犯、坦白、认罪认罚等从宽情节。</p><h2>七、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国刑法》第二百零五条（虚开增值税专用发票、用于骗取出口退税、抵扣税款发票罪，第二款单位犯罪，第三款虚开行为类型）、第二百零五条之一（虚开发票罪）、第二百零一条（逃税罪）；《最高人民法院、最高人民检察院关于办理危害税收征管刑事案件适用法律若干问题的解释》（法释〔2024〕4号，2024年3月20日施行）第十条（虚开的五种情形及第二款但书）、第十一条（十万元入罪、五十万元数额较大、五百万元数额巨大，进销项按较大数额计算）、第十二条（虚开发票罪的认定）、第十三条（虚开发票情节严重标准）；《网络平台道路货物运输经营管理暂行办法》（交运规〔2019〕12号）关于网络货运经营者承运人地位与责任的规定；《国家税务总局关于开展网络平台道路货物运输企业代开增值税专用发票试点工作的通知》（税总函〔2019〕405号）关于试点企业代开专票的规定。上述规范性文件中，刑法为法律，法释〔2024〕4号为司法解释，暂行办法为部门规范性文件，税总函为部门工作文件。网络货运平台业务真实性标准、代开范围及但书的适用，实务中存在争议，具体以现行有效文本及办案地口径为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>网络货运平台被查虚开，如何判断业务是否真实</h3><p>运输合同、运单轨迹、装卸货记录、回单、结算与资金流水、司机与车辆信息，是还原真实业务链条的六组证据。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="linghuo-yonggong-pingtai-xukai-rending.html" class="related-card"><div class="rc-tag">Criminal Defense &bull; Tax Crime</div><h4>灵活用工平台的虚开认定：委托代征边界、「业务真实性」举证与用工企业的进项风险</h4></a><a href="xukai-zhenshi-jiaoyi-guakao-jingying-rending.html" class="related-card"><div class="rc-tag">Criminal Defense • Tax Crime</div><h4>虚开案件中的「真实交易」抗辩与挂靠经营认定：主体、票货与资金的三重核对</h4></a><a href="xukai-zengzhishui-fapiao-zui.html" class="related-card"><div class="rc-tag">Criminal Defense &middot; Tax Crimes</div><h4>虚开增值税专用发票罪的入罪与数额标准：五类虚开情形、十万元起点与目的性出罪抗辩</h4></a><a href="waizongfu-daiban-tuishui-xingshi-fengxian.html" class="related-card"><div class="rc-tag">Criminal Defense &bull; Tax Crime</div><h4>外贸综合服务企业代办退税的刑事风险：假自营真代理、连带责任与责任主体划分</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../criminal.html">刑事辩护</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "网络货运平台虚开增值税专用发票的认定：运输业务真实性、平台代开与司机进项的边界", "description": "网络货运平台（无车承运）以承运人身份与托运人签订运输合同并开具增值税专用发票，是否构成虚开，取决于运输业务是否真实。依《最高人民法院、最高人民检察院关于办理危害税收征管刑事案件适用法律若干问题的解释》（法释〔2024〕4号）第十条，没有实际业务开票、有实际业务但超过实际应抵扣税额开票等五种情形属于虚开；第十一条规定虚开税款数额十万元以上入罪、五十万元以上为数额较大、五百万元以上为数额巨大。本文梳理业务真实性认定、资金回流识别与辩护要点。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/wangluo-huoyun-pingtai-xukai-rending.html"}, "datePublished": "2026-12-20", "dateModified": "2026-12-20"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "网络货运平台给货主开运输发票，一定构成虚开吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不一定。网络货运经营者以承运人身份与托运人签订运输合同、组织实际承运人完成运输并承担承运人责任的，属于真实运输业务，开具增值税专用发票具有业务基础。"
+}
+},
+{
+"@type": "Question",
+"name": "平台有真实业务，但部分订单是刷出来的，怎么计算虚开数额？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "应当剔除有真实运输对应的部分，仅就无真实业务或者超过实际应抵扣税额的部分计算。法释〔2024〕4号第十一条还规定，以同一购销业务名义既虚开进项又虚开销项的，以其中较大的数额计算，不能重复累计。"
+}
+},
+{
+"@type": "Question",
+"name": "资金回流是否必然证明虚开？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "资金回流是重要线索，但不是充分条件。要结合回流的原因、时间、金额与运输业务的对应关系判断：正常垫付、代收代付、油卡结算也可能形成资金往来。控方仍需证明没有真实运输业务或者超过实际业务开票。"
+}
+},
+{
+"@type": "Question",
+"name": "个体司机不能开专票，平台代开合法吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "在符合网络货运经营及代开试点规定的条件下，平台可以为会员司机代开增值税专用发票；超出试点范围、为无真实业务的司机或者货主虚开，或者以代开名义收取开票费的，存在刑事风险。"
+}
+},
+{
+"@type": "Question",
+"name": "平台被查，普通员工和财务人员会被追责吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "取决于其是否明知虚开、是否参与决策与实施、在共同犯罪中的地位作用。仅按流程操作、不知情且未获额外利益的员工，可主张不构成犯罪；明知并参与的，可结合其作用争取从犯、坦白、认罪认罚等从宽情节。"
+}
+}
+]
+}
+</script>
+</body></html>

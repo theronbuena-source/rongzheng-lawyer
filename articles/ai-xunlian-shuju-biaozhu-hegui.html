@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="人工智能训练数据标注外包并非简单的数据处理服务。委托方与标注方之间构成个人信息委托处理关系的，应当签订委托处理协议并监督受托方（《个人信息保护法》第二十一条）；训练数据使用应当具有合法来源，不得侵害知识产权和个人信息权益（《生成式人工智能服务管理暂行办法》第七条）；涉及敏感个人信息、人脸与语音标注的，还须取得单独同意（第二十九条）。本文梳理标注外包的三重审查、合同条款与出境合规。">
+<meta name="keywords" content="AI训练数据,数据标注,标注外包,数据来源合法,个人信息委托处理,个人信息保护法第二十一条,单独同意,敏感个人信息,著作权合理使用,生成式人工智能服务管理暂行办法第七条,数据出境,标注成果归属,众包标注">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/ai-xunlian-shuju-biaozhu-hegui.html" />
+<title>人工智能训练数据的标注外包合规：数据来源合法性、个人信息委托处理与著作权边界</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../datacompliance.html">数据合规</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../datacompliance.html">数据合规</a> &rsaquo; AI训练数据标注如何合规</div><div class="cat">Data Compliance &amp; Privacy &bull; AI Training Data Labeling</div><h1>人工智能训练数据的标注外包合规：数据来源合法性、个人信息委托处理与著作权边界</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：标注外包要过“来源、个人信息、著作权”三道关</h2>
+<p>人工智能训练数据的标注，通常由 AI 企业将图片、文本、语音等原始数据交给外包标注公司或者众包平台，由标注员打标签、分类、校对。看似劳务外包，法律上却可能同时触发个人信息保护、数据安全与著作权三项义务：</p>
+<ol>
+<li><strong>数据来源合法。</strong>《生成式人工智能服务管理暂行办法》第七条规定，生成式人工智能服务提供者应当依法开展预训练、优化训练等训练数据处理活动，使用具有合法来源的数据和基础模型；涉及知识产权的，不得侵害他人依法享有的知识产权；涉及个人信息的，应当取得个人同意或者符合法律、行政法规规定的其他情形。</li>
+<li><strong>个人信息委托处理。</strong>委托方与标注方之间构成委托处理关系的，应当依《个人信息保护法》第二十一条签订委托处理协议，约定处理目的、期限、方式、信息种类、保护措施及双方权利义务，并对受托方的处理活动进行监督；受托方未经同意不得转委托。</li>
+<li><strong>著作权与内容合规。</strong>训练数据中的图片、文章、音视频可能受著作权保护；标注规则不得指导标注员嵌入违法信息或者歧视性内容；标注成果的归属应在合同中明确（《著作权法》第十九条）。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>标注外包合同不能只写“提供数据标注服务、按件结算”。至少应当配套四份文件：数据来源与授权陈述保证、个人信息委托处理协议、保密与数据安全承诺、标注成果知识产权归属条款。</div>
+
+<h2>二、数据来源合法性：授权链与四类高风险来源</h2>
+<p>来源审查应当追溯到原始数据的取得环节，而不是仅看外包商的口头承诺。常见高风险来源包括：</p>
+<ul>
+<li><strong>网络爬取数据。</strong>爬取公开网页可能违反目标网站的用户协议或者技术措施，涉及著作权复制、不正当竞争，甚至非法获取计算机信息系统数据罪；应当审查爬取对象、robots 协议、授权许可与数据内容。</li>
+<li><strong>购买的数据集。</strong>要求供应商提供授权链文件，确认其有权将数据用于 AI 训练与转授权；对来源不明的“成品数据集”保持警惕。</li>
+<li><strong>用户生成内容。</strong>平台用户上传的图片、评价、聊天记录可能包含个人信息与第三方作品，应当核查平台条款中的授权范围是否覆盖 AI 训练用途。</li>
+<li><strong>内部业务数据。</strong>客户名单、病历、简历、客服录音等属于个人信息或者敏感个人信息，用于训练前应当完成合法性基础审查与脱敏。</li>
+</ul>
+<p>委托方应当在合同中要求标注方承诺数据来源合法、不含违法信息，并约定因数据来源瑕疵引发第三方索赔时的赔偿责任；同时保留对标注方的审计权与数据删除指示权。</p>
+
+<h2>三、个人信息委托处理：协议、同意与安全措施</h2>
+<p>《个人信息保护法》第二十一条要求委托方与受托方约定委托处理的目的、期限、处理方式、个人信息的种类、保护措施以及双方的权利义务，并对受托方的处理活动进行监督。受托方应当按照约定处理个人信息，不得超出约定的处理目的、处理方式；委托合同不生效、无效、被撤销或者终止的，受托方应当将个人信息返还或者删除，不得保留。</p>
+<p>涉及敏感个人信息的标注，需注意三点：其一，处理敏感个人信息应当具有特定的目的和充分的必要性，并采取严格保护措施（第二十八条）；其二，应当取得个人的单独同意（第二十九条）；其三，应当事先进行个人信息保护影响评估并记录处理情况，记录至少保存三年（第五十五条、第五十六条）。人脸、声纹、医疗健康、行踪轨迹、金融账户等属于常见敏感个人信息。</p>
+<p>标注作业现场的管理同样重要：标注人员应当签署保密协议，账号实行最小权限与分级审批，作业终端禁止接入外网或者使用个人存储设备，数据导出应当留痕，项目结束后按约定删除或者返还数据。</p>
+
+<h2>四、三组义务的对照与责任分配</h2>
+<table>
+<tr><th>审查维度</th><th>核心义务</th><th>常见风险</th><th>合同条款要点</th></tr>
+<tr><td>数据来源</td><td>具有合法来源，不侵害知识产权与个人信息权益（生成式AI暂行办法第七条）</td><td>爬取、盗版、未经授权转售、来源不明数据集</td><td>来源陈述保证、授权链文件、第三方索赔赔偿</td></tr>
+<tr><td>个人信息</td><td>委托处理协议、单独同意、影响评估、安全措施（个保法第二十一条、第二十八条、第二十九条、第五十五条）</td><td>敏感信息未脱敏、转委托、数据留存超期、标注员泄露</td><td>委托处理协议、禁止转委托、删除返还、审计权</td></tr>
+<tr><td>著作权与内容</td><td>使用作品应获授权或者符合合理使用；标注内容合法（著作权法第十条、第二十四条）</td><td>训练使用是否构成合理使用存在争议；标注内容含违法信息</td><td>成果归属、标注规范、内容审核与处置</td></tr>
+<tr><td>数据出境</td><td>向境外提供须履行安全评估、标准合同或者认证义务（个保法第三十八条至第四十条）</td><td>境外团队远程访问、云标注平台服务器在境外</td><td>出境条款、单独同意、备案与评估配合</td></tr>
+</table>
+
+<h2>五、标注外包合同的六项必备条款</h2>
+<ol>
+<li><strong>数据处理条款。</strong>明确委托处理的目的、期限、方式、信息种类、处理地点与安全措施；禁止转委托，确需转委托的须经书面同意并承担连带责任。</li>
+<li><strong>来源与授权条款。</strong>标注方承诺数据来源合法、已取得必要授权；提供授权链文件；因来源瑕疵导致的索赔由标注方承担并赔偿委托方损失。</li>
+<li><strong>安全与人员管理条款。</strong>标注人员背景审查、保密协议、最小权限、操作留痕、禁止将数据带离作业场所；发生泄露事件的通知时限与应急配合义务。</li>
+<li><strong>知识产权条款。</strong>明确标注成果、标注规则、衍生数据集的著作权归属与使用范围；委托方对标注成果享有排他使用权，标注方不得将数据用于自身模型训练或者向第三方提供。</li>
+<li><strong>删除与返还条款。</strong>合同终止或者委托方要求时，标注方应及时返还或者删除全部数据及其副本，并出具书面确认；保留审计与检查权。</li>
+<li><strong>违约与合规条款。</strong>约定数据泄露、违规使用、转委托的违约金与赔偿责任；标注方配合委托方履行个人信息保护影响评估、数据出境评估及监管检查。</li>
+</ol>
+<div class="tip"><strong>风险提示：</strong>训练数据使用受著作权保护的作品是否构成合理使用，现行《著作权法》第二十四条并未专门规定，司法实践中对商业性 AI 训练的态度存在差异，实务中存在争议。此外，大规模标注外包可能涉及众包人员的个人信息与劳动关系问题；境外标注与云平台存储还会触发数据出境合规。建议在项目启动前完成数据来源尽调与个人信息保护影响评估，并保留完整的授权链与处理记录。</div>
+
+<h2>六、常见问题</h2>
+<h3>AI公司把数据标注外包出去，还需要承担个人信息保护责任吗？</h3>
+<p>需要。委托处理个人信息的，委托方应当与受托方约定处理目的、期限、方式、信息种类、保护措施及双方权利义务，并对受托方的处理活动进行监督（《个人信息保护法》第二十一条）。</p>
+<h3>训练数据可以用爬虫抓取吗？</h3>
+<p>数据来源必须合法。《生成式人工智能服务管理暂行办法》第七条要求使用具有合法来源的数据和基础模型，涉及个人信息、商业秘密、知识产权的，不得侵害他人依法享有的权益。</p>
+<h3>标注人员看到人脸、病历、语音等敏感信息，怎么处理？</h3>
+<p>涉及敏感个人信息的标注应当取得单独同意（《个人信息保护法》第二十九条），并具有特定目的和充分必要性；同时应采取去标识化、加密、最小权限、访问留痕等措施。有条件时应在标注前完成脱敏或者匿名化处理。</p>
+<h3>外包标注成果的知识产权归谁？</h3>
+<p>委托创作的作品，著作权归属由委托人和受托人合同约定；没有约定或者约定不明确的，著作权属于受托人（《著作权法》第十九条）。为避免争议，标注合同应当明确标注规则、标注成果及衍生数据集的著作权、使用范围与二次开发权利。</p>
+<h3>把标注任务交给境外团队做，需要办理数据出境吗？</h3>
+<p>需要判断是否构成数据出境。向境外提供个人信息或者重要数据的，应当履行安全评估、标准合同或者认证等义务（《个人信息保护法》第三十八条至第四十条）；境外团队远程访问境内数据的，通常也可能被认定为数据出境，应事先完成合规评估。</p><h2>七、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国民法典》第一百一十一条、第一千零三十四条至第一千零三十九条；《中华人民共和国个人信息保护法》第十三条、第十七条、第二十一条、第二十八条、第二十九条、第三十八条、第三十九条、第四十条、第五十五条、第五十六条、第五十一条、第六十六条；《中华人民共和国数据安全法》第二十七条、第二十八条、第三十一条；《中华人民共和国著作权法》第十条、第十九条、第二十四条、第五十二条、第五十三条；《生成式人工智能服务管理暂行办法》（国家网信办等七部门，2023年8月15日施行）第四条、第七条、第九条、第十一条、第十二条；《人工智能生成合成内容标识办法》（2025年3月14日发布，2025年9月1日施行）关于显式标识与隐式标识的规定。上述规范性文件中，法律由全国人大常委会通过，暂行办法与标识办法为部门规章。训练数据合理使用的界限、委托处理与独立处理的区分，实务中存在争议；具体以现行有效文本及主管部门监管口径为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>AI训练数据标注外包，怎么签合同才合规</h3><p>数据来源授权链、标注人员与场所、个人信息处理协议、出境安排，是标注外包尽调的四项清单。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="shengchengshi-ai-fuwu-hegui.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Generative AI</div><h4>生成式人工智能服务提供者的合规义务：训练数据、内容标识、安全评估与算法备案</h4></a><a href="aigc-zhuzuoquan-guishu.html" class="related-card"><div class="rc-tag">Data Compliance</div><h4>人工智能生成内容的著作权归属与训练数据侵权风险</h4></a><a href="geren-xinxi-weituo-gongtong-chuli.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Entrusted Processing</div><h4>个人信息委托处理与共同处理的责任划分：受托人义务、连带责任与合同条款</h4></a><a href="shuju-laiyuan-hefaxing-shencha.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Data Provenance</div><h4>数据来源合法性的三道核查与四类瑕疵：交易合同的责任分配怎么做</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../datacompliance.html">数据合规</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "人工智能训练数据的标注外包合规：数据来源合法性、个人信息委托处理与著作权边界", "description": "人工智能训练数据标注外包并非简单的数据处理服务。委托方与标注方之间构成个人信息委托处理关系的，应当签订委托处理协议并监督受托方（《个人信息保护法》第二十一条）；训练数据使用应当具有合法来源，不得侵害知识产权和个人信息权益（《生成式人工智能服务管理暂行办法》第七条）；涉及敏感个人信息、人脸与语音标注的，还须取得单独同意（第二十九条）。本文梳理标注外包的三重审查、合同条款与出境合规。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/ai-xunlian-shuju-biaozhu-hegui.html"}, "datePublished": "2026-12-20", "dateModified": "2026-12-20"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "AI公司把数据标注外包出去，还需要承担个人信息保护责任吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "需要。委托处理个人信息的，委托方应当与受托方约定处理目的、期限、方式、信息种类、保护措施及双方权利义务，并对受托方的处理活动进行监督（《个人信息保护法》第二十一条）。"
+}
+},
+{
+"@type": "Question",
+"name": "训练数据可以用爬虫抓取吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "数据来源必须合法。《生成式人工智能服务管理暂行办法》第七条要求使用具有合法来源的数据和基础模型，涉及个人信息、商业秘密、知识产权的，不得侵害他人依法享有的权益。"
+}
+},
+{
+"@type": "Question",
+"name": "标注人员看到人脸、病历、语音等敏感信息，怎么处理？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "涉及敏感个人信息的标注应当取得单独同意（《个人信息保护法》第二十九条），并具有特定目的和充分必要性；同时应采取去标识化、加密、最小权限、访问留痕等措施。有条件时应在标注前完成脱敏或者匿名化处理。"
+}
+},
+{
+"@type": "Question",
+"name": "外包标注成果的知识产权归谁？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "委托创作的作品，著作权归属由委托人和受托人合同约定；没有约定或者约定不明确的，著作权属于受托人（《著作权法》第十九条）。为避免争议，标注合同应当明确标注规则、标注成果及衍生数据集的著作权、使用范围与二次开发权利。"
+}
+},
+{
+"@type": "Question",
+"name": "把标注任务交给境外团队做，需要办理数据出境吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "需要判断是否构成数据出境。向境外提供个人信息或者重要数据的，应当履行安全评估、标准合同或者认证等义务（《个人信息保护法》第三十八条至第四十条）；境外团队远程访问境内数据的，通常也可能被认定为数据出境，应事先完成合规评估。"
+}
+}
+]
+}
+</script>
+</body></html>
