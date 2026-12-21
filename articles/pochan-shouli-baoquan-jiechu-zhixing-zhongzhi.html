@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="人民法院受理破产申请后，有关债务人财产的保全措施应当解除，执行程序应当中止（《企业破产法》第十九条）；未依法中止的，采取执行措施的单位应当纠正，执行回转的财产属于债务人财产（《破产法解释二》第五条）；有关债务人的民事诉讼只能向受理破产申请的法院提起（第二十一条），已经开始尚未终结的诉讼或者仲裁中止，待管理人接管后继续（第二十条）。本文梳理保全解除、执行款移交、债权申报与别除权的操作路径。">
+<meta name="keywords" content="破产受理,保全解除,执行中止,执转破,执行回转,集中管辖,债权申报,别除权,破产法第十九条,破产法解释二第五条,执行款移交,个别清偿,管理人">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/pochan-shouli-baoquan-jiechu-zhixing-zhongzhi.html" />
+<title>被执行人进入破产程序后，保全与执行怎么办：解除保全、中止执行、集中管辖与执行款移交</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../civil.html">民商事诉讼</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../civil.html">民商事诉讼</a> &rsaquo; 破产受理后的保全与执行</div><div class="cat">Civil Litigation &bull; Bankruptcy Stay and Release of Preservation</div><h1>被执行人进入破产程序后，保全与执行怎么办：解除保全、中止执行、集中管辖与执行款移交</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：受理破产裁定作出后的五项即时变化</h2>
+<p>人民法院裁定受理破产申请，不仅开启破产程序，也会同步改变针对债务人的保全与执行格局。可以用五项变化把握：</p>
+<ol>
+<li><strong>保全解除：</strong>有关债务人财产的保全措施应当解除（《企业破产法》第十九条），已采取保全措施的单位知悉受理裁定后应当及时解除（《破产法解释二》第七条）。</li>
+<li><strong>执行中止：</strong>执行程序应当中止（第十九条），未依法中止的，采取执行措施的单位应当纠正，执行回转的财产属于债务人财产（《破产法解释二》第五条）。</li>
+<li><strong>诉讼仲裁中止：</strong>已经开始而尚未终结的有关债务人的民事诉讼或者仲裁应当中止，管理人接管财产后继续进行（第二十条）。</li>
+<li><strong>集中管辖：</strong>受理破产申请后，有关债务人的民事诉讼只能向受理破产申请的法院提起（第二十一条）。</li>
+<li><strong>个别清偿无效：</strong>受理破产申请后，债务人对个别债权人的债务清偿无效（第十六条），这也是执行款不能继续发放的实体法依据。</li>
+</ol>
+<div class="tip"><strong>实务要点：</strong>判断执行款归属的关键时点是「破产申请受理」而非「破产宣告」。受理裁定作出后，即使执行款已经扣划到执行法院账户，只要尚未支付给申请执行人，就应纳入债务人财产统一分配；已经支付的，管理人可以审查是否属于可撤销的个别清偿。</div>
+
+<h2>二、保全措施如何解除：谁解除、何时解除、解除后怎么办</h2>
+<p>保全解除的义务主体是采取保全措施的人民法院或者其他单位，管理人和债权人可以推动但无权自行解除。《破产法解释二》第七条明确，对债务人财产已采取保全措施的相关单位，在知悉人民法院已裁定受理有关债务人的破产申请后，应当依照《企业破产法》第十九条的规定及时解除保全措施。</p>
+<p>操作上应准备四类材料：破产受理裁定书、管理人身份证明或者法院指定管理人决定书、原保全裁定与协助执行通知书、保全财产清单及查封冻结期限信息。保全法院解除冻结、查封后，保全财产交由管理人接管、登记造册；轮候查封的，也应依法处理，不得以「首封未解」为由继续控制。</p>
+<p>如果保全单位未解除，管理人或者债权人可以请求其纠正；因未依法解除造成债务人财产损失的，相关主体可能承担相应责任。破产申请被驳回或者破产程序终结的，原保全单位按照原保全顺位恢复保全措施；在恢复之前，受理破产申请的人民法院不得解除对债务人财产的保全（《破产法解释二》第八条）。</p>
+
+<h2>三、执行程序中止：执行款、执行回转与恢复执行</h2>
+<p>执行中止是程序性暂停，不是执行依据失效。中止期间，执行法院不得处分被执行人财产、不得向申请执行人发放执行款；已经控制但尚未交付的财产和执行款，应当依照受理裁定与法院要求移交管理人。</p>
+<p>对于受理破产申请后仍然继续执行的情形，《破产法解释二》第五条要求相关单位依法纠正，依法执行回转的财产认定为债务人财产。执行回转可能涉及：已扣划但未发放的银行存款、已拍卖但未交付的价款、已以物抵债但未过户的财产。已经发放给申请执行人的款项，管理人应结合《企业破产法》第十六条、第三十二条审查是否构成无效的个别清偿或者可撤销的个别清偿。</p>
+<p>执行程序中止后的走向取决于破产程序结果：破产申请被驳回或者破产程序终结的，中止事由消失，申请执行人可以申请恢复执行；债务人被宣告破产的，执行案件依法终结，债权人的权利通过破产程序实现。执行法院与受理破产法院之间应当做好案件、财产和执行款移交衔接。</p>
+<table>
+<tr><th>财产或者款项状态</th><th>破产受理后的处理</th><th>主要依据</th></tr>
+<tr><td>已查封、冻结但尚未处置的财产</td><td>解除保全，移交管理人接管、登记造册</td><td>《企业破产法》第十九条；《破产法解释二》第七条</td></tr>
+<tr><td>已扣划至执行法院账户、尚未发放的执行款</td><td>中止执行，移交管理人统一分配</td><td>《企业破产法》第十九条；《破产法解释二》第五条</td></tr>
+<tr><td>已发放给申请执行人的执行款</td><td>由管理人审查是否属无效或者可撤销的个别清偿</td><td>《企业破产法》第十六条、第三十二条</td></tr>
+<tr><td>已拍卖成交但尚未交付、过户的财产</td><td>停止交付或者依法执行回转，纳入债务人财产</td><td>《破产法解释二》第五条</td></tr>
+<tr><td>破产申请被驳回或者破产程序终结</td><td>按原顺位恢复保全，中止事由消除后恢复执行</td><td>《破产法解释二》第八条；第二十条</td></tr>
+</table>
+
+<h2>四、诉讼与仲裁：中止、继续与集中管辖</h2>
+<p>破产受理前已经开始、尚未终结的民事诉讼或者仲裁中止，并非当然终结；管理人接管债务人财产后，诉讼或者仲裁继续进行（《企业破产法》第二十条）。管理人代表债务人参加诉讼，原法定代表人的诉讼行为由管理人承受。</p>
+<p>破产受理后新提起的有关债务人的民事诉讼，只能向受理破产申请的法院提起（第二十一条），这是专属管辖性质的规定，违反的应予移送。债权人就债务人财产提起的代位权诉讼、出资追收诉讼、人格混同诉讼或者个别清偿诉讼，在破产受理时尚未审结的，应当中止审理；债务人破产宣告后，人民法院依照第四十四条的规定判决驳回债权人个别受偿的诉讼请求，但债权人一审中变更诉讼请求为追收财产归入债务人财产的除外（《破产法解释二》第二十一条）。破产受理前已取得生效判决但尚未执行完毕的，执行行为应依第十九条中止，债权人转向申报债权（第二十二条）。</p>
+
+<h2>五、债权申报与别除权：执行中止后的权利实现路径</h2>
+<p>受理破产申请时对债务人享有债权的债权人，应当依照《企业破产法》规定的程序行使权利（第四十四条）。申报时需说明债权数额、有无财产担保、是否已经部分受偿，并提交执行依据、执行立案通知书、扣划记录等材料，已执行受偿部分应主动披露，避免重复受偿。</p>
+<p>债权清偿顺序按第一百一十三条处理：破产费用和共益债务优先；此后依次为职工债权、欠缴的社会保险费用和所欠税款、普通破产债权。附利息的债权自破产申请受理时起停止计息（第四十六条）；未到期的债权在破产申请受理时视为到期（第四十六条）。有财产担保的债权人就担保物享有优先受偿权（第一百零九条），但在重整期间担保权暂停行使，符合法定条件的可以请求恢复（第七十五条）。</p>
+
+<h2>六、常见问题</h2>
+<h3>法院受理破产申请后，原来的财产保全会自动解除吗？</h3>
+<p>法律上应当解除，但不是自动失效。《企业破产法》第十九条规定受理破产申请后有关债务人财产的保全措施应当解除；《破产法解释二》第七条要求已采取保全措施的单位在知悉受理裁定后及时解除。</p>
+<h3>已经扣到执行法院账户但还没发给申请人的款项，算谁的？</h3>
+<p>属于债务人财产。受理破产申请后执行程序应当中止，未依法中止的应当纠正，依法执行回转的财产认定为债务人财产（《破产法解释二》第五条）。</p>
+<h3>执行中止后，申请执行人还能做什么？</h3>
+<p>应当在人民法院受理破产申请时依法向管理人申报债权（《企业破产法》第四十四条），并关注债权性质：有财产担保的债权可就担保物优先受偿（第一百零九条），职工债权、税款和普通债权按第一百一十三条的顺序清偿。</p>
+<h3>有抵押权的债权人，能否不理会破产程序继续执行抵押物？</h3>
+<p>不能。受理破产申请后执行程序应当中止（第十九条），抵押权人应通过破产程序行使别除权（第一百零九条）；重整期间担保权暂停行使（第七十五条），但担保物有损坏或者价值明显减少可能，足以危害担保权人权利的，可以向人民法院请求恢复行使。</p>
+<h3>破产申请后来被驳回，原来的保全和执行怎么办？</h3>
+<p>恢复原状。《破产法解释二》第八条规定，受理破产申请后至破产宣告前裁定驳回破产申请或者终结破产程序的，应当通知原已解除保全的单位按照原保全顺位恢复保全措施；执行程序因中止而暂停的，中止事由消除后恢复执行。</p>
+<h3>破产受理后，对债务人的民事诉讼要去哪个法院起诉？</h3>
+<p>只能向受理破产申请的人民法院提起（《企业破产法》第二十一条）。</p><h2>七、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国企业破产法》第十六条、第十九条、第二十条、第二十一条、第三十二条、第四十四条、第四十六条、第七十五条、第一百零九条、第一百一十三条；《最高人民法院关于适用〈中华人民共和国企业破产法〉若干问题的规定（二）》（法释〔2013〕22号，2020年修正）第五条、第七条、第八条、第二十一条、第二十二条；《中华人民共和国民事诉讼法》（2023年修正）第二百六十七条关于中止执行的规定。执行程序与破产程序衔接中，执行款是否已支付、以物抵债是否已过户、保全解除与恢复顺位的操作，各地法院做法存在差异，实务中存在争议；执行案件移送破产审查另适用执转破相关规定。法律、司法解释可能修订，请以全国人民代表大会常务委员会、最高人民法院官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>被执行人突然进入破产程序，执行和保全怎么办</h3><p>破产受理裁定、保全裁定与协助执行通知书、执行案号与扣划记录，是判断保全与执行如何衔接的四项基础材料。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="zhizhuanpo-tiaojian-chengxu-qingchang-shunxu.html" class="related-card"><div class="rc-tag">Civil Litigation &bull; Enforcement to Bankruptcy</div><h4>执行案件移送破产审查（执转破）：三个条件、两个同意与清偿顺序的反转</h4></a><a href="zhixing-zhongzhi-zhongjie-qubie.html" class="related-card"><div class="rc-tag">Civil Litigation &bull; Enforcement</div><h4>执行中止与执行终结的区别：第267条五种情形、第268条六种情形与恢复执行的时点</h4></a><a href="chongzheng-qijian-danbaoquan-zanting-xingshi.html" class="related-card"><div class="rc-tag">Banking & Finance • Bankruptcy</div><h4>重整期间担保权暂停行使与恢复：企业破产法第七十五条的适用边界</h4></a><a href="pochan-zhaiquan-shenbao-yuqi-houguo.html" class="related-card"><div class="rc-tag">Corporate &amp; M&amp;A &bull; Insolvency</div><h4>破产债权申报：三十日至三个月的申报期、补充申报与逾期申报的三层后果</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../civil.html">民商事诉讼</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "被执行人进入破产程序后，保全与执行怎么办：解除保全、中止执行、集中管辖与执行款移交", "description": "人民法院受理破产申请后，有关债务人财产的保全措施应当解除，执行程序应当中止（《企业破产法》第十九条）；未依法中止的，采取执行措施的单位应当纠正，执行回转的财产属于债务人财产（《破产法解释二》第五条）；有关债务人的民事诉讼只能向受理破产申请的法院提起（第二十一条），已经开始尚未终结的诉讼或者仲裁中止，待管理人接管后继续（第二十条）。本文梳理保全解除、执行款移交、债权申报与别除权的操作路径。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/pochan-shouli-baoquan-jiechu-zhixing-zhongzhi.html"}, "datePublished": "2026-12-21", "dateModified": "2026-12-21"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "法院受理破产申请后，原来的财产保全会自动解除吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "法律上应当解除，但不是自动失效。《企业破产法》第十九条规定受理破产申请后有关债务人财产的保全措施应当解除；《破产法解释二》第七条要求已采取保全措施的单位在知悉受理裁定后及时解除。"
+}
+},
+{
+"@type": "Question",
+"name": "已经扣到执行法院账户但还没发给申请人的款项，算谁的？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "属于债务人财产。受理破产申请后执行程序应当中止，未依法中止的应当纠正，依法执行回转的财产认定为债务人财产（《破产法解释二》第五条）。"
+}
+},
+{
+"@type": "Question",
+"name": "执行中止后，申请执行人还能做什么？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "应当在人民法院受理破产申请时依法向管理人申报债权（《企业破产法》第四十四条），并关注债权性质：有财产担保的债权可就担保物优先受偿（第一百零九条），职工债权、税款和普通债权按第一百一十三条的顺序清偿。"
+}
+},
+{
+"@type": "Question",
+"name": "有抵押权的债权人，能否不理会破产程序继续执行抵押物？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不能。受理破产申请后执行程序应当中止（第十九条），抵押权人应通过破产程序行使别除权（第一百零九条）；重整期间担保权暂停行使（第七十五条），但担保物有损坏或者价值明显减少可能，足以危害担保权人权利的，可以向人民法院请求恢复行使。"
+}
+},
+{
+"@type": "Question",
+"name": "破产申请后来被驳回，原来的保全和执行怎么办？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "恢复原状。《破产法解释二》第八条规定，受理破产申请后至破产宣告前裁定驳回破产申请或者终结破产程序的，应当通知原已解除保全的单位按照原保全顺位恢复保全措施；执行程序因中止而暂停的，中止事由消除后恢复执行。"
+}
+},
+{
+"@type": "Question",
+"name": "破产受理后，对债务人的民事诉讼要去哪个法院起诉？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "只能向受理破产申请的人民法院提起（《企业破产法》第二十一条）。"
+}
+}
+]
+}
+</script>
+</body></html>
