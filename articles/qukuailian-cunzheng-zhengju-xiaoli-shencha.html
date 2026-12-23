@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="区块链存证在证据法上属于电子数据。当事人提交的电子数据系通过区块链技术存储并经技术核验一致的，人民法院可以认定该电子数据上链后未经篡改，但有相反证据足以推翻的除外（《人民法院在线诉讼规则》第十六条）；对上链后真实性提出异议并有合理理由的，法院结合存证平台资质、利害关系、系统清洁安全可靠可用、技术与过程是否符合标准四项因素判断（第十七条）；对上链前真实性提出异议并提供证据或者说明理由的，法院应当审查（第十八条）；当事人可以申请具有专门知识的人提出意见或者申请鉴定（第十九条）。">
+<meta name="keywords" content="区块链存证,电子数据,人民法院在线诉讼规则,第十六条,上链后未经篡改,上链前真实性,技术核验,哈希值,存证平台资质,专门知识的人,鉴定,证据真实性,在线诉讼">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/qukuailian-cunzheng-zhengju-xiaoli-shencha.html" />
+<title>区块链存证的证据效力与审查：上链后推定、上链前真实性与异议方的举证路径</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../datacompliance.html">数据合规</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../datacompliance.html">数据合规</a> &rsaquo; 区块链存证证据效力</div><div class="cat">Data Compliance &bull; Blockchain Evidence</div><h1>区块链存证的证据效力与审查：上链后推定、上链前真实性与异议方的举证路径</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2026年12月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行：四条规则划清推定与审查的边界</h2>
+<ol>
+<li><strong>证据属性。</strong>区块链存证在证据法上属于电子数据，不是独立的证据种类；民事诉讼法将电子数据列为证据种类之一（《民事诉讼法》第六十六条）。</li>
+<li><strong>上链后推定。</strong>当事人作为证据提交的电子数据系通过区块链技术存储，并经技术核验一致的，人民法院可以认定该电子数据上链后未经篡改，但有相反证据足以推翻的除外（《人民法院在线诉讼规则》第十六条）。</li>
+<li><strong>上链后异议审查。</strong>对真实性提出异议并有合理理由的，法院结合存证平台资质、利害关系、系统清洁安全可靠可用、技术与过程是否符合标准四个因素判断（第十七条）。</li>
+<li><strong>上链前仍需审查。</strong>当事人提出上链存储前已不具备真实性并提供证据或者说明理由的，法院应当审查，并可以要求提交方证明上链前数据的真实性（第十八条）。</li>
+</ol>
+
+<h2>二、规范依据与证据属性</h2>
+<p>电子数据包括网页、博客、微博客等网络平台发布的信息，手机短信、电子邮件、即时通信、通讯群组等网络应用服务的通信信息，用户注册信息、身份认证信息、电子交易记录、通信记录、登录日志等信息，以及文档、图片、音视频、数字证书、计算机程序等电子文件（《最高人民法院关于民事诉讼证据的若干规定》第十四条）。</p>
+<p>区块链存证并未创设新的证据种类，其技术特征是以哈希值上链和链式结构验证数据是否被篡改。因此，区块链存证证据的审查仍适用电子数据真实性审查的一般规则（《民事诉讼证据规定》第九十三条、第九十四条），《人民法院在线诉讼规则》第十六条至第十九条是特别规则。</p>
+
+<h2>三、上链后真实性的推定与推翻</h2>
+<p>第十六条的推定范围仅限于“上链后未经篡改”，并非对数据内容真实性的全面确认。推定可以被相反证据推翻：对方当事人提出异议并提供证据或者说明理由的，法院应当审查上链后的真实性。</p>
+<p>第十七条列出四项审查因素：存证平台是否符合国家有关部门关于提供区块链存证服务的相关规定；当事人与存证平台是否存在利害关系，并利用技术手段不当干预取证、存证过程；存证平台的信息系统是否符合清洁性、安全性、可靠性、可用性的国家标准或者行业标准；存证技术和过程是否符合相关国家标准或者行业标准中关于系统环境、技术安全、加密方式、数据传输、信息验证等方面的要求。</p>
+<p>实务中，对方常从平台无相应资质、平台与存证方存在关联、取证设备与网络环境未做清洁性检查、抓取页面可被预先编辑等角度提出异议。</p>
+
+<h2>四、上链前真实性的审查与举证责任</h2>
+<p>区块链技术不能保证上链前的数据客观真实。当事人提出电子数据上链存储前已不具备真实性，并提供证据证明或者说明理由的，人民法院应当予以审查（第十八条第一款）。</p>
+<p>法院可以要求提交区块链存证电子数据的一方提供证据证明上链前数据的真实性，并结合上链前数据的具体来源、生成机制、存储过程、公证机构公证、第三方见证、关联印证数据等情况综合判断；提交方不能提供证据证明或者作出合理说明，该电子数据也无法与其他证据相互印证的，法院不予确认其真实性（第十八条第二款）。</p>
+<p>举证责任的分配是实务关键：异议方需要提出“合理理由”启动审查，随后证明责任转移至提交方，由其证明上链前数据的真实性。因此，存证方应保存原始载体、取证日志与操作录像。</p>
+
+<h2>五、技术核验、鉴定与专家辅助人</h2>
+<p>当事人可以申请具有专门知识的人就区块链技术存储电子数据相关技术问题提出意见；法院可以根据当事人申请或者依职权，委托鉴定区块链技术存储电子数据的真实性，或者调取其他相关证据进行核对（第十九条）。</p>
+<p>技术核验通常包括核对哈希值、查看区块高度与时间戳、验证存证证书、检查取证设备与网络环境。需要注意，哈希值一致只能证明当前数据与上链时数据一致，不能证明上链时数据与客观事实一致；存证平台提供的“存证证明”也不等同于公证文书。</p>
+
+<h2>六、存证方案设计与质证提纲</h2>
+<p><strong>存证方：</strong>选择具备相应资质的存证平台；固定取证设备与网络环境并做清洁性检查；对取证全过程录屏或者录像；同步申请公证或者由第三方见证；保留原始文件与元数据；及时上链并保存存证证书与哈希值。</p>
+<p><strong>质证方：</strong>核查平台资质与存证流程；申请核验哈希值与时间戳；审查上链前数据的来源与生成机制；指出取证环境未清洁、数据可编辑；申请专门知识的人出庭或者申请鉴定；提交相反证据推翻推定。</p>
+<table>
+<tr><th>争点</th><th>主张方</th><th>审查依据</th><th>举证要点</th></tr>
+<tr><td>上链后是否被篡改</td><td>异议方</td><td>在线诉讼规则第十六条、第十七条</td><td>平台资质、利害关系、系统安全、技术标准</td></tr>
+<tr><td>上链前数据是否真实</td><td>异议方提出，提交方证明</td><td>第十八条</td><td>来源、生成机制、存储过程、公证见证、关联印证</td></tr>
+<tr><td>技术问题与鉴定</td><td>双方均可申请</td><td>第十九条</td><td>专门知识的人、鉴定申请、调取证据</td></tr>
+</table>
+
+<h2>七、常见问题</h2>
+<h3>区块链存证属于哪种证据？</h3>
+<p>属于电子数据，不是独立的证据种类。《人民法院在线诉讼规则》第十六条至第十九条是对区块链技术存储电子数据的特别审查规则，仍适用电子数据真实性审查的一般规定。</p>
+<h3>区块链存证了，法院就一定采信吗？</h3>
+<p>不一定。第十六条只推定“上链后未经篡改”，且有相反证据足以推翻的除外；上链前数据是否真实，仍需结合来源、生成机制、存储过程等审查（第十八条）。</p>
+<h3>对方对区块链存证提出异议，法院审查什么？</h3>
+<p>依第十七条审查四项：存证平台是否符合相关规定；当事人与平台是否存在利害关系并干预取证存证；平台系统是否清洁、安全、可靠、可用；存证技术和过程是否符合国家标准或者行业标准。</p>
+<h3>上链前的数据是假的，还能推翻吗？</h3>
+<p>可以主张。当事人提出上链存储前已不具备真实性并提供证据或者说明理由的，法院应当审查；提交方不能证明或者作出合理说明，且无法与其他证据相互印证的，法院不予确认其真实性。</p>
+<h3>哈希值一致，能证明数据内容真实吗？</h3>
+<p>不能。哈希值一致只能证明当前数据与上链时的数据一致，即上链后未被篡改，不能证明上链时数据与客观事实一致。</p>
+<h3>可以申请鉴定或者请专家辅助人吗？</h3>
+<p>可以。当事人可以申请具有专门知识的人就技术问题提出意见；法院可以根据申请或者依职权委托鉴定，或者调取其他相关证据进行核对（第十九条）。</p><h2>八、法条与依据核验</h2>
+<p>本文依据现行有效文本核对：《中华人民共和国民事诉讼法》（2023年修正）第六十六条；《最高人民法院关于民事诉讼证据的若干规定》（2019年修正）第十四条、第九十三条、第九十四条；《人民法院在线诉讼规则》（法释〔2021〕12号，2021年8月1日施行）第十五条至第十九条。区块链存证平台的资质要求与行业标准、存证证明的证明力，实务中存在争议；法律及司法解释可能修订，请以官方公布文本为准。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>区块链存证就一定被法院采信吗</h3><p>存证证书、哈希值、取证过程录屏、原始载体与存证平台资质材料，是质证与举证的核心材料。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="dianzi-shuju-shouji-shencha.html" class="related-card"><div class="rc-tag">Criminal Defense &bull; Electronic Evidence</div><h4>电子数据的收集提取与审查判断：绝对排除、可补正瑕疵与身份同一性的证据链</h4></a><a href="dianzi-qianming-hetong-xiaoli.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Electronic Signatures and Contracts</div><h4>可靠电子签名与电子合同的效力：四项要件、两类不适用文书与举证方法</h4></a><a href="shuju-zhuqu-falv-jiexian.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Web Scraping</div><h4>第三方数据抓取的法律边界：授权范围、技术措施规避与民事、行政、刑事责任的界分</h4></a><a href="geren-xinxi-baohu-qiye-hegui.html" class="related-card"><div class="rc-tag">Data Compliance</div><h4>个人信息保护法对企业的主要义务：告知同意、影响评估与出境评估</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../datacompliance.html">数据合规</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "区块链存证的证据效力与审查：上链后推定、上链前真实性与异议方的举证路径", "description": "区块链存证在证据法上属于电子数据。当事人提交的电子数据系通过区块链技术存储并经技术核验一致的，人民法院可以认定该电子数据上链后未经篡改，但有相反证据足以推翻的除外（《人民法院在线诉讼规则》第十六条）；对上链后真实性提出异议并有合理理由的，法院结合存证平台资质、利害关系、系统清洁安全可靠可用、技术与过程是否符合标准四项因素判断（第十七条）；对上链前真实性提出异议并提供证据或者说明理由的，法院应当审查（第十八条）；当事人可以申请具有专门知识的人提出意见或者申请鉴定（第十九条）。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/qukuailian-cunzheng-zhengju-xiaoli-shencha.html"}, "datePublished": "2026-12-23", "dateModified": "2026-12-23"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "区块链存证属于哪种证据？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "属于电子数据，不是独立的证据种类。《人民法院在线诉讼规则》第十六条至第十九条是对区块链技术存储电子数据的特别审查规则，仍适用电子数据真实性审查的一般规定。"
+}
+},
+{
+"@type": "Question",
+"name": "区块链存证了，法院就一定采信吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不一定。第十六条只推定“上链后未经篡改”，且有相反证据足以推翻的除外；上链前数据是否真实，仍需结合来源、生成机制、存储过程等审查（第十八条）。"
+}
+},
+{
+"@type": "Question",
+"name": "对方对区块链存证提出异议，法院审查什么？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "依第十七条审查四项：存证平台是否符合相关规定；当事人与平台是否存在利害关系并干预取证存证；平台系统是否清洁、安全、可靠、可用；存证技术和过程是否符合国家标准或者行业标准。"
+}
+},
+{
+"@type": "Question",
+"name": "上链前的数据是假的，还能推翻吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以主张。当事人提出上链存储前已不具备真实性并提供证据或者说明理由的，法院应当审查；提交方不能证明或者作出合理说明，且无法与其他证据相互印证的，法院不予确认其真实性。"
+}
+},
+{
+"@type": "Question",
+"name": "哈希值一致，能证明数据内容真实吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不能。哈希值一致只能证明当前数据与上链时的数据一致，即上链后未被篡改，不能证明上链时数据与客观事实一致。"
+}
+},
+{
+"@type": "Question",
+"name": "可以申请鉴定或者请专家辅助人吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "可以。当事人可以申请具有专门知识的人就技术问题提出意见；法院可以根据申请或者依职权委托鉴定，或者调取其他相关证据进行核对（第十九条）。"
+}
+}
+]
+}
+</script>
+</body></html>
