@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="开源不等于无版权。GPL、AGPL 的传染性义务、Apache 与 MIT 的宽松条款、CC 系列数据协议的署名与相同方式共享要求，决定了代码能不能闭源、能不能商用、能不能用于训练。本文梳理四类许可证的判断方法、企业内部使用与分发的界限、AI 训练与代码生成的争议点以及企业开源治理流程。">
+<meta name="keywords" content="开源软件合规,开源许可证,GPL,AGPL,LGPL,Apache2.0,MIT,CC协议,开源数据,AI训练语料,软件物料清单,SBOM,开源治理,生成式人工智能管理办法第七条">
+<link rel="canonical" href="https://www.rongzhenglawyer.com/articles/kaiyuan-ruanjian-shuju-hegui-bianjie.html" />
+<title>开源软件与开源数据的合规边界：许可证传染性、商用限制与AI训练的三种风险</title>
+<style>:root{--bg:#fafaf8;--white:#fff;--ink:#111;--gold:#a0844c;--rule:#e8e4dc;--text:#444;--text-muted:#999}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px;height:64px}
+.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink)}.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px}.nav-links a{font-size:13px;color:var(--text-muted)}.nav-links a:hover{color:var(--ink)}
+.page-header{padding:140px 40px 60px;max-width:860px;margin:0 auto;border-bottom:1px solid var(--rule)}
+.breadcrumb{font-size:12px;color:var(--text-muted);margin-bottom:24px}.breadcrumb a{color:var(--text-muted)}.breadcrumb a:hover{color:var(--ink)}
+.page-header .cat{font-size:10px;letter-spacing:.2em;color:var(--gold);margin-bottom:12px}
+.page-header h1{font-family:"Noto Serif SC",serif;font-size:36px;font-weight:500;color:var(--ink);line-height:1.35}
+.page-header .meta{font-size:13px;color:var(--text-muted);margin-top:8px}
+.article-body{max-width:860px;margin:0 auto;padding:48px 40px}
+.article-body h2{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;color:var(--ink);margin:40px 0 16px}
+.article-body h3{font-size:17px;font-weight:600;color:var(--ink);margin:24px 0 12px}
+.article-body p{margin-bottom:16px;text-indent:2em;font-size:15px;line-height:2}
+.article-body strong{color:var(--ink)}
+.article-body ul,.article-body ol{padding-left:44px;margin-bottom:16px}
+.article-body li{font-size:15px;line-height:2;margin-bottom:8px}
+.article-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.article-body th,.article-body td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}
+.article-body th{background:#f6f3ec;color:var(--ink);font-weight:600}
+.article-body .tip{border-left:2px solid var(--gold);background:#f9f7f1;padding:16px 20px;margin:20px 0;font-size:14px;line-height:1.95}
+.author-card{max-width:860px;margin:0 auto 64px;padding:0 40px}
+.author-inner{display:flex;gap:24px;background:var(--white);border:1px solid var(--rule);padding:32px}
+.author-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.author-info h4{font-size:17px;color:var(--ink)}.author-info .author-title{font-size:13px;color:var(--text-muted);margin-bottom:8px}
+.author-info .author-bio{font-size:13px;color:var(--text-muted);line-height:1.7;margin-bottom:12px}
+.author-info .author-contact{font-size:12px;color:var(--text-muted)}.author-info .author-contact span{margin-right:16px}
+.cta-box{max-width:860px;margin:0 auto 40px;padding:0 40px}
+.cta-inner{background:var(--ink);color:white;padding:36px;text-align:center}
+.cta-inner h3{font-family:"Noto Serif SC",serif;font-size:20px;margin-bottom:10px}
+.cta-inner p{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:20px}
+.cta-inner a{display:inline-block;color:var(--ink);background:var(--gold);padding:12px 36px;font-size:14px;border-radius:2px;font-weight:600}.cta-inner a:hover{background:#c4a86c}
+.related{max-width:860px;margin:0 auto 80px;padding:0 40px}.related h3{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--ink);margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.related-card{border:1px solid var(--rule);padding:20px 24px;display:block}.related-card:hover{border-color:var(--gold)}
+.related-card .rc-tag{font-size:10px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}.related-card h4{font-size:15px;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.45);text-align:center;padding:36px;font-size:12px}
+footer a{color:#c4a86c}.f-nav{display:flex;justify-content:center;gap:28px;margin-bottom:16px}
+@media(max-width:768px){.page-header h1{font-size:26px}.article-body{padding:32px 20px}.author-inner{flex-direction:column;text-align:center}.related-grid{grid-template-columns:1fr}}</style></head>
+<body>
+<nav class="nav" id="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">荣<span>郑</span></a><div class="nav-links"><a href="../index.html">首页</a><a href="../cases.html">代表案例</a><a href="../datacompliance.html">数据合规</a><a href="../index.html#contact">联系</a></div></div></nav>
+<header class="page-header"><div class="breadcrumb"><a href="../index.html">首页</a> &rsaquo; <a href="../datacompliance.html">数据合规</a> &rsaquo; 开源软件与开源数据的合规边界</div><div class="cat">Data Compliance &bull; Open Source Compliance</div><h1>开源软件与开源数据的合规边界：许可证传染性、商用限制与AI训练的三种风险</h1><div class="meta">荣郑律师 &middot; 湖北立丰律师事务所 &middot; 2027年1月</div></header>
+<article class="article-body">
+
+<h2>一、结论先行</h2>
+<p>开源软件与开源数据不是没有权利人。开源许可证是著作权人单方给出的授权条件，使用者可以免费使用、修改、分发，但必须履行许可证设定的义务。企业面临的风险集中在三处：强传染性许可证要求公开自有源代码；宽松许可证的署名与专利条款被忽略；开源数据用于人工智能训练时，署名、相同方式共享与禁止商用条款与商业目的冲突。</p>
+<p>判断顺序是三步：先看许可证类型与版本，再看使用方式（内部使用、对外分发还是提供网络服务），最后看成果形态（衍生作品、汇编还是独立调用）。三步都清楚，才能得出「能不能闭源、能不能商用、要不要开源」的结论。</p>
+
+<h2>二、四类开源许可证的义务结构</h2>
+<p><strong>（一）宽松型。</strong>MIT、BSD、Apache-2.0 等，允许闭源商用，主要义务是保留版权声明与许可声明。Apache-2.0 另有专利授权条款与变更说明要求，使用时还应注意 NOTICE 文件。</p>
+<p><strong>（二）弱传染型。</strong>LGPL 允许与自有代码链接后闭源分发，但对 LGPL 部件本身的修改、替换与反向工程权需保留，动态链接与静态链接的处理不同。</p>
+<p><strong>（三）强传染型。</strong>GPL-2.0、GPL-3.0 要求对外分发衍生作品时，整体按同一许可证开放源代码，并附许可证与版权声明。关键在于是否构成衍生作品以及是否对外分发。</p>
+<p><strong>（四）网络传染型与数据类协议。</strong>AGPL-3.0 对通过网络提供服务的情形也要求提供源代码；数据类协议中，CC-BY 要求署名，CC-BY-SA 要求相同方式共享，CC-BY-NC 禁止商业使用，CC0 放弃权利但须注意人格权与第三方权利。</p>
+
+<h2>三、许可证类型与义务对照</h2>
+<table>
+<tr><th>许可证</th><th>闭源商用</th><th>主要义务</th><th>对外分发时是否需开源自有代码</th><th>高发风险点</th></tr>
+<tr><td>MIT / BSD</td><td>可以</td><td>保留版权与许可声明</td><td>否</td><td>漏附声明、删除版权行</td></tr>
+<tr><td>Apache-2.0</td><td>可以</td><td>保留声明、附 NOTICE、标注修改、专利授权</td><td>否</td><td>专利报复条款与商标使用</td></tr>
+<tr><td>LGPL</td><td>可以</td><td>允许替换、保留反向工程权</td><td>LGPL 部件自身需开源</td><td>静态链接未提供目标文件</td></tr>
+<tr><td>GPL-2.0/3.0</td><td>可以商用但须开源衍生作品</td><td>整体开源、附许可证</td><td>是</td><td>与自有代码混合分发</td></tr>
+<tr><td>AGPL-3.0</td><td>可以商用但须开源</td><td>网络交互也触发提供源代码义务</td><td>是（含 SaaS 场景）</td><td>云服务未提供源代码</td></tr>
+<tr><td>CC-BY / BY-SA</td><td>可以</td><td>署名；SA 要求相同方式共享</td><td>数据本身按协议开放</td><td>未署名、改编后闭源</td></tr>
+<tr><td>CC-BY-NC</td><td>禁止商业使用</td><td>非商业目的仅限</td><td>不适用</td><td>用于商业产品或训练模型</td></tr>
+</table>
+
+<h2>四、企业内部使用与对外分发的界限</h2>
+<p>GPL、AGPL 的义务通常以「分发」或者「向公众提供」为触发点。仅在企业内部使用、不向外部提供软件副本的，一般不触发开源义务；一旦随硬件、安装包交付客户，或者通过云服务向用户开放功能的，触发点即出现。</p>
+<p>三个常见边缘情形需要单独评估：一是将 GPL 代码编译进安装包并以二进制形式销售；二是把 GPL 组件做成独立进程、通过接口调用，主张不构成衍生作品；三是将 AGPL 组件部署在私有云中供客户使用。前两种情形在实务中存在争议，不能仅凭技术隔离就断定免责；第三种情形按 AGPL 第13条应按触发处理。</p>
+<p>合规做法是：建立组件清单，标注许可证类型与版本；对外分发前做开源合规审查；对高传染性组件优先选择替代库或者商业授权；在客户合同中明确开源组件的存在与责任限制，但不免除自身的合规义务。</p>
+
+<h2>五、开源数据与人工智能训练</h2>
+<p>数据层面的开源问题与软件不同。数据集通常采用 CC 系列协议或者自定义的数据集许可，部分数据集还附有研究用途限制条款。用于训练时，需要同时满足三类要求：</p>
+<ol>
+<li><strong>来源合法</strong>：《生成式人工智能服务管理暂行办法》第七条规定，生成式人工智能服务提供者应当依法开展预训练、优化训练等训练数据处理活动，使用具有合法来源的数据和基础模型，不得侵害他人依法享有的知识产权。</li>
+<li><strong>遵守许可证</strong>：CC-BY 需署名，CC-BY-SA 要求衍生作品以相同方式共享，CC-BY-NC 不得商业使用；自定义许可中的「仅限研究」条款不能用于商业模型。</li>
+<li><strong>处理个人信息与隐私</strong>：训练数据含个人信息的，应依个人信息保护法取得合法性基础，敏感个人信息需单独同意或者具备其他法定情形。</li>
+</ol>
+<p>代码层面的风险更隐蔽：模型生成的代码可能与受 GPL 约束的开源代码高度相似，若未做比对与清理，交付客户的产品可能被指侵权。企业应在生成代码入库前做相似度扫描与许可证核验，并对开发人员作出使用规范约束。</p>
+
+<h2>六、企业开源治理的五步流程</h2>
+<ol>
+<li><strong>引入审批</strong>：新增第三方组件或者数据集，提交来源、许可证、用途与分发方式，由法务或者合规负责人审批。</li>
+<li><strong>扫描与清单</strong>：使用扫描工具生成软件物料清单（SBOM），记录组件名称、版本、许可证、复制与修改情况，定期更新。</li>
+<li><strong>分发前复核</strong>：出货、上线、开源自身代码前，复核许可证义务履行情况，补齐声明文件与源代码包。</li>
+<li><strong>发布规范</strong>：企业主动开源项目的，应选择许可证、审查代码是否含第三方受约束代码、确认无商业秘密与个人信息后发布。</li>
+<li><strong>留档与培训</strong>：保存扫描报告、许可证文本与审批记录，对研发与产品人员开展年度培训。</li>
+</ol>
+<p>对外交易中，开源合规还会出现在尽职调查与陈述保证条款中：买方要求卖方披露所用开源组件、保证不因开源违规导致侵权索赔，并设置专项赔偿。相关条款设计应与技术团队的实际扫描结果对应，避免作出无法兑现的保证。</p>
+
+<h2>七、常见问题</h2>
+<h3>开源软件是不是就没有版权，可以随便用？</h3>
+<p>不是。开源是著作权人通过许可证授权他人使用、修改、分发，版权仍然存在，使用必须遵守许可证条件。违反许可证，可能构成著作权侵权。</p>
+<h3>GPL 协议会不会把公司自己写的代码也变成开源？</h3>
+<p>取决于分发方式与衍生作品的范围。将 GPL 代码与自有代码结合成单一程序并对外分发的，通常需要按 GPL 公开整体源代码；内部使用而不分发的，一般不触发义务。</p>
+<h3>SaaS 模式使用 AGPL 代码也算分发吗？</h3>
+<p>AGPL 第三版将通过网络提供服务并允许用户交互的情形纳入触发范围，要求提供对应源代码。这一条的理解在实务中存在争议，但合规上应按触发处理。</p>
+<h3>AI 生成代码与开源许可证冲突怎么处理？</h3>
+<p>要看生成结果与训练代码的相似度以及模型服务条款。存在输出与受许可证约束代码实质性相似的风险时，应做代码比对与许可证扫描，并在产品上线前清理。</p>
+<h3>开源数据能直接用于 AI 训练吗？</h3>
+<p>要看数据本身的授权条件。采用 CC-BY、CC-BY-SA 等协议的，需遵守署名、相同方式共享等要求；禁止商用的条款（如 CC-BY-NC）不能用于商业训练。《生成式人工智能服务管理暂行办法》第七条要求数据来源合法。</p>
+<h3>企业怎么建立开源合规流程？</h3>
+<p>建立引入审批、许可证扫描、SBOM 清单、分发前复核与专人负责五项机制，对外销售或者上线前出具合规意见，并保存扫描报告与许可证文本。</p><h2>八、法条与依据核验</h2>
+<p>《中华人民共和国著作权法》第十条（著作权包含的发表权、署名权、修改权、复制权、发行权、信息网络传播权、改编权等权利）、第二十四条（合理使用的法定情形）、《计算机软件保护条例》（国务院令第339号，2013年修订）第八条（软件著作权人的权利）、第二十四条（侵权行为及责任）；《生成式人工智能服务管理暂行办法》（国家网信办等七部门令第15号，2023年8月15日施行）第七条（训练数据与基础模型来源合法、不得侵害知识产权）、第九条（数据标注规则）；《中华人民共和国个人信息保护法》第十三条、第二十八条（个人信息处理的合法性基础与敏感个人信息）；《中华人民共和国民法典》第五百零九条（合同履行的诚信原则）。特别说明：一、开源许可证属于合同性质的授权文本，其解释以许可证原文为准，本文所述为通行理解，不构成对具体许可证条款的法律意见；二、AGPL 第13条的适用范围、隔离部署是否构成衍生作品等问题，实务中存在争议；三、开源数据的授权条件以数据集附随的许可文本或者使用条款为准，部分数据集可能同时受著作权、数据库权利与个人信息保护规则约束；四、本文不引用具体案例案号。</p>
+
+</article>
+<section class="cta-box"><div class="cta-inner"><h3>产品里用了开源代码，会被要求开源吗</h3><p>代码依赖清单与许可证扫描报告、分发方式说明（SaaS还是安装包）、修改记录、上游许可文本、第三方组件采购合同，是判断风险与谈判责任的前提。电话/微信：15872427052</p><a href="../index.html#contact">立即联系荣郑律师</a></div></section>
+<section class="author-card"><div class="author-inner"><img class="author-photo" src="../photo.jpg" alt="荣郑律师" onerror="this.style.display='none'"><div class="author-info"><h4><a href="../lawyer.html">荣郑律师</a></h4><div class="author-title">湖北立丰律师事务所 · 高级合伙人</div><div class="author-bio">西南政法大学法学本科，四川外国语大学英语双学位，执业11年。专注刑事辩护、民商事诉讼、公司股权与并购重组、建设工程与房地产、海事海商、数据合规及银行金融法律事务。</div><div class="author-contact"><span>&#x1F4F1; 15872427052</span><span>&#x1F4E7; rz@lflawyers.com</span><span>&#x1F4CD; 湖北省武汉市</span></div><div style="margin-top:10px;font-size:12px"><a href="../lawyer.html" style="color:var(--gold)">查看完整律师简介 · 执业信息与代表业绩 &rarr;</a></div></div></div></section>
+<section class="related"><h3>相关文章</h3><div class="related-grid"><a href="shengchengshi-ai-fuwu-hegui.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Generative AI Service Compliance</div><h4>生成式人工智能服务提供者的合规义务：训练数据、内容标识、安全评估与算法备案</h4></a><a href="aigc-zhuzuoquan-guishu.html" class="related-card"><div class="rc-tag">Data Compliance</div><h4>人工智能生成内容的著作权归属与训练数据侵权风险</h4></a><a href="shangye-mimi-baomi-cuoshi-jubao.html" class="related-card"><div class="rc-tag">Data Compliance &bull; Trade Secrets</div><h4>商业秘密的三项构成要件与保密措施：技术信息、经营信息的保护与举证</h4></a><a href="pachong-shuju-caiji-hefa-bianjie.html" class="related-card"><div class="rc-tag">DATA COMPLIANCE &middot; 数据获取</div><h4>爬虫抓取数据的合法边界：刑事、民事、行政三条线的判断方法</h4></a></div></section>
+<footer><div class="f-nav"><a href="../index.html">首页</a><a href="../datacompliance.html">数据合规</a><a href="../cases.html">代表案例</a><a href="../index.html#contact">联系</a></div><p>&copy; 2026 荣郑律师 · 湖北立丰律师事务所</p></footer>
+<script>let last=0;window.addEventListener("scroll",function(){var y=window.scrollY;document.getElementById("nav").classList.toggle("hide",y>last&&y>200);last=y});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "开源软件与开源数据的合规边界：许可证传染性、商用限制与AI训练的三种风险", "description": "开源不等于无版权。GPL、AGPL 的传染性义务、Apache 与 MIT 的宽松条款、CC 系列数据协议的署名与相同方式共享要求，决定了代码能不能闭源、能不能商用、能不能用于训练。本文梳理四类许可证的判断方法、企业内部使用与分发的界限、AI 训练与代码生成的争议点以及企业开源治理流程。", "inLanguage": "zh-CN", "author": {"@id": "https://www.rongzhenglawyer.com/lawyer.html#attorney", "@type": "Attorney", "name": "荣郑", "jobTitle": "高级合伙人", "worksFor": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}}, "publisher": {"@type": "LegalService", "@id": "https://www.rongzhenglawyer.com/lawyer.html#firm", "name": "湖北立丰律师事务所"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rongzhenglawyer.com/articles/kaiyuan-ruanjian-shuju-hegui-bianjie.html"}, "datePublished": "2027-01-02", "dateModified": "2027-01-02"}</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "开源软件是不是就没有版权，可以随便用？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "不是。开源是著作权人通过许可证授权他人使用、修改、分发，版权仍然存在，使用必须遵守许可证条件。违反许可证，可能构成著作权侵权。"
+}
+},
+{
+"@type": "Question",
+"name": "GPL 协议会不会把公司自己写的代码也变成开源？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "取决于分发方式与衍生作品的范围。将 GPL 代码与自有代码结合成单一程序并对外分发的，通常需要按 GPL 公开整体源代码；内部使用而不分发的，一般不触发义务。"
+}
+},
+{
+"@type": "Question",
+"name": "SaaS 模式使用 AGPL 代码也算分发吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "AGPL 第三版将通过网络提供服务并允许用户交互的情形纳入触发范围，要求提供对应源代码。这一条的理解在实务中存在争议，但合规上应按触发处理。"
+}
+},
+{
+"@type": "Question",
+"name": "AI 生成代码与开源许可证冲突怎么处理？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "要看生成结果与训练代码的相似度以及模型服务条款。存在输出与受许可证约束代码实质性相似的风险时，应做代码比对与许可证扫描，并在产品上线前清理。"
+}
+},
+{
+"@type": "Question",
+"name": "开源数据能直接用于 AI 训练吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "要看数据本身的授权条件。采用 CC-BY、CC-BY-SA 等协议的，需遵守署名、相同方式共享等要求；禁止商用的条款（如 CC-BY-NC）不能用于商业训练。《生成式人工智能服务管理暂行办法》第七条要求数据来源合法。"
+}
+},
+{
+"@type": "Question",
+"name": "企业怎么建立开源合规流程？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "建立引入审批、许可证扫描、SBOM 清单、分发前复核与专人负责五项机制，对外销售或者上线前出具合规意见，并保存扫描报告与许可证文本。"
+}
+}
+]
+}
+</script>
+</body></html>
